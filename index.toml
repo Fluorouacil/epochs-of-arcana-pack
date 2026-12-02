@@ -309,7 +309,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynastysound-1.0.0.jar"
-hash = "fb902929c425176430c90153b0a0434ce1dcd2e786c09af53b21933463ecb76b"
+hash = "0d64e231377d6b69dd344c281ef7f92970f45544d9e31925307219e9c933f111"
 
 [[files]]
 file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
