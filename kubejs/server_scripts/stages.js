@@ -2,11 +2,53 @@
 // Все заблокированные предметы и рецепты автоматически скрываются в JEI до открытия соответствующей эпохи
 // и защищены от выпадения в луте сундуков/мобов через associateLootRestriction().
 
+const ServerQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
+
+// Квесты открытия эпох (ID из config/ftbquests/quests/chapters/epoch_*.snbt)
+// Автосинхронизация гарантирует, что все участники FTB-команды (в том числе на уже
+// существующем сервере, где квест был закрыт раньше) получат нужные стадии AStages.
+const EPOCH_UNLOCK_QUESTS = [
+  ['epoch_1', '46CCBC42E4916176'],
+  ['epoch_2', '7AD6C1CF2782BD00'],
+  ['epoch_3', '754F6EED8636E300'],
+  ['epoch_4', '1E511ACFD8410007'],
+  ['epoch_5', '3EA85341055225B5'],
+  ['epoch_6', '5F7D63B3BF51635C']
+]
+
+function syncEpochStagesFromQuests(player, showAlert) {
+  if (!player || player.level.isClientSide()) return
+  try {
+    const file = ServerQuestFile.INSTANCE
+    if (!file) return
+    const teamData = file.getOrCreateTeamData(player)
+    if (!teamData) return
+
+    for (const [stage, questHex] of EPOCH_UNLOCK_QUESTS) {
+      if (AStages.playerHasStage(player, stage)) continue
+      const quest = file.getQuest(file.getID(questHex))
+      if (quest && teamData.isCompleted(quest)) {
+        AStages.addStageToPlayer(player, stage, showAlert, false, false)
+      }
+    }
+  } catch (e) {
+    console.warn('[Epochs Stage Sync] ' + e)
+  }
+}
+
 PlayerEvents.loggedIn(event => {
   const player = event.player
   if (!AStages.playerHasStage(player, 'epoch_0')) {
     AStages.addStageToPlayer(player, 'epoch_0')
   }
+  syncEpochStagesFromQuests(player, false)
+  event.server.scheduleInTicks(20, () => syncEpochStagesFromQuests(player, false))
+})
+
+PlayerEvents.tick(event => {
+  const player = event.player
+  if (player.level.isClientSide() || player.age % 40 !== 0) return
+  syncEpochStagesFromQuests(player, true)
 })
 
 // --- Измерения по эпохам ---

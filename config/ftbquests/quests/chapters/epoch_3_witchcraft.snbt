@@ -1417,7 +1417,6 @@
           id: "25C75EA0737805AA"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_4"
           elevate_perms: true
           silent: true
@@ -1426,7 +1425,6 @@
           id: "6672E615CBFED378"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 4: Забытые Тайны и Погибель\",\"color\":\"dark_purple\"}"
           elevate_perms: true
           silent: true

@@ -765,7 +765,6 @@
           id: "54183F884C4B4DC2"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Архимаг Арканы!\",\"color\":\"light_purple\"}"
           elevate_perms: true
           silent: true

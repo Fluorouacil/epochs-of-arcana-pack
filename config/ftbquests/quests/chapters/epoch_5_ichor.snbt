@@ -749,7 +749,6 @@
           id: "196B73BF5403FBBD"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_6"
           elevate_perms: true
           silent: true
@@ -758,7 +757,6 @@
           id: "40C9F26FAD52C25B"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 6: Дракон и Хаос\",\"color\":\"red\"}"
           elevate_perms: true
           silent: true

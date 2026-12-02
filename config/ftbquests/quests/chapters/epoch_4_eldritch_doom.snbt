@@ -701,7 +701,6 @@
           id: "32FD605249E587D5"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_5"
           elevate_perms: true
           silent: true
@@ -710,7 +709,6 @@
           id: "614161C4625B03E3"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 5: Ихор и Катаклизм\",\"color\":\"aqua\"}"
           elevate_perms: true
           silent: true

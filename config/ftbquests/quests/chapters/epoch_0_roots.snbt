@@ -540,7 +540,6 @@
           id: "63329D2E1671596A"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_1"
           elevate_perms: true
           silent: true
@@ -549,7 +548,6 @@
           id: "2BB28C530805F786"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 1: Аспекты и Тауматургия\",\"color\":\"gold\"}"
           elevate_perms: true
           silent: true

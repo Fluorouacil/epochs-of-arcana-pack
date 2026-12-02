@@ -675,7 +675,6 @@
           id: "1CB87B30A5710184"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_3"
           elevate_perms: true
           silent: true
@@ -684,7 +683,6 @@
           id: "195B2B8EBE5B02C3"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 3: Магия Ведьмовства\",\"color\":\"green\"}"
           elevate_perms: true
           silent: true

@@ -731,43 +731,43 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_0_roots.snbt",
-      "sha256": "3feb85bc716f00b4e45f7121a2058e380ee139bf9952200b3005c2f541280a1c",
+      "sha256": "7ac82144a6dd021000f74cf99b60be1a036a600957468fa3564cb5cef555846c",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_1_aspects.snbt",
-      "sha256": "5ed69287dc11be4ab9f6c03e1a4614661f2dc63d6e01725270baff28b5985519",
+      "sha256": "718638d48aa65d0d8a38d0804d81b611b04c3c1eda3fca82b661943d0fa5948a",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_2_twilight.snbt",
-      "sha256": "3ba6416def8060bf380cd371a78e3efd343a142b83c2bc404be917db9eb6bdba",
+      "sha256": "68e166afee1cd93e8b411187bcaf7a5997eaf984714363ba40e1cf6d12ea5222",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_3_witchcraft.snbt",
-      "sha256": "c1f36933bb126c9a42f3670195cfed3206d30814aa6f7f63f6117b2da6e88a56",
+      "sha256": "f594f7a1f00f3b2ad6f203739405b3b33dc92bcc9377ac7ecbf676c4e24f87f0",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_4_eldritch_doom.snbt",
-      "sha256": "b97d9e56fdf4407b881b5f36dc09e1ce2f9cda700c2bf7dfcf900078c203ea99",
+      "sha256": "c0929a5969bb8ba58eb318f70cd50e58e9cae0cba5bd83c2924afe28d6bf4ef3",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_5_ichor.snbt",
-      "sha256": "fc2eb784d3ebc9b08b420976d8739d5b1df0853f0eac5346d6f1c1694742b559",
+      "sha256": "aa410829efd13ca3bc4f14932fd8987238ac07efce4ca655e7a07ecbddaf7fb1",
       "side": "both",
       "source": "repo"
     },
     {
       "path": "config/ftbquests/quests/chapters/epoch_6_dragon_chaos.snbt",
-      "sha256": "2e9d612187a06ea2a7a77fc09861e429380352c79889532d8aedb36a1531cc87",
+      "sha256": "dee13119bb2cad4225fec5fb78e18487bdeca95b10e618bd2462de9d8aa7eab1",
       "side": "both",
       "source": "repo"
     },
@@ -947,7 +947,7 @@
     },
     {
       "path": "kubejs/client_scripts/jei_astages_sync.js",
-      "sha256": "f4d44976865629670e4b9756b57953cb2c67047016e7d61a523d012b0b8e660b",
+      "sha256": "fd4a7f56d971c90142011bcde3ede7fd55e352385039713074dbc3ef25a460d3",
       "side": "client",
       "source": "repo"
     },
@@ -1061,7 +1061,7 @@
     },
     {
       "path": "kubejs/server_scripts/stages.js",
-      "sha256": "b2486fe0b160b555cfbd2eab4c81a6c147cc7b4ce6fe4e827254bf465aeabdc1",
+      "sha256": "bb05e0ee945c275f370f92842d8ec4c28d6e332fd19f7249424353090a99d702",
       "side": "both",
       "source": "repo"
     },

@@ -509,7 +509,6 @@
           id: "7EB961FB0DB04092"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/astages add @p epoch_2"
           elevate_perms: true
           silent: true
@@ -518,7 +517,6 @@
           id: "2E7F04E465641CFA"
           type: "command"
           auto: "invisible"
-          team_reward: true
           command: "/title @p title {\"text\":\"Эпоха 2: Сумеречный Лес\",\"color\":\"dark_aqua\"}"
           elevate_perms: true
           silent: true
