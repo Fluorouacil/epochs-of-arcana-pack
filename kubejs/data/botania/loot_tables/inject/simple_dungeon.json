@@ -1,0 +1,28 @@
+{
+  "__comment": "Epochs of Arcana: removed manasteel_ingot and mana_bottle from dungeon chest loot to prevent skipping Epoch 0 Botania progression",
+  "pools": [{
+    "name": "main",
+    "rolls": 1,
+    "entries": [
+      {
+        "type": "item",
+        "name": "botania:lexicon",
+        "weight": 20
+      },
+      {
+        "type": "item",
+        "name": "botania:black_lotus",
+        "weight": 5
+      },
+      {
+        "type": "item",
+        "name": "botania:overgrowth_seed",
+        "weight": 2
+      },
+      {
+        "type": "empty",
+        "weight": 73
+      }
+    ]
+  }]
+}

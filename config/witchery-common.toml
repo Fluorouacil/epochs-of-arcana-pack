@@ -1,0 +1,119 @@
+
+[general]
+	#Seconds before the Rite of Eclipse can be performed again (0: no wait)
+	#Range: > 0
+	RiteOfEclipseCooldownInSecs = 0
+	#Secret Custom Content that hasn't been released yet. Fill with the password to enable it
+	CustomContent = "false"
+	#When true, a player inside the Mirror World can never get out once the mirror she came through is broken and nobody carries it (false: she comes out where the mirror stood)
+	TrapPlayersInMirror = false
+	#The Rite of Hell on Earth sets fires
+	AllowHellOnEarthFires = true
+	#Rites may change the biome
+	AllowBiomeModificationRituals = true
+	#Witchery's block-breaking magic respects protection mods
+	AllowInterModBlockBreakEvents = true
+	#Volatility explosions break blocks
+	AllowVolatilityPotionBlockDamage = true
+	#Blocks Nature's Power may turn into grass besides stone, sand and gravel
+	NaturesPowerReplaceableBlocks = ["minecraft:mycelium"]
+	#Only poppet shelves in the overworld, nether, end and spirit world count
+	RestrictPoppetShelvesToVanillaAndSpiritDimensions = true
+	#No taglocks from players on servers without PvP
+	RestrictTaglockCollectionOnNonPVPServers = false
+	#No taglocks from server operators
+	RestrictTaglockCollectionForOPs = false
+	#The Rite of Prior Incarnation is available
+	AllowDeathItemRecoveryRite = false
+	#The Statue of the Goddess can be crafted (otherwise it is for server admins)
+	AllowGoddessStatueRecipe = false
+	#Void bramble can be crafted
+	AllowVoidBrambleRecipe = false
+	#How visible a set man trap is to everyone but its owner (0.1 to 1)
+	#Range: 0.1 ~ 1.0
+	MantrapOpacity = 0.3
+	#Witches of your coven may visit you near your bed
+	AllowCovenWitchVisits = true
+	#Death's hood slows whoever its wearer looks at
+	AllowDeathsHoodToFreezeVictims = true
+	#Hobgoblins never despawn
+	HobgoblinDespawnBlock = true
+	#Chance (0 to 100) that a statue with fifteen worshippers calls the goblin gods itself
+	#Range: 0 ~ 100
+	HobgoblinGodSpawnChance = 10
+	#Percentage (1 to 100) of the players that must be asleep for dream catchers to work
+	#Range: 1 ~ 100
+	PercentageOfPlayersSleepingForBuff = 100
+	#Vampires level up by quests
+	AllowVampireQuests = true
+	#A wooden stake kills a sleeping vampire player
+	AllowStakingVampires = true
+	#The ritual that makes a vampire
+	AllowVampireRitual = true
+	#A vampire may also be a werewolf
+	AllowVampireWolfHybrids = true
+	#Chance (0 to 1) that a villager carries the werewolf curse in secret (no change of look) and turns into a werewolf at the full moon; 0 turns it off
+	#Range: 0.0 ~ 1.0
+	VillagerLycanthropyBaseChance = 0.05
+	#The Seer Stone, wolfsbane and silver give a werewolf villager away
+	VillagerLycanthropyReactions = true
+	#Added to that chance for a villager born to two villagers, for each parent that is a werewolf: 0.5 is +50% for one parent and +100% for both
+	#Range: 0.0 ~ 1.0
+	VillagerLycanthropyParentBonus = 0.5
+	#Chance (0 to 1) each time a vampire of level 10 is checked that witch hunters come for her
+	#Range: 0.0 ~ 1.0
+	VampireHunterSpawnChance = 0.01
+	#A level 10 werewolf can infect players
+	AllowPlayerToPlayerWolfInfection = true
+	#Minutes (5 to 30) a dead vampire's items last
+	#Range: 5 ~ 30
+	VampireDeathItemKeepAliveMins = 12
+	#Show the number beside the blood drops of the creature you look at
+	HudShowVampireTargetBloodText = false
+	#The blood bar is at the left of the screen
+	GUIOnLeft = true
+
+[worldgen]
+	#Shacks with a witch inside appear in the wild
+	GenerateShacks = true
+	#Stone circles with witches appear in the wild
+	GenerateCovens = true
+	#Wicker men appear in the wild
+	GenerateWickerMen = true
+	#Goblin huts appear in the wild
+	GenerateGoblinHuts = true
+	#The creatures a wicker man's spawner may hold; one is picked at random
+	StrawmanSpawnerRules = ["minecraft:zombie", "minecraft:zombie", "minecraft:skeleton"]
+	#Villages may have an apothecary
+	GenerateApothecaries = true
+	#Villages may have a witch hut
+	GenerateWitchHuts = true
+	#Villages may have a book shop
+	GenerateBookShops = true
+	#How often villages get a keep, against the vanilla houses (0: never)
+	#Range: 0 ~ 1000
+	TownKeepWeight = 1
+	#How often villages get a guard tower, against the vanilla houses (0: never)
+	#Range: 0 ~ 1000
+	TownGuardTowerWeight = 2
+	#Percent of villages that get a town wall (0: never, 100: always)
+	#Range: 0 ~ 100
+	TownWallPercent = 50
+	#Disease blocks vanish on their own: each check has a 1 in this chance (0: they stay)
+	#Range: 0 ~ 1000
+	DiseaseBlockRemovalChance = 10
+	#Say a short welcome message about this unofficial port in the chat when a player joins
+	ShowWelcomeMessage = true
+	#The horned huntsman and the goblin gods shimmer with an enchantment glint
+	RenderHuntsmanGlintEffect = true
+	#The Statue of Occluded Summons shields an area from the teleport rite
+	DecurseTeleportPullEnabled = false
+	#Blocks round a Statue of Occluded Summons that are shielded
+	#Range: 0 ~ 128
+	DecurseTeleportPullProtectRadius = 32
+	#The Statue of Broken Curses shields an area from curse rites
+	DecurseDirectedEnabled = false
+	#Blocks round a Statue of Broken Curses that are shielded
+	#Range: 0 ~ 128
+	DecurseDirectedProtectRadius = 32
+

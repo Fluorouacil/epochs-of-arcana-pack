@@ -1,0 +1,8 @@
+name = "AmbientSounds"
+filename = "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+hash-format = "sha256"
+hash = "63a4ea6ea11fa63982325306ae09268080c296633b6bfbf72dbd7c8514d4f114"

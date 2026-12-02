@@ -1,0 +1,8 @@
+name = "Rhino"
+filename = "rhino-forge-2001.2.3-build.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar"
+hash-format = "sha256"
+hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"

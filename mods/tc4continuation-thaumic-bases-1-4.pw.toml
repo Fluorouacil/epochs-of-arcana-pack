@@ -1,0 +1,8 @@
+name = "Thaumic Bases"
+filename = "TC4Continuation.Thaumic-Bases-1.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Bases-1.4.jar"
+hash-format = "sha256"
+hash = "5fac9714105e562eda02b8e3ed95c1fc84161a4069fd91392a7dc89a54d3982e"

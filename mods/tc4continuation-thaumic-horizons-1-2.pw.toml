@@ -1,0 +1,8 @@
+name = "Thaumic Horizons"
+filename = "TC4Continuation.Thaumic-Horizons-1.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Horizons-1.2.jar"
+hash-format = "sha256"
+hash = "193321f0a0d45242eb9f8f58a1e3654a68231fb6feabe865cd7d000b4a243083"

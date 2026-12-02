@@ -1,0 +1,416 @@
+{
+  id: "150CF8D38F22AC77"
+  group: "25C81377570130D8"
+  order_index: 14
+  filename: "side_thaum_addons"
+  title: "Тайные Аддоны Тауматургии"
+  subtitle: [
+    "Automagy, Thaumic Bases, Forbidden Magic, Thaumic Horizons, Thaumic Futures и Thaumic Tinkerer."
+  ]
+  icon: "forbidden_magic:morph_pickaxe"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "4DFDB9A5DB2661BE"
+      title: "Жаждущий Резервуар"
+      subtitle: "Эпоха 1: Automagy"
+      icon: "automagy:thirsty_tank"
+      x: -6.0d
+      y: -2.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "46CCBC42E4916176"
+      ]
+      description: [
+        "&7&oМаги прошлого презирали рутинный труд, вверяя ручьи и потоки эссенции живым сосудам и поющим кристаллам.&r"
+        ""
+        "&6Гайд:&r &bAutomagy&r расширяет тауматургию умной автоматизацией. Скрафти &eЖаждущий резервуар&r — он сам собирает жидкости вокруг себя, и &eКрасный кристалл&r (&bRedcrystal&r) для магической редстоун-логики."
+      ]
+      tasks: [
+        {
+          id: "5CA5FAC100983B16"
+          type: "item"
+          item: "automagy:thirsty_tank"
+        }
+        {
+          id: "4D92A8BD5F4243B1"
+          type: "item"
+          item: "automagy:redcrystal"
+        }
+      ]
+      rewards: [
+        {
+          id: "3FC788E7F7B801E7"
+          type: "xp"
+          xp: 140
+        }
+      ]
+    }
+    {
+      id: "1B600A99AF96A8CD"
+      title: "Умное Хранилище и Големы"
+      subtitle: "Эпоха 1: Inventarium Automagy"
+      icon: "automagy:inventarium"
+      x: -4.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "4DFDB9A5DB2661BE"
+      ]
+      description: [
+        "&7&oКогда кладовые башни переполнились свитками и слитками, архивариусы связали сундуки зеркальной нитью памяти.&r"
+        ""
+        "&6Гайд:&r Создай &eСчётный инвентариум&r и &eГолемический верстак&r, чтобы отслеживать запасы всей базы через &bмагические зеркала&r и управлять заказами с помощью &aголемов&r."
+      ]
+      tasks: [
+        {
+          id: "168C51BA73BABDEE"
+          type: "item"
+          item: "automagy:tally_inventory"
+        }
+        {
+          id: "789C5A238AEC7F73"
+          type: "item"
+          item: "automagy:golem_workbench"
+        }
+      ]
+      rewards: [
+        {
+          id: "680487B57A6D9659"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
+    {
+      id: "20F4B782AFB42190"
+      title: "Тауминитовая Металлургия"
+      subtitle: "Эпоха 1: Thaumic Bases"
+      icon: "thaumicbases:thauminite_ingot"
+      x: -6.0d
+      y: 2.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "46CCBC42E4916176"
+      ]
+      description: [
+        "&7&oПод огнём тигля таум-металл сжимается до звонкой стали, впитывая искры Вис в каждую жилку слитка.&r"
+        ""
+        "&6Гайд:&r &bThaumic Bases&r открывает закалённый магический сплав — выплавь &e6 слитков тауминита&r. Из него создаются прочные инструменты, броня и узлы &dалхимических установок&r."
+      ]
+      tasks: [
+        {
+          id: "6AB449F4127E6304"
+          type: "item"
+          item: "thaumicbases:thauminite_ingot"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "23BFDEACFB55BAD0"
+          type: "xp"
+          xp: 150
+        }
+      ]
+    }
+    {
+      id: "28D380B563D00342"
+      title: "Таумо-Револьвер и Оверчантер"
+      subtitle: "Эпоха 1: Сверхзачарование и алхимический табак"
+      icon: "thaumicbases:overchanter"
+      x: -4.0d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "20F4B782AFB42190"
+      ]
+      description: [
+        "&7&oСтаршие тауматурги пробивали древние пределы чар, не гнушаясь ни алхимического дыма, ни заряженного ствола.&r"
+        ""
+        "&6Гайд:&r Собери &eОверчантер&r, чтобы поднимать уровень чар &aвыше ванильного лимита&r, и выкуй &eТаумо-револьвер&r. Дополнительно присмотрись к трубкам и &dТабаку знаний&r для бонусов к исследованиям."
+      ]
+      tasks: [
+        {
+          id: "7FC70FC0730F2D5D"
+          type: "item"
+          item: "thaumicbases:overchanter"
+        }
+        {
+          id: "79AC2F1C4117ADC3"
+          type: "item"
+          item: "thaumicbases:revolver"
+        }
+      ]
+      rewards: [
+        {
+          id: "7903AB1CFA65D198"
+          type: "xp"
+          xp: 210
+        }
+      ]
+    }
+    {
+      id: "478D1B80C4A5A8FE"
+      title: "Семь Смертных Осколков"
+      subtitle: "Эпоха 4: Forbidden Magic"
+      icon: "forbidden_magic:wrath_shard"
+      x: -1.5d
+      y: -2.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "1B600A99AF96A8CD"
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oЗапретные трактаты шепчут: семь пороков мира оседают в кристаллах, если клинок обрывает жизнь во имя тайны.&r"
+        ""
+        "&6Гайд:&r &bForbidden Magic&r связывает &dThaumcraft&r и &aBotania&r. Добывай осколки грехов (Гнева, Зависти, Алчности) с мобов — набери &e4 Осколка Гнева&r и скрафти &eКлетку Гнева&r (&bWrath Cage&r), чтобы спавнить мобов за &dэссенцию&r."
+      ]
+      tasks: [
+        {
+          id: "5F0CE2B37602CE6B"
+          type: "item"
+          item: "forbidden_magic:wrath_shard"
+          count: 4L
+        }
+        {
+          id: "10A9B5DD0C337ABB"
+          type: "item"
+          item: "forbidden_magic:wrath_cage"
+        }
+      ]
+      rewards: [
+        {
+          id: "44DF625A327D4BFC"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "1B7C7A318A43A9E7"
+      title: "Морфические Инструменты"
+      subtitle: "Эпоха 4: Хамелеоновы кирка и меч"
+      icon: "forbidden_magic:morph_pickaxe"
+      x: 0.5d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "478D1B80C4A5A8FE"
+      ]
+      description: [
+        "&7&oКлинок хамелеона меняет облик и суть по воле владельца, пряча в одной рукояти сразу несколько судеб.&r"
+        ""
+        "&6Гайд:&r Выкуй &eМорфическую кирку&r и &eМорфический меч&r. Оба инструмента запоминают несколько независимых наборов чар и мгновенно переключаются между ними по &bShift+ПКМ&r."
+      ]
+      tasks: [
+        {
+          id: "1576F54335338AC4"
+          type: "item"
+          item: "forbidden_magic:morph_pickaxe"
+        }
+        {
+          id: "3F0D4E7630B38834"
+          type: "item"
+          item: "forbidden_magic:morph_sword"
+        }
+      ]
+      rewards: [
+        {
+          id: "5E0A24C592AAC861"
+          type: "xp"
+          xp: 520
+        }
+      ]
+    }
+    {
+      id: "1596A91FCE1874A2"
+      title: "Биомагия и Банка Существ"
+      subtitle: "Эпоха 4: Thaumic Horizons"
+      icon: "thaumichorizons:empty_syringe"
+      x: -1.5d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "28D380B563D00342"
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oКогда металл и камень стали тесны для искателей истины, они обратили свой взор к самой плоти и крови живого.&r"
+        ""
+        "&6Гайд:&r &bThaumic Horizons&r открывает биомагию: скрафти &eПустой шприц&r для сбора образцов крови и &eБанку существ&r (&bCreature Jar&r), чтобы улучшать питомцев и проводить инфузии даже на собственном теле."
+      ]
+      tasks: [
+        {
+          id: "2A117B16A4DF6544"
+          type: "item"
+          item: "thaumichorizons:empty_syringe"
+        }
+        {
+          id: "78F2CD05FE338D3F"
+          type: "item"
+          item: "thaumichorizons:creature_jar"
+        }
+      ]
+      rewards: [
+        {
+          id: "2281077B900798F4"
+          type: "xp"
+          xp: 460
+        }
+      ]
+    }
+    {
+      id: "26DA7A4B8667F90B"
+      title: "Стабилизатор Вихря"
+      subtitle: "Эпоха 4: Управление узлами ауры"
+      icon: "thaumichorizons:vortex_stabilizer"
+      x: 0.5d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "1596A91FCE1874A2"
+      ]
+      description: [
+        "&7&oДикие узлы ауры рвут ткань пространства, но укрощённый вихрь способен породить собственный карманный мир.&r"
+        ""
+        "&6Гайд:&r Собери &eСтабилизатор вихря&r и &eЭкстрактор душ&r, чтобы безопасно удерживать разломы, выжимать максимум &dВис&r из узлов ауры и создавать собственные &bкарманные планы&r."
+      ]
+      tasks: [
+        {
+          id: "61E8FE07BFA3A0C0"
+          type: "item"
+          item: "thaumichorizons:vortex_stabilizer"
+        }
+        {
+          id: "1ED255998EAE01DD"
+          type: "item"
+          item: "thaumichorizons:soul_extractor"
+        }
+      ]
+      rewards: [
+        {
+          id: "442C97C65B8A2490"
+          type: "xp"
+          xp: 540
+        }
+      ]
+    }
+    {
+      id: "4E60C014A69E5EF5"
+      title: "Пчёлы и Инжекторы Будущего"
+      subtitle: "Эпоха 4: Thaumic Futures"
+      icon: "thaumicfutures:essentia_injector"
+      x: -1.5d
+      y: 2.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "28D380B563D00342"
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oВ забытых оранжереях будущего пчёлы гудели в унисон с алхимическими трубами, не пролив ни капли Вис.&r"
+        ""
+        "&6Гайд:&r &bThaumic Futures&r приносит &eМагическую пасеку&r для работы с пчёлами и точные &eИнжекторы эссенции&r вместе с экстракторами для чистой &aавтоматизации&r без лишних протечек и порчи."
+      ]
+      tasks: [
+        {
+          id: "66F7400EDD55F49B"
+          type: "item"
+          item: "thaumicfutures:essentia_injector"
+        }
+        {
+          id: "238A7A35FD7F3254"
+          type: "item"
+          item: "thaumicfutures:magic_apiary"
+        }
+      ]
+      rewards: [
+        {
+          id: "796D601490984B62"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "11BA3C1A8A9CE3ED"
+      title: "Осмотический Чародей"
+      subtitle: "Эпоха 5: Thaumic Tinkerer"
+      icon: "thaumic_tinkerer:osmotic_enchanter"
+      x: 3.0d
+      y: -1.2d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "1B7C7A318A43A9E7"
+        "26DA7A4B8667F90B"
+        "3EA85341055225B5"
+      ]
+      description: [
+        "&7&oСлепая удача рун осталась в прошлом: совершенный алтарь впитывает чистый Вис и вкладывает в сталь точные чары.&r"
+        ""
+        "&6Гайд:&r Создай &eОсмотический стол зачарований&r из &bThaumic Tinkerer&r и окружи его &dтотемами свечей&r. Он позволяет напрямую выбирать нужные чары за расход &dВис&r из жезла без случайного перебора."
+      ]
+      tasks: [
+        {
+          id: "5373003925610E95"
+          type: "item"
+          item: "thaumic_tinkerer:osmotic_enchanter"
+        }
+      ]
+      rewards: [
+        {
+          id: "318658F7592A4573"
+          type: "xp"
+          xp: 850
+        }
+      ]
+    }
+    {
+      id: "197A66EDBF974571"
+      title: "Трансвектор и Зеркало Размещения"
+      subtitle: "Эпоха 5: Продвинутая утилитарная магия"
+      icon: "thaumic_tinkerer:transvector_interface"
+      x: 5.0d
+      y: -1.2d
+      optional: true
+      dependencies: [
+        "11BA3C1A8A9CE3ED"
+      ]
+      description: [
+        "&7&oРасстояние становится условностью, когда грань алтаря или сундука отражается в соседнем блоке пустоты.&r"
+        ""
+        "&6Гайд:&r Скрафти &eТрансвекторный интерфейс&r (&bTransvector Interface&r) и &eТрансвекторный дислокатор&r. Интерфейс дублирует грани сундука или матрицы на дистанции до &a4 блоков&r, упрощая плотные автосхемы."
+      ]
+      tasks: [
+        {
+          id: "30B902CF016DADFE"
+          type: "item"
+          item: "thaumic_tinkerer:transvector_interface"
+        }
+        {
+          id: "6DCE72BA4B66DC5B"
+          type: "item"
+          item: "thaumic_tinkerer:transvector_dislocator"
+        }
+      ]
+      rewards: [
+        {
+          id: "397BDA130841B803"
+          type: "xp"
+          xp: 800
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

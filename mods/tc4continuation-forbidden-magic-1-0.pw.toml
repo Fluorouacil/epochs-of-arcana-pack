@@ -1,0 +1,8 @@
+name = "Forbidden Magic"
+filename = "TC4Continuation.Forbidden-Magic-1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Forbidden-Magic-1.0.jar"
+hash-format = "sha256"
+hash = "362f83a90c1ba19504db6620bf06b4aea704b4ab1068adff5a2b404fd9e12b77"

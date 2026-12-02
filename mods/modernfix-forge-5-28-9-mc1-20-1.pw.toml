@@ -1,0 +1,8 @@
+name = "ModernFix"
+filename = "modernfix-forge-5.28.9+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar"
+hash-format = "sha256"
+hash = "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"

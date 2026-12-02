@@ -1,0 +1,8 @@
+name = "CodeChicken Lib"
+filename = "CodeChickenLib-1.20.1-4.4.0.528-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2gq0ALnz/versions/5zfJEMhM/CodeChickenLib-1.20.1-4.4.0.528-universal.jar"
+hash-format = "sha256"
+hash = "754240e1cd05caaf511a808ddf6fc74ece68a8fca7d94548d9ac967287f7960d"

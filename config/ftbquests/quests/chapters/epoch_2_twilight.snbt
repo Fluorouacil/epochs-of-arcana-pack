@@ -1,0 +1,714 @@
+{
+  id: "22D9E94D1239609E"
+  group: "4B1C792C85D8E63F"
+  order_index: 2
+  filename: "epoch_2_twilight"
+  title: "Эпоха 2: Сумеречный Лес"
+  subtitle: [
+    "Линейное покорение боссов Twilight Forest, перегонка эссенции и руны Botania."
+  ]
+  icon: "twilightforest:lich_trophy"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "7EF05AFC57F177AE"
+      title: "Врата Вечных Сумерек"
+      subtitle: "Активация портала Twilight Forest"
+      icon: "kubejs:twilight_catalyst"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "7AD6C1CF2782BD00"
+      ]
+      description: [
+        "&7&oВодная гладь в венке из цветов вспыхивает фиолетовым сиянием — за гранью ждёт лес, где никогда не всходит солнце.&r"
+        ""
+        "&6Гайд:&r Вырой квадрат &b2×2&r на траве, наполни водой, обсади цветами по краям и брось внутрь &dКатализатор Сумерек&r. Шагни в открывшийся портал!"
+      ]
+      tasks: [
+        {
+          id: "2E655C6471BB5C12"
+          type: "dimension"
+          dimension: "twilightforest:twilight_forest"
+        }
+      ]
+      rewards: [
+        {
+          id: "52FC46B3DEB395AD"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
+    {
+      id: "1D4A3D7C82F52A96"
+      title: "Магическая Карта Леса"
+      subtitle: "Поиск цитаделей и лабиринтов"
+      icon: "twilightforest:magic_map"
+      x: -6.0d
+      y: 0.0d
+      dependencies: [
+        "7EF05AFC57F177AE"
+      ]
+      description: [
+        "&7&oТропы Сумеречного леса петляют в вечном полумраке, но пергамент из вороньего пера безошибочно чует древние цитадели.&r"
+        ""
+        "&6Гайд:&r Создай &eМагическую карту&r из &bФокуса карты&r (воронье перо + светящаяся пыль + факел-ягода). Она покажет все замки боссов и Полые холмы."
+      ]
+      tasks: [
+        {
+          id: "2055A2C2F0BC769E"
+          type: "item"
+          item: "twilightforest:magic_map"
+        }
+      ]
+      rewards: [
+        {
+          id: "15369C40DE6B475E"
+          type: "xp"
+          xp: 150
+        }
+      ]
+    }
+    {
+      id: "3BCD863C48C930BE"
+      title: "Змей Древних Руин"
+      subtitle: "Босс 1: Нага"
+      icon: "twilightforest:naga_scale"
+      x: -4.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "1D4A3D7C82F52A96"
+      ]
+      description: [
+        "&7&oСреди заросших колонн вьётся чешуйчатый исполин — его панцирь веками отражал магию чужаков и хранил ключ к Личу.&r"
+        ""
+        "&6Гайд:&r Найди каменный двор &cНаги&r. Блокируй её рывок &bщитом&r, чтобы оглушить змея! &eЧешуя Наги&r снимает магический щит с башни Лича."
+      ]
+      tasks: [
+        {
+          id: "4FD28BF757547316"
+          type: "kill"
+          entity: "twilightforest:naga"
+          value: 1L
+        }
+        {
+          id: "4323ECF0A8CC2855"
+          type: "item"
+          item: "twilightforest:naga_scale"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "7453FC7639EA19B2"
+          type: "item"
+          item: "twilightforest:naga_trophy"
+        }
+        {
+          id: "626B829666E9DED3"
+          type: "xp"
+          xp: 260
+        }
+      ]
+    }
+    {
+      id: "19DBBFE6AA3460C1"
+      title: "Башня Некроманта"
+      subtitle: "Босс 2: Сумеречный Лич"
+      icon: "twilightforest:lich_trophy"
+      x: -2.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "3BCD863C48C930BE"
+      ]
+      description: [
+        "&7&oНа вершине мрачного шпиля Сумеречный Лич плетёт заклятия из призрачных щитов и удерживает проклятие над тремя краями.&r"
+        ""
+        "&6Гайд:&r Поднимись на вершину башни &cЛича&r. Отбивай его жемчужные снаряды обратно, чтобы разбить &b5 щитов&r! Победа над Личем снимет проклятие с Болот, Тёмного леса и Ледников."
+      ]
+      tasks: [
+        {
+          id: "49BA5ECE5024707A"
+          type: "kill"
+          entity: "twilightforest:lich"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "174685C595FD9AC3"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "429599C70E0D92D1"
+      title: "Лабиринт Болот"
+      subtitle: "Мини-босс: Грибнотавр"
+      icon: "twilightforest:minoshroom_trophy"
+      x: 0.0d
+      y: -2.2d
+      shape: "circle"
+      size: 1.15d
+      dependencies: [
+        "19DBBFE6AA3460C1"
+      ]
+      description: [
+        "&7&oВ сырых недрах болотного лабиринта властвует полузверь, варящий похлёбку от нестерпимого жара гидры.&r"
+        ""
+        "&6Гайд:&r Спустись в подземный лабиринт болот и одолей &cГрибнотавра&r. Отведай его &eМееф-строганов&r, чтобы снять защиту и не сгореть на Огненных болотах Гидры!"
+      ]
+      tasks: [
+        {
+          id: "1D209C83902702DB"
+          type: "kill"
+          entity: "twilightforest:minoshroom"
+          value: 1L
+        }
+        {
+          id: "6B6EBF091971C87E"
+          type: "item"
+          item: "twilightforest:meef_stroganoff"
+        }
+      ]
+      rewards: [
+        {
+          id: "626235A2C3627FAA"
+          type: "xp"
+          xp: 320
+        }
+      ]
+    }
+    {
+      id: "192D1F84279F8BD6"
+      title: "Огненная Пасть"
+      subtitle: "Босс 3A: Гидра"
+      icon: "twilightforest:fiery_ingot"
+      x: 2.2d
+      y: -2.2d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "429599C70E0D92D1"
+      ]
+      description: [
+        "&7&oИз пепельных болот встаёт многоглавый дракон пламени, чья кровь обжигает даже закалённую сталь.&r"
+        ""
+        "&6Гайд:&r В сердце Огненного болота тебя ждёт &cГидра&r. Бей в открытые пасти и отражай огненные бомбы обратно! Скрафти &eОгненные слитки&r из её крови."
+      ]
+      tasks: [
+        {
+          id: "7A77FC2FDC079138"
+          type: "kill"
+          entity: "twilightforest:hydra"
+          value: 1L
+        }
+        {
+          id: "28E492A72238BB7F"
+          type: "item"
+          item: "twilightforest:fiery_ingot"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "71C1BB06955A7D83"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "6F94FAF2A768B2E9"
+      title: "Склеп Рыцарей"
+      subtitle: "Босс 3B: Призрачные Рыцари"
+      icon: "twilightforest:knightmetal_ingot"
+      x: 0.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.15d
+      dependencies: [
+        "19DBBFE6AA3460C1"
+      ]
+      description: [
+        "&7&oПод густым пологом Тёмного леса спят павшие рыцари, не сложившие клинков даже после смерти.&r"
+        ""
+        "&6Гайд:&r Положи трофей на пьедестал в Тёмном лесу, чтобы открыть Крепость рыцарей. Победа над &cПризрачными рыцарями&r откроет доступ к Тёмной башне Ур-Гаста."
+      ]
+      tasks: [
+        {
+          id: "6DFD2EEEC028E641"
+          type: "kill"
+          entity: "twilightforest:knight_phantom"
+          value: 1L
+        }
+        {
+          id: "14B55591E257B33D"
+          type: "item"
+          item: "twilightforest:knightmetal_ingot"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "5C9400F6A6A53E63"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "29338F1161508AA2"
+      title: "Тёмная Башня Ур-Гаста"
+      subtitle: "Босс 3B-финал: Ур-Гаст"
+      icon: "twilightforest:carminite"
+      x: 2.2d
+      y: 0.0d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "6F94FAF2A768B2E9"
+      ]
+      description: [
+        "&7&oПод грозовыми тучами над красной башней парит колоссальный гаст, питаясь слезами и страданиями леса.&r"
+        ""
+        "&6Гайд:&r Поднимись на крышу Тёмной башни. Заряжай &eГаст-ловушки&r убитыми мелкими гастами и активируй их в нужный момент, чтобы притянуть &cУр-Гаста&r к земле и добыть &bКарминит&r."
+      ]
+      tasks: [
+        {
+          id: "2E7BD065B61BAC97"
+          type: "kill"
+          entity: "twilightforest:ur_ghast"
+          value: 1L
+        }
+        {
+          id: "2C986F481E80354A"
+          type: "item"
+          item: "twilightforest:carminite"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "668A535DA0743598"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "319C8735206B7B6E"
+      title: "Пещера Альфа-Йети"
+      subtitle: "Мини-босс 3C: Альфа-Йети"
+      icon: "twilightforest:alpha_yeti_fur"
+      x: 0.0d
+      y: 2.2d
+      shape: "circle"
+      size: 1.15d
+      dependencies: [
+        "19DBBFE6AA3460C1"
+      ]
+      description: [
+        "&7&oЛедяной вой сотрясает северные рощи — вожак снежных великанов охраняет путь к хрустальному дворцу.&r"
+        ""
+        "&6Гайд:&r В Снежном лесу одолей яростного &cАльфа-Йети&r. Из его меха сшей &bброню Йети&r — она защитит от смертельного холода Ледника Снежной Королевы."
+      ]
+      tasks: [
+        {
+          id: "351BCD90E3ABE5A1"
+          type: "kill"
+          entity: "twilightforest:alpha_yeti"
+          value: 1L
+        }
+        {
+          id: "32BA37608345397D"
+          type: "item"
+          item: "twilightforest:alpha_yeti_fur"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "293F43C48B20A0BA"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "47F9FBC2A0A0C728"
+      title: "Дворец Авроры"
+      subtitle: "Босс 3C-финал: Снежная Королева"
+      icon: "twilightforest:snow_queen_trophy"
+      x: 2.2d
+      y: 2.2d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "319C8735206B7B6E"
+      ]
+      description: [
+        "&7&oПод переливами северного сияния в чертогах из цветного льда правит холодная королева, укрытая вихрем осколков.&r"
+        ""
+        "&6Гайд:&r Покори Дворец Авроры и победи &cСнежную Королеву&r — бей снизу или в момент остановки ледяных щитов. Собери &bАрктический мех&r с ледяных стражей."
+      ]
+      tasks: [
+        {
+          id: "50DE7853DB2A8C64"
+          type: "kill"
+          entity: "twilightforest:snow_queen"
+          value: 1L
+        }
+        {
+          id: "2CE0D780A6BAE671"
+          type: "item"
+          item: "twilightforest:arctic_fur"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "6C933D178A90D99C"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "5853EC0BB41DE388"
+      title: "Бобовый Стебель в Облака"
+      subtitle: "Дополнение: Нагорье и Тролли"
+      icon: "twilightforest:magic_beans"
+      x: 4.4d
+      y: 2.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "192D1F84279F8BD6"
+        "29338F1161508AA2"
+        "47F9FBC2A0A0C728"
+      ]
+      description: [
+        "&7&oКогда падают три владыки, шторм над Нагорьем стихает, а древние семена зовут путника за облака.&r"
+        ""
+        "&6Гайд:&r После победы над тремя владыками буря над Нагорьем рассеется. Найди &eВолшебные бобы&r в пещерах троллей и вырасти стебель в Облачный коттедж!"
+      ]
+      tasks: [
+        {
+          id: "471731368FD90A84"
+          type: "item"
+          item: "twilightforest:magic_beans"
+        }
+      ]
+      rewards: [
+        {
+          id: "13D01026BBB12D14"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "6B79DF8840DA6645"
+      title: "Фонарь Пепла"
+      subtitle: "Дополнение: Гиганты и Финальный Замок"
+      icon: "twilightforest:lamp_of_cinders"
+      x: 6.4d
+      y: 2.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "5853EC0BB41DE388"
+      ]
+      description: [
+        "&7&oНад облаками дремлют великаны, а под горой замурован свет, сжигающий нерушимый терновник замка.&r"
+        ""
+        "&6Гайд:&r Забери &eКирку гиганта&r у великанов в облаках, вскрой гигантский обсидиановый сейф внизу и получи &bФонарь пепла&r, сжигающий тернии Финального замка."
+      ]
+      tasks: [
+        {
+          id: "27EE9B23F2F5BE84"
+          type: "item"
+          item: "twilightforest:giant_pickaxe"
+        }
+        {
+          id: "26D36608CC65A53B"
+          type: "item"
+          item: "twilightforest:lamp_of_cinders"
+        }
+      ]
+      rewards: [
+        {
+          id: "690376CD63B59B85"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "5B36180B263C7A5B"
+      title: "Алхимическая Печь"
+      subtitle: "Расщепление предметов на эссенцию"
+      icon: "thaumcraft:alchemy_furnace"
+      x: -4.5d
+      y: -4.0d
+      dependencies: [
+        "7EF05AFC57F177AE"
+      ]
+      description: [
+        "&7&oОбычный тигель слишком груб для тонких материй — алхимику нужна печь, обращающая вещи в чистый пар эссенции.&r"
+        ""
+        "&6Гайд:&r Пора переходить от ручного тигля к чистой эссенции! Собери &eАлхимическую печь&r — она переплавляет любые предметы в газообразные &dаспекты&r."
+      ]
+      tasks: [
+        {
+          id: "57242EC95940125C"
+          type: "item"
+          item: "thaumcraft:alchemy_furnace"
+        }
+      ]
+      rewards: [
+        {
+          id: "1925B27A5E1A2A7B"
+          type: "xp"
+          xp: 200
+        }
+      ]
+    }
+    {
+      id: "172917E641B85699"
+      title: "Перегонный Куб и Банки"
+      subtitle: "Хранение чистых аспектов"
+      icon: "thaumcraft:essentia_jar"
+      x: -2.0d
+      y: -4.0d
+      dependencies: [
+        "5B36180B263C7A5B"
+      ]
+      description: [
+        "&7&oБез хрустальных сосудов и змеевиков драгоценный пар улетучится в воздух, оставив лишь серую Порчу.&r"
+        ""
+        "&6Гайд:&r Установи &eПерегонные кубы&r (Alembic) на Алхимическую печь и запасись &eБанками для эссенции&r — без них невозможно питать Матрицу инфузии."
+      ]
+      tasks: [
+        {
+          id: "3EBD521D32BCBBBF"
+          type: "item"
+          item: "thaumcraft:alembic"
+          count: 2L
+        }
+        {
+          id: "3EFFBE1C4CD609E7"
+          type: "item"
+          item: "thaumcraft:essentia_jar"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "6C44C7F1E2209530"
+          type: "xp"
+          xp: 240
+        }
+      ]
+    }
+    {
+      id: "27A195581E9CF480"
+      title: "Трубы и Центрифуга"
+      subtitle: "Логистика эссенции Thaumcraft"
+      icon: "thaumcraft:essentia_tube"
+      x: 0.5d
+      y: -4.0d
+      dependencies: [
+        "172917E641B85699"
+      ]
+      description: [
+        "&7&oМедные жилы разносят аспекты по мастерской, а быстрая центрифуга расщепляет сложные формулы на первоэлементы.&r"
+        ""
+        "&6Гайд:&r Проложи &eТрубы для эссенции&r и поставь &eАлхимическую центрифугу&r, чтобы разделять сложные составные аспекты на базовые."
+      ]
+      tasks: [
+        {
+          id: "495E18F17B786C20"
+          type: "item"
+          item: "thaumcraft:essentia_tube"
+          count: 8L
+        }
+        {
+          id: "3B615B0FC3F57570"
+          type: "item"
+          item: "thaumcraft:alchemy_centrifuge"
+        }
+      ]
+      rewards: [
+        {
+          id: "6BAE010E1204AE5D"
+          type: "xp"
+          xp: 250
+        }
+      ]
+    }
+    {
+      id: "4F38D944143265D4"
+      title: "Рунический Алтарь"
+      subtitle: "Открытие рун Botania и Маны"
+      icon: "botania:runic_altar"
+      x: 3.0d
+      y: -4.0d
+      dependencies: [
+        "27A195581E9CF480"
+      ]
+      description: [
+        "&7&oНа каменной плите стихии огня и воды вплетаются в самоцветы, скрепляя силу цветов нерушимыми рунами.&r"
+        ""
+        "&6Гайд:&r В Эпохе 2 открыт &eРунический алтарь&r Botania! Направляй на него ману из распространителя, выкладывай реагенты и завершай крафт &bПосохом леса&r после броска &bЖизнекамня&r — &dРуны маны&r понадобятся для Печати Шабаша."
+      ]
+      tasks: [
+        {
+          id: "40EE1AF586AB8A1B"
+          type: "item"
+          item: "botania:runic_altar"
+        }
+        {
+          id: "75D9D291DB8B354F"
+          type: "item"
+          item: "botania:rune_fire"
+        }
+        {
+          id: "60E6E4AF2F3343EE"
+          type: "item"
+          item: "botania:rune_water"
+        }
+        {
+          id: "5E6C9A30BC12CC18"
+          type: "item"
+          item: "botania:rune_mana"
+        }
+      ]
+      rewards: [
+        {
+          id: "55668BC988548E04"
+          type: "xp"
+          xp: 280
+        }
+      ]
+    }
+    {
+      id: "2482BF2527C1426C"
+      title: "Латунный Век и Электричество"
+      subtitle: "Новые ступени Create + Additions"
+      icon: "create:blaze_burner"
+      x: -6.0d
+      y: 4.0d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "7EF05AFC57F177AE"
+      ]
+      description: [
+        "&7&oЖар всполохов дарит механике латунь, а медные катушки приручают первую искру электрического тока.&r"
+        ""
+        "&6Гайд:&r В Эпохе 2 открылись &eГорелка всполоха&r, &bЛатунь&r, Паровой двигатель и &bCreate Additions&r! Полную цепочку механизмов ищи в побочной главе &6«Инженерия Create»&r."
+      ]
+      tasks: [
+        {
+          id: "4792DF6CB4CF52BA"
+          type: "item"
+          item: "create:blaze_burner"
+        }
+        {
+          id: "1D4F0F9CB62FE191"
+          type: "item"
+          item: "create:brass_ingot"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "1E935F33A669A146"
+          type: "xp"
+          xp: 240
+        }
+      ]
+    }
+    {
+      id: "754F6EED8636E300"
+      title: "Печать Шабаша"
+      subtitle: "Переход в Эпоху 3: Магия Ведьмовства"
+      icon: "kubejs:coven_sigil"
+      x: 5.0d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "192D1F84279F8BD6"
+        "29338F1161508AA2"
+        "47F9FBC2A0A0C728"
+        "4F38D944143265D4"
+      ]
+      description: [
+        "&7&oРеликвии трёх владык леса, таум-металл и руны маны сплетаются в знак ковена, пробуждая древнее ведьмовство.&r"
+        ""
+        "&6Гайд:&r Сложи трофеи Сумеречного леса (Чешую Наги, Огненные слитки, Карминит, Арктический мех), Таум-металл и Руны маны Botania в &dПечать Шабаша&r."
+        "&aОткрытие Эпохи 3:&r откроется &dМагия Ведьмовства (Witchery)&r — травы, ведьмина печь, алтарь природы, котлы, дистилляторы, метла, мир снов и могущественные оккультные боссы!"
+      ]
+      tasks: [
+        {
+          id: "282B7088E0671B91"
+          type: "item"
+          item: "kubejs:coven_sigil"
+        }
+      ]
+      rewards: [
+        {
+          id: "1CB87B30A5710184"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_3"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "195B2B8EBE5B02C3"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 3: Магия Ведьмовства\",\"color\":\"green\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "1180A0472910F7E4"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:coven_sigil"
+          title: "§6✦ Открыта Эпоха 3: Магия Ведьмовства"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 3."
+        }
+        {
+          id: "4EDF96A2E766E7AC"
+          type: "item"
+          item: "witchery:book_herbology"
+        }
+        {
+          id: "70A52A63BBE2A859"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

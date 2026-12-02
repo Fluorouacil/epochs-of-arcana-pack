@@ -1,0 +1,776 @@
+{
+  id: "6A6423ACD3CE1697"
+  group: "4B1C792C85D8E63F"
+  order_index: 0
+  filename: "epoch_0_roots"
+  title: "Эпоха 0: Корни и Пробуждение"
+  subtitle: [
+    "Мир после раскола. Возроди живую магию Botania, обустрой быт и открой Таумономикон."
+  ]
+  icon: "botania:lexicon"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: false
+  quests: [
+    {
+      id: "546BB16CCED932EC"
+      title: "Пепел Старого Мира"
+      subtitle: "Начало Хроник Забытой Арканы"
+      icon: "minecraft:oak_sapling"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      description: [
+        "&7&oПосле Великого Раскола библиотеки обратились в золу, но в самой земле ещё теплится живая искра древней маны.&r"
+        ""
+        "&6Гайд:&r Древний катаклизм скрыл рецепты высшей арканы из &eJEI&r, запечатал порталы и убрал &bманасталь&r из сундуков подземелий."
+        "&aНачни с нуля:&r добудь дерево и камень, разбей лагерь и открой &eЛексикон Ботании&r — он подскажет первые шаги живой магии."
+      ]
+      tasks: [
+        {
+          id: "16899411C561E185"
+          type: "checkmark"
+          title: "Принять вызов Хроник Арканы"
+        }
+      ]
+      rewards: [
+        {
+          id: "4B0CBC3472769BF6"
+          type: "item"
+          item: "botania:lexicon"
+        }
+        {
+          id: "5F1660E1F32F729A"
+          type: "item"
+          item: "minecraft:bread"
+          count: 6
+        }
+        {
+          id: "3B7376ECC7D425EE"
+          type: "xp"
+          xp: 30
+        }
+      ]
+    }
+    {
+      id: "1304A1C14828758A"
+      title: "Первое Убежище"
+      subtitle: "Базовые припасы и выплавка"
+      icon: "minecraft:furnace"
+      x: -8.0d
+      y: -2.2d
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oХолодные сумерки опускаются на руины былого мира; пока магия спит, лишь жар очага и верный клинок хранят путника.&r"
+        ""
+        "&6Гайд:&r Собери &eВерстак&r, поставь &eПечь&r и выплавь первые &b8 железных слитков&r. Пока тайные искусства недоступны, именно железо и свет факелов спасут тебя в первую ночь."
+      ]
+      tasks: [
+        {
+          id: "148314495EBDE3F9"
+          type: "item"
+          item: "minecraft:crafting_table"
+        }
+        {
+          id: "7A0763DB4577E7AE"
+          type: "item"
+          item: "minecraft:furnace"
+        }
+        {
+          id: "139EA7A56333FA03"
+          type: "item"
+          item: "minecraft:iron_ingot"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "2EC24B1184D10FA1"
+          type: "item"
+          item: "minecraft:torch"
+          count: 16
+        }
+        {
+          id: "6836CFF5E5E4FF48"
+          type: "xp"
+          xp: 40
+        }
+      ]
+    }
+    {
+      id: "6592F99CD8987CC3"
+      title: "Искры в Лепестках"
+      subtitle: "Поиск мистических цветов Botania"
+      icon: "botania:white_mystical_flower"
+      x: -6.0d
+      y: 0.0d
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oСреди диких лугов пробиваются неземные бутоны — в их сияющих венчиках уцелела память дораскольной флоры.&r"
+        ""
+        "&6Гайд:&r Обыщи поляны и леса в поисках светящихся &dМистических цветов&r разных оттенков. Переработай их в лепестки — особенно важны &eбелые лепестки&r для очищения материи и &eкоричневые&r для первых ритуалов."
+      ]
+      tasks: [
+        {
+          id: "61695803279C7D9A"
+          type: "item"
+          item: "botania:white_petal"
+          count: 4L
+        }
+        {
+          id: "72F935D2F8FC57F1"
+          type: "item"
+          item: "botania:brown_petal"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "68BBA51C75EC1202"
+          type: "item"
+          item: "botania:flower_bag"
+        }
+        {
+          id: "768EFDA4597588F0"
+          type: "xp"
+          xp: 40
+        }
+      ]
+    }
+    {
+      id: "7D6091ECEA40CDB5"
+      title: "Лепестковый Аптекарь"
+      subtitle: "Синтез магической флоры"
+      icon: "botania:apothecary_default"
+      x: -4.0d
+      y: 0.0d
+      dependencies: [
+        "6592F99CD8987CC3"
+      ]
+      description: [
+        "&7&oДревние травники знали: вода в каменной чаше способна пробудить спящую душу цветочного семени.&r"
+        ""
+        "&6Гайд:&r Поставь &eЛепестковый аптекарь&r и налей в него &bведро воды&r. Чтобы сотворить магический цветок, брось в чашу нужные лепестки, а затем кинь &aсемена пшеницы&r."
+      ]
+      tasks: [
+        {
+          id: "742777844C7235FE"
+          type: "item"
+          item: "botania:apothecary_default"
+        }
+      ]
+      rewards: [
+        {
+          id: "20416D2783D22A7B"
+          type: "item"
+          item: "minecraft:wheat_seeds"
+          count: 4
+        }
+        {
+          id: "28CBC573B5C63819"
+          type: "xp"
+          xp: 45
+        }
+      ]
+    }
+    {
+      id: "3ACF63FE4FAD27DA"
+      title: "Чистая Маргаритка"
+      subtitle: "Первый цветок трансформации"
+      icon: "botania:pure_daisy"
+      x: -2.0d
+      y: 0.0d
+      dependencies: [
+        "7D6091ECEA40CDB5"
+      ]
+      description: [
+        "&7&oБелоснежный цветок не просит жертв — его безмолвное дыхание смывает скверну с мёртвого камня и древесины.&r"
+        ""
+        "&6Гайд:&r Сотвори в аптекаре &eЧистую маргаритку&r из &b4 белых лепестков&r и семян пшеницы. Посади её на землю и оставь вокруг свободное кольцо &a3×3&r — она будет очищать соседние блоки."
+      ]
+      tasks: [
+        {
+          id: "6A3306A4EBA0DCA6"
+          type: "item"
+          item: "botania:pure_daisy"
+        }
+      ]
+      rewards: [
+        {
+          id: "24B4C85038864009"
+          type: "xp"
+          xp: 55
+        }
+      ]
+    }
+    {
+      id: "6D4F0F4AB02B5F85"
+      title: "Живой Камень и Древо"
+      subtitle: "Основа конструкций Botania"
+      icon: "botania:livingwood_log"
+      x: 0.0d
+      y: 0.0d
+      dependencies: [
+        "3ACF63FE4FAD27DA"
+      ]
+      description: [
+        "&7&oПрикоснувшись к корням Чистой маргаритки, грубая порода оживает и начинает пульсировать тихим светом.&r"
+        ""
+        "&6Гайд:&r Окружи &eЧистую маргаритку&r обычными брёвнами и камнем. Через минуту они пропитаются тихой маной земли и превратятся в &bЖизнедерево&r и &bЖизнекамень&r."
+      ]
+      tasks: [
+        {
+          id: "149A921D91587C22"
+          type: "item"
+          item: "botania:livingwood_log"
+          count: 8L
+        }
+        {
+          id: "3F7C4DEEA79948E3"
+          type: "item"
+          item: "botania:livingrock"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "2F0ABC8A03AA9675"
+          type: "item"
+          item: "botania:livingwood_twig"
+          count: 2
+        }
+        {
+          id: "343435068660F394"
+          type: "xp"
+          xp: 70
+        }
+      ]
+    }
+    {
+      id: "6C7148658E707A26"
+      title: "Посох Леса"
+      subtitle: "Связывание потоков маны"
+      icon: "botania:twig_wand"
+      x: 0.0d
+      y: -2.2d
+      dependencies: [
+        "6D4F0F4AB02B5F85"
+      ]
+      description: [
+        "&7&oВетвь жизнедерева, свитая с лепестками, становится проводником воли друида среди незримых русел маны.&r"
+        ""
+        "&6Гайд:&r Сделай &eПосох леса&r из прутков жизнедерева и лепестков. В режиме привязки (&bShift+ПКМ&r по источнику, затем &bПКМ&r по цели) он соединяет цветы с распространителями и бассейнами."
+      ]
+      tasks: [
+        {
+          id: "1701FFFF7F679A6F"
+          type: "item"
+          item: "botania:twig_wand"
+        }
+      ]
+      rewards: [
+        {
+          id: "5AF1631120C84D87"
+          type: "xp"
+          xp: 60
+        }
+      ]
+    }
+    {
+      id: "2601E0CA84710DFC"
+      title: "Пламя Края"
+      subtitle: "Первый генератор маны"
+      icon: "botania:endoflame"
+      x: 2.0d
+      y: 0.0d
+      dependencies: [
+        "6D4F0F4AB02B5F85"
+      ]
+      description: [
+        "&7&oЭти бутоны питаются не росой, а жаром тлеющих углей, обращая обычное пламя в чистый поток маны.&r"
+        ""
+        "&6Гайд:&r Создай пару цветков &eПламя Края&r (Endoflame) в лепестковом аптекаре. Они поглощают брошенный рядом уголь, древесный уголь или блоки дерева и превращают топливо в &dману&r."
+      ]
+      tasks: [
+        {
+          id: "28941C5C580A26D4"
+          type: "item"
+          item: "botania:endoflame"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "167949F47F0382AC"
+          type: "item"
+          item: "minecraft:coal"
+          count: 16
+        }
+        {
+          id: "639099ABB70DC839"
+          type: "xp"
+          xp: 80
+        }
+      ]
+    }
+    {
+      id: "78A77C2F3BA648C1"
+      title: "Потоки и Бассейн Маны"
+      subtitle: "Сбор и хранение энергии"
+      icon: "botania:mana_pool"
+      x: 4.0d
+      y: 0.0d
+      dependencies: [
+        "2601E0CA84710DFC"
+        "6C7148658E707A26"
+      ]
+      description: [
+        "&7&oМана неуловима, как утренний туман, пока резной камень не соберёт её золотые нити в тихую гладь чаши.&r"
+        ""
+        "&6Гайд:&r Поставь &eРаспространитель маны&r рядом с Пламенем Края и направь его луч в &eБассейн маны&r. Привяжи цветки к распространителю, а распространитель — к бассейну с помощью &bПосоха леса&r."
+      ]
+      tasks: [
+        {
+          id: "3666AF5C9D3618E4"
+          type: "item"
+          item: "botania:mana_spreader"
+        }
+        {
+          id: "5BBFEE9FFCBB7D14"
+          type: "item"
+          item: "botania:mana_pool"
+        }
+      ]
+      rewards: [
+        {
+          id: "211E15AB1A09D6CB"
+          type: "item"
+          item: "botania:mana_bottle"
+        }
+        {
+          id: "3844A2399A845F03"
+          type: "xp"
+          xp: 100
+        }
+      ]
+    }
+    {
+      id: "246737076C6D06B0"
+      title: "Закалка Манасталью"
+      subtitle: "Первый магический металл"
+      icon: "botania:manasteel_ingot"
+      x: 6.0d
+      y: 0.0d
+      dependencies: [
+        "78A77C2F3BA648C1"
+      ]
+      description: [
+        "&7&oОбычная руда хрупка перед силами Забытой Арканы, но в водах бассейна железо обретает сияние и стойкость.&r"
+        ""
+        "&6Гайд:&r Накопи энергию в &eБассейне маны&r и брось туда железные слитки (&bQ&r). Железо впитает ману и станет &bМанасталью&r — её нельзя найти в сундуках, поэтому путь через цветы обязателен!"
+      ]
+      tasks: [
+        {
+          id: "57B657DA73931CFE"
+          type: "item"
+          item: "botania:manasteel_ingot"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "6FF2EEB8C28159E5"
+          type: "xp"
+          xp: 120
+        }
+      ]
+    }
+    {
+      id: "4260139733443D65"
+      title: "Алмаз и Жемчуг Маны"
+      subtitle: "Концентрация энергии в кристаллах"
+      icon: "botania:mana_diamond"
+      x: 6.0d
+      y: -2.2d
+      dependencies: [
+        "246737076C6D06B0"
+      ]
+      description: [
+        "&7&oКристаллы и око Края жадно пьют концентрированную силу, превращаясь в сосуды для тончайших чар.&r"
+        ""
+        "&6Гайд:&r Окуни &bалмаз&r и &bжемчуг Края&r в наполненный &eБассейн маны&r. Полученные &dМана-алмаз&r и &dМана-жемчуг&r откроют доступ к кольцам, инструментам и сложным рецептам."
+      ]
+      tasks: [
+        {
+          id: "1EE5A80072CB41E0"
+          type: "item"
+          item: "botania:mana_diamond"
+          count: 2L
+        }
+        {
+          id: "55237C13C888C546"
+          type: "item"
+          item: "botania:mana_pearl"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "1D6315BE6843559D"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "3EC2A1E220312BD0"
+      title: "Снаряжение из Манастали"
+      subtitle: "Подготовка к опасностям Эпохи 1"
+      icon: "botania:manasteel_chestplate"
+      x: 8.0d
+      y: -2.2d
+      dependencies: [
+        "4260139733443D65"
+      ]
+      description: [
+        "&7&oДоспех, омытый живым светом, словно срастается с носителем и сам затягивает царапины в бою.&r"
+        ""
+        "&6Гайд:&r Выкуй &eКирку&r и &eНагрудник из манастали&r. Они прочнее железа и автоматически чинятся, если носить в инвентаре наполненный &dПланшет маны&r."
+      ]
+      tasks: [
+        {
+          id: "727AC4E5F4DE287D"
+          type: "item"
+          item: "botania:manasteel_pick"
+        }
+        {
+          id: "191AF7ED9515AD92"
+          type: "item"
+          item: "botania:manasteel_chestplate"
+        }
+      ]
+      rewards: [
+        {
+          id: "21888268519B6D93"
+          type: "item"
+          item: "botania:mana_tablet"
+        }
+        {
+          id: "5F371A0A737CCFD0"
+          type: "xp"
+          xp: 140
+        }
+      ]
+    }
+    {
+      id: "3FBEC047361DB19D"
+      title: "Наконечники и Стержень"
+      subtitle: "Заготовка для первого жезла"
+      icon: "thaumcraft:wand_cap_iron"
+      x: 8.0d
+      y: 0.0d
+      dependencies: [
+        "246737076C6D06B0"
+      ]
+      description: [
+        "&7&oПрежде чем заговорить с аспектами мироздания, мастер должен выточить послушный проводник для Вис.&r"
+        ""
+        "&6Гайд:&r Изготовь пару &eЖелезных наконечников жезла&r и запаси &bПрутки жизнедерева&r. Собрав манасталь и лепестки, ты почти готов воссоздать утраченный &dТаумономикон&r."
+      ]
+      tasks: [
+        {
+          id: "40112D83CB89F0DD"
+          type: "item"
+          item: "thaumcraft:wand_cap_iron"
+          count: 2L
+        }
+        {
+          id: "2BC27CB419B42746"
+          type: "item"
+          item: "botania:livingwood_twig"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "7DB59743B7699609"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "46CCBC42E4916176"
+      title: "Книга Запретных Знаний"
+      subtitle: "Переход в Эпоху 1: Аспекты и Тауматургия"
+      icon: "thaumcraft:thaumonomicon"
+      x: 10.5d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "3FBEC047361DB19D"
+        "3EC2A1E220312BD0"
+      ]
+      description: [
+        "&7&oПереплёт оживает под пальцами, а на пустых страницах проступают чернила древних магов — завеса первой эпохи падает.&r"
+        ""
+        "&6Гайд:&r Объедини обычную книгу, манасталь, жизнедерево и мистические лепестки, чтобы воссоздать &dТаумономикон&r, а затем собери стартовый &eЖезл&r из прутка жизнедерева."
+        "&aОткрытие Эпохи 1:&r после завершения квеста откроются &eThaumcraft 4C&r, &bAutomagy&r, &bThaumic Bases&r, &bTom's Simple Storage&r и первые боссы!"
+      ]
+      tasks: [
+        {
+          id: "35E004BA7C5AC5F2"
+          type: "item"
+          item: "thaumcraft:thaumonomicon"
+        }
+        {
+          id: "6D268797AE67DAED"
+          type: "item"
+          item: "thaumcraft:casting_wand"
+        }
+      ]
+      rewards: [
+        {
+          id: "63329D2E1671596A"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_1"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "2BB28C530805F786"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 1: Аспекты и Тауматургия\",\"color\":\"gold\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "3F372A242535CC14"
+          type: "toast"
+          auto: "enabled"
+          icon: "thaumcraft:thaumonomicon"
+          title: "§6✦ Открыта Эпоха 1: Аспекты и Тауматургия"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 1."
+        }
+        {
+          id: "30DCD5876C02D522"
+          type: "item"
+          item: "thaumcraft:salis_mundus"
+          count: 4
+        }
+        {
+          id: "2F83545D7BAF7BB2"
+          type: "xp"
+          xp: 250
+        }
+      ]
+    }
+    {
+      id: "30605D0BA924B6A3"
+      title: "Домашний Очаг"
+      subtitle: "Начало кулинарии Farmer's Delight"
+      icon: "farmersdelight:cooking_pot"
+      x: -6.0d
+      y: -2.2d
+      dependencies: [
+        "1304A1C14828758A"
+      ]
+      description: [
+        "&7&oДаже величайший маг не выдержит странствий без горячей похлёбки, наваристого супа и уюта над огнём.&r"
+        ""
+        "&6Гайд:&r Поставь &eРазделочную доску&r и &eКотелок&r на плиту или костёр. Полную цепочку рецептов, ферм и рюкзаков смотри в побочной главе &6«Быт, Кулинария и Хранилища»&r."
+      ]
+      tasks: [
+        {
+          id: "760AD32EB37BDA0D"
+          type: "item"
+          item: "farmersdelight:cutting_board"
+        }
+        {
+          id: "2FF87DBEA63CFECA"
+          type: "item"
+          item: "farmersdelight:cooking_pot"
+        }
+      ]
+      rewards: [
+        {
+          id: "32FBBFE02123BF20"
+          type: "item"
+          item: "farmersdelight:iron_knife"
+        }
+        {
+          id: "26983809050197A5"
+          type: "xp"
+          xp: 60
+        }
+      ]
+    }
+    {
+      id: "45E640E2A18EAA0B"
+      title: "Шестерни и Вода"
+      subtitle: "Первые механизмы Create"
+      icon: "create:water_wheel"
+      x: -6.0d
+      y: 2.2d
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oРечной поток крутит деревянные лопасти, пробуждая забытое искусство механиков старой Арканы.&r"
+        ""
+        "&6Гайд:&r Сплавь андезит с железом в &eАндезитовый сплав&r и установи &bВодяное колесо&r. Дальнейшее развитие кинетики и станков ждёт тебя в главе &6«Инженерия Create»&r."
+      ]
+      tasks: [
+        {
+          id: "22E2AE2750B7B20C"
+          type: "item"
+          item: "create:andesite_alloy"
+          count: 8L
+        }
+        {
+          id: "79F654B4A339975A"
+          type: "item"
+          item: "create:water_wheel"
+        }
+      ]
+      rewards: [
+        {
+          id: "20E0DA0A430D4AA4"
+          type: "item"
+          item: "create:wrench"
+        }
+        {
+          id: "5A3EB47379DDCAAB"
+          type: "xp"
+          xp: 65
+        }
+      ]
+    }
+    {
+      id: "57CA0791F57B91DA"
+      title: "Ковка Пластин"
+      subtitle: "Механический пресс и миксер"
+      icon: "create:mechanical_press"
+      x: -4.0d
+      y: 2.2d
+      dependencies: [
+        "45E640E2A18EAA0B"
+      ]
+      description: [
+        "&7&oТяжёлый молот и медная чаша работают в такт воде, послушно обращая слитки в ровные листы металла.&r"
+        ""
+        "&6Гайд:&r &eМеханический пресс&r расплющивает слитки в пластины, а &eМеханический миксер&r с чашей готовит сплавы и заготовки для будущих эпох."
+      ]
+      tasks: [
+        {
+          id: "79F652668AFBE0AE"
+          type: "item"
+          item: "create:mechanical_press"
+        }
+        {
+          id: "2C9F46C849B104CE"
+          type: "item"
+          item: "create:mechanical_mixer"
+        }
+      ]
+      rewards: [
+        {
+          id: "58818E9C1D891C9B"
+          type: "xp"
+          xp: 85
+        }
+      ]
+    }
+    {
+      id: "591ECC4565D44BAF"
+      title: "В Дорогу: Рюкзак"
+      subtitle: "Sophisticated Backpacks"
+      icon: "sophisticatedbackpacks:backpack"
+      x: -6.0d
+      y: 4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "45E640E2A18EAA0B"
+      ]
+      description: [
+        "&7&oТропы в поисках руин полны диковинок, и скромные карманы путника быстро не выдерживают тяжести находок.&r"
+        ""
+        "&6Гайд:&r Сшей &eРюкзак путешественника&r, чтобы унести всю добычу из пещер и руин. Модули расширения и улучшения описаны в побочной ветке быта."
+      ]
+      tasks: [
+        {
+          id: "36ACD9B118578CED"
+          type: "item"
+          item: "sophisticatedbackpacks:backpack"
+        }
+      ]
+      rewards: [
+        {
+          id: "155BE2CBB6A6763E"
+          type: "item"
+          item: "sophisticatedbackpacks:pickup_upgrade"
+        }
+        {
+          id: "38F880732A529241"
+          type: "xp"
+          xp: 60
+        }
+      ]
+    }
+    {
+      id: "63C793ADB2A40D13"
+      title: "Нити Пространства"
+      subtitle: "Путеводные камни Waystones"
+      icon: "waystones:waystone"
+      x: -4.0d
+      y: 4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "591ECC4565D44BAF"
+      ]
+      description: [
+        "&7&oРезные обелиски помнят шаги странников и сшивают далёкие края света незримой путеводной нитью.&r"
+        ""
+        "&6Гайд:&r Устанавливай &eПутеводные камни&r у базы и в редких биомах, чтобы мгновенно возвращаться с добычей с помощью &bКамня телепортации&r."
+      ]
+      tasks: [
+        {
+          id: "6760454F9A824CA6"
+          type: "item"
+          item: "waystones:waystone"
+        }
+        {
+          id: "3A55BFB22AF13647"
+          type: "item"
+          item: "waystones:warp_stone"
+        }
+      ]
+      rewards: [
+        {
+          id: "50587D0B2EF94DDE"
+          type: "item"
+          item: "waystones:warp_scroll"
+          count: 4
+        }
+        {
+          id: "245B386F5BCC7DCC"
+          type: "xp"
+          xp: 75
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

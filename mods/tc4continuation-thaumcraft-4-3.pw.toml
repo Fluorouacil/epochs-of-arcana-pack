@@ -1,0 +1,8 @@
+name = "Thaumcraft 4: Continuation"
+filename = "TC4Continuation.Thaumcraft-4.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumcraft-4.3.jar"
+hash-format = "sha256"
+hash = "e1dbbe6c83ab24bee40d956aec61a380518914fd5b711375b39cc8b2194453d9"

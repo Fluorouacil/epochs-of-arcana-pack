@@ -1,0 +1,8 @@
+name = "brutalbosses mod"
+filename = "brutalbosses-1.20.1-8.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9815/512/brutalbosses-1.20.1-8.7.jar"
+hash-format = "sha256"
+hash = "4824d38da92d31e42aa5c6933707dec67a91f14d41cfbc1bac6972c3596b36eb"

@@ -1,0 +1,8 @@
+name = "MezzConfig GUI"
+filename = "mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOHUKqOz/versions/rHGm7e23/mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar"
+hash-format = "sha256"
+hash = "de599bc1aa050d1673a128fc67eb30fc36115ae31c57f70f07dbf834f42e87b0"

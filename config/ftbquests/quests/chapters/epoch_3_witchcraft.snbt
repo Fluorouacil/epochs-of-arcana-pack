@@ -1,0 +1,1457 @@
+{
+  id: "77E560AFE53507B5"
+  group: "4B1C792C85D8E63F"
+  order_index: 3
+  filename: "epoch_3_witchcraft"
+  title: "Эпоха 3: Магия Ведьмовства"
+  subtitle: [
+    "Ведьмина печь, Алтарь природы, Котёл, Дистиллятор, Прялка, Ритуальные круги, Мир Снов, Боссы и выбор 1 из 3 путей: Вампир, Оборотень или Охотник на монстров."
+  ]
+  icon: "witchery:witch_hat"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "2809E8294592FA71"
+      title: "Гримуары Ведьмовства"
+      subtitle: "Первые шаги в Witchery"
+      icon: "witchery:book_oven"
+      x: -9.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "754F6EED8636E300"
+      ]
+      description: [
+        "&7&oПечать Шабаша всколыхнула корни старых лесов, и забытые знания ведьм всплыли из-под пепла хроник.&r"
+        ""
+        "&6Гайд:&r Скрафти оба базовых гримуара &dWitchery&r — &eКнигу травоведения&r и &eТрактат о ведьминой печи&r. В них подробно разобраны все растения, дистилляция и первые ритуалы."
+      ]
+      tasks: [
+        {
+          id: "532FECBEDBAB47EC"
+          type: "item"
+          item: "witchery:book_herbology"
+        }
+        {
+          id: "1F4A3C55C0B7C285"
+          type: "item"
+          item: "witchery:book_oven"
+        }
+      ]
+      rewards: [
+        {
+          id: "40E2D94F7B3D18E6"
+          type: "item"
+          item: "witchery:clay_jar"
+          count: 8
+        }
+        {
+          id: "3126C9F55A0E4009"
+          type: "xp"
+          xp: 300
+        }
+      ]
+    }
+    {
+      id: "478BE1395079D08A"
+      title: "Ядовитый Сад"
+      subtitle: "Сбор мандрагоры, белладонны и артишока"
+      icon: "witchery:mandrake_root"
+      x: -7.0d
+      y: 0.0d
+      dependencies: [
+        "2809E8294592FA71"
+      ]
+      description: [
+        "&7&oПод лунным светом прорастают ядовитые корни, чей пронзительный крик способен свести с ума неосторожного путника.&r"
+        ""
+        "&6Гайд:&r Выбей семена из высокой травы или найди дикие кусты: вырасти &eМандрагору&r, &eБелладонну&r и &eВодяной артишок&r. &cОсторожно:&r днём мандрагора оживает и оглушает криком — заранее надень &eНаушники&r (&bEarmuffs&r)!"
+      ]
+      tasks: [
+        {
+          id: "29BE1A6FE3AB355F"
+          type: "item"
+          item: "witchery:earmuffs"
+        }
+        {
+          id: "4752527FF76DE359"
+          type: "item"
+          item: "witchery:mandrake_root"
+          count: 2L
+        }
+        {
+          id: "220C01E8F2F654D3"
+          type: "item"
+          item: "witchery:belladonna"
+          count: 2L
+        }
+        {
+          id: "672D1AB540AC6A42"
+          type: "item"
+          item: "witchery:artichoke"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "64136D08F545E1D2"
+          type: "item"
+          item: "witchery:snowbell_seeds"
+          count: 2
+        }
+        {
+          id: "23857FAE2EED6ECB"
+          type: "xp"
+          xp: 320
+        }
+      ]
+    }
+    {
+      id: "259C59B896DAEEC4"
+      title: "Ведьмина Печь и Глиняные Кувшины"
+      subtitle: "Перегонка древесных эссенций"
+      icon: "witchery:witches_oven"
+      x: -5.0d
+      y: 0.0d
+      dependencies: [
+        "478BE1395079D08A"
+      ]
+      description: [
+        "&7&oДым живых саженцев хранит дыхание древних рощ — стоит лишь поймать его в обожжённую глину.&r"
+        ""
+        "&6Гайд:&r Установи &eВедьмину печь&r (&bWitches' Oven&r) и загрузи в нижний слот &eГлиняные кувшины&r (&bClay Jars&r). Обжигай саженцы дуба, берёзы, рябины или боярышника, чтобы получать &eДревесную золу&r и редкие пары в кувшинах."
+      ]
+      tasks: [
+        {
+          id: "7AEBAC7400D732AC"
+          type: "item"
+          item: "witchery:witches_oven"
+        }
+        {
+          id: "36D7109AB7F121F4"
+          type: "item"
+          item: "witchery:clay_jar"
+          count: 8L
+        }
+        {
+          id: "42972D200D75B1C4"
+          type: "item"
+          item: "witchery:wood_ash"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "7486DBCC9A24CFE8"
+          type: "xp"
+          xp: 340
+        }
+      ]
+    }
+    {
+      id: "63FA2B66E979FEC1"
+      title: "Дымовые Воронки"
+      subtitle: "Повышение шанса получения паров"
+      icon: "witchery:filtered_fume_funnel"
+      x: -5.0d
+      y: -2.2d
+      dependencies: [
+        "259C59B896DAEEC4"
+      ]
+      description: [
+        "&7&oМастера ковена не дают эссенции рассеяться в ветре — каждый выдох огня направляется в сосуд.&r"
+        ""
+        "&6Гайд:&r Пристрой сбоку или сверху к &eВедьминой печи&r до двух &eДымовых воронок&r (ещё лучше — с &eФильтром&r). Они заметно ускоряют переплавку и повышают шанс уловить пары в кувшины."
+      ]
+      tasks: [
+        {
+          id: "53FFF4AA4BA1353B"
+          type: "item"
+          item: "witchery:fume_funnel"
+        }
+      ]
+      rewards: [
+        {
+          id: "16B152167EE05460"
+          type: "item"
+          item: "witchery:fume_filter"
+        }
+        {
+          id: "6D7D75AC2A729172"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "36AA802234D91731"
+      title: "Дыхание Стихий"
+      subtitle: "Четыре базовых пара Ведьминой печи"
+      icon: "witchery:breath_of_the_goddess"
+      x: -3.0d
+      y: -2.2d
+      dependencies: [
+        "63FA2B66E979FEC1"
+      ]
+      description: [
+        "&7&oКаждая порода дерева шепчет на своём языке; в стеклянных и глиняных сосудах оседают души старого леса.&r"
+        ""
+        "&6Гайд:&r Перегоняй саженцы разных деревьев в &eВедьминой печи&r с кувшинами: &bдуб&r даёт &eВыдох Рогатого&r, &bберёза&r — &eДыхание Богини&r, &bель&r — &eНамёк возрождения&r, а &bрябина или ольха&r — &eДуновение магии&r."
+      ]
+      tasks: [
+        {
+          id: "2C33819EBDFD1975"
+          type: "item"
+          item: "witchery:exhale_of_the_horned_one"
+        }
+        {
+          id: "40CE8160DFECA67B"
+          type: "item"
+          item: "witchery:breath_of_the_goddess"
+        }
+        {
+          id: "651843C7CB5F5FB1"
+          type: "item"
+          item: "witchery:whiff_of_magic"
+        }
+      ]
+      rewards: [
+        {
+          id: "5C8C435A3D0C9D30"
+          type: "item"
+          item: "witchery:hint_of_rebirth"
+          count: 2
+        }
+        {
+          id: "6CE9419F57ADE0E8"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "15ADCDB09A260D12"
+      title: "Ведьмин Котёл"
+      subtitle: "Освящение котла пастой"
+      icon: "witchery:cauldron"
+      x: -3.0d
+      y: 0.0d
+      dependencies: [
+        "259C59B896DAEEC4"
+      ]
+      description: [
+        "&7&oОбычное железо оживает лишь тогда, когда его окропят пастой из четырёх запретных семян над живым пламенем.&r"
+        ""
+        "&6Гайд:&r Соедини семена белладонны, мандрагоры, артишока и подснежника в &eПасту помазания&r (&bAnointing Paste&r). Поставь ванильный котёл над огнём, нажми по нему &bПКМ&r пастой и залей водой — он станет &eВедьминым котлом&r."
+      ]
+      tasks: [
+        {
+          id: "5A68B68DD0E542A5"
+          type: "item"
+          item: "witchery:annointing_paste"
+        }
+        {
+          id: "21AF9D6B5DC50B05"
+          type: "item"
+          item: "witchery:cauldron"
+        }
+      ]
+      rewards: [
+        {
+          id: "6541125B47BD675E"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "13BC6E5B83D95999"
+      title: "Мутандис и Священные Деревья"
+      subtitle: "Рябина, Ольха и Боярышник"
+      icon: "witchery:mutandis"
+      x: -1.0d
+      y: 0.0d
+      dependencies: [
+        "15ADCDB09A260D12"
+      ]
+      description: [
+        "&7&oИзменчивый отвар переписывает саму плоть растений, пробуждая породы, исчезнувшие после Великого Раскола.&r"
+        ""
+        "&6Гайд:&r Свари &eМутандис&r (&bMutandis&r) в Ведьмином котле и применяй его &bПКМ&r на обычные саженцы, траву или цветы, чтобы вывести священные деревья — &eРябину&r, &eОльху&r, &eБоярышник&r, а также &eЯнтарный мох&r."
+      ]
+      tasks: [
+        {
+          id: "69554D7D59167925"
+          type: "item"
+          item: "witchery:mutandis"
+          count: 4L
+        }
+        {
+          id: "3D4C687D89781B80"
+          type: "item"
+          item: "witchery:rowan_sapling"
+        }
+        {
+          id: "39B30A2EAFDF79AD"
+          type: "item"
+          item: "witchery:alder_sapling"
+        }
+        {
+          id: "7077413B8DA34CA0"
+          type: "item"
+          item: "witchery:hawthorn_sapling"
+        }
+      ]
+      rewards: [
+        {
+          id: "313C42F29750551A"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "4C933C25DCCDA427"
+      title: "Алтарь Природы"
+      subtitle: "Сердце энергии Witchery (AP)"
+      icon: "witchery:altar"
+      x: -3.0d
+      y: -4.4d
+      dependencies: [
+        "36AA802234D91731"
+      ]
+      description: [
+        "&7&oАлая ткань алтаря собирает тихое дыхание рощ и трав, превращая живую природу в силу обрядов.&r"
+        ""
+        "&6Гайд:&r Поставь &b6&r блоков &eАлтаря&r прямоугольником &b2x3&r — он покроется красной скатертью. Алтарь черпает &dAltar Power (AP)&r из всех растений, посевов и деревьев (особенно рябины, ольхи и боярышника) в радиусе &b14-16 блоков&r."
+      ]
+      tasks: [
+        {
+          id: "3C9B45D0A3CC9759"
+          type: "item"
+          item: "witchery:altar"
+          count: 6L
+        }
+      ]
+      rewards: [
+        {
+          id: "46638FDDD235A0FF"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "1289C1F2EDDE0433"
+      title: "Усилители Алтаря"
+      subtitle: "Чаша, Канделябр, Артана и Пентакль"
+      icon: "witchery:chalice"
+      x: -1.0d
+      y: -4.4d
+      dependencies: [
+        "4C933C25DCCDA427"
+      ]
+      description: [
+        "&7&oПустой камень не удержит великую силу — лишь ритуальные реликвии превращают алтарь в бездонную чашу.&r"
+        ""
+        "&6Гайд:&r Размести на Алтаре усилители, чтобы поднять потолок выше &b4000-7000 AP&r: &eНаполненную чашу&r, &eКанделябр&r, &eАртану&r, &eПентакль&r и череп или голову моба (а в будущем — даже &dЯйцо дракона&r)."
+      ]
+      tasks: [
+        {
+          id: "40AFAB41226DB2C1"
+          type: "item"
+          item: "witchery:filled_chalice"
+        }
+        {
+          id: "2A70B662E2C4AEAE"
+          type: "item"
+          item: "witchery:candelabra"
+        }
+        {
+          id: "3EA15B7643D7D96C"
+          type: "item"
+          item: "witchery:arthana"
+        }
+        {
+          id: "3635BC710581A103"
+          type: "item"
+          item: "witchery:pentacle"
+        }
+      ]
+      rewards: [
+        {
+          id: "74D4BAC29897C2BC"
+          type: "xp"
+          xp: 430
+        }
+      ]
+    }
+    {
+      id: "53F0CE9117A80E78"
+      title: "Высшая Мутация"
+      subtitle: "Mutandis Extremis для редких культур"
+      icon: "witchery:mutandis_extremis"
+      x: 1.0d
+      y: 0.0d
+      dependencies: [
+        "13BC6E5B83D95999"
+        "1289C1F2EDDE0433"
+      ]
+      description: [
+        "&7&oКогда обычная мутация бессильна, в отвар вливают силу алтаря, срывая последние замки эволюции флоры.&r"
+        ""
+        "&6Гайд:&r Используя энергию заряженного &eАлтаря&r, свари в Ведьмином котле &eMutandis Extremis&r. Он открывает редчайшие ведьминские культуры и входит в рецепт &6Печати Забытых Тайн&r."
+      ]
+      tasks: [
+        {
+          id: "2F72E300A8050DD1"
+          type: "item"
+          item: "witchery:mutandis_extremis"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "2C2F2CCADB6A25CE"
+          type: "xp"
+          xp: 400
+        }
+      ]
+    }
+    {
+      id: "44FAF0AC16C65F14"
+      title: "Ведьмин Котелок и Мантия"
+      subtitle: "Варка настоев, мазей и супов"
+      icon: "witchery:kettle"
+      x: -1.0d
+      y: 2.2d
+      dependencies: [
+        "15ADCDB09A260D12"
+      ]
+      description: [
+        "&7&oТкань, пропитанная травяными парами, сближает чародея с огнём котелка и умножает щедрость варева.&r"
+        ""
+        "&6Гайд:&r Установи &eКотелок&r (&bKettle&r) над источником огня в радиусе действия &eАлтаря&r. Надень &eШляпу ведьмы&r и &eМантию ведьмы&r перед варкой — они повышают выход настоев и мазей."
+      ]
+      tasks: [
+        {
+          id: "6F5A9BFA1D9EF951"
+          type: "item"
+          item: "witchery:kettle"
+        }
+        {
+          id: "1A1BADD4367A470C"
+          type: "item"
+          item: "witchery:witch_hat"
+        }
+        {
+          id: "375E7B08C933EA31"
+          type: "item"
+          item: "witchery:witch_robes"
+        }
+      ]
+      rewards: [
+        {
+          id: "186AFDA5250DD93A"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+    {
+      id: "1C26DAE46FF16BEA"
+      title: "Дистиллятор"
+      subtitle: "Тонкая очистка алхимических паров"
+      icon: "witchery:distillery"
+      x: 1.0d
+      y: 2.2d
+      dependencies: [
+        "44FAF0AC16C65F14"
+      ]
+      description: [
+        "&7&oХолодное стекло расщепляет дым на чистые слёзы и едкие яды, недоступные грубому огню печи.&r"
+        ""
+        "&6Гайд:&r Поставь &eДистиллятор&r рядом с &eАлтарем&r (для работы нужна энергия AP) и перегоняй пары с реагентами, чтобы получить &eМасло купороса&r, &eАлмазный пар&r, &eАромат чистоты&r, &eЗловоние несчастья&r и &eСлезу Богини&r."
+      ]
+      tasks: [
+        {
+          id: "723E4016EF235106"
+          type: "item"
+          item: "witchery:distillery"
+        }
+        {
+          id: "43E11554FD464A14"
+          type: "item"
+          item: "witchery:oil_of_vitriol"
+        }
+        {
+          id: "5BC3A5ED149191D7"
+          type: "item"
+          item: "witchery:diamond_vapour"
+        }
+        {
+          id: "4C28D5BD3B7DA043"
+          type: "item"
+          item: "witchery:odour_of_purity"
+        }
+      ]
+      rewards: [
+        {
+          id: "3FDA216C11DCDD69"
+          type: "item"
+          item: "witchery:tear_of_the_goddess"
+        }
+        {
+          id: "544C39D5FC752F13"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "30CDDF3762ADA216"
+      title: "Волшебная Прялка"
+      subtitle: "Золотая нить и ткани для талисманов"
+      icon: "witchery:spinning_wheel"
+      x: 3.0d
+      y: 2.2d
+      dependencies: [
+        "1C26DAE46FF16BEA"
+      ]
+      description: [
+        "&7&oВеретено крутится само, сплетая обычную солому и магический дым в сияющие нити судьбы.&r"
+        ""
+        "&6Гайд:&r Размести &eПрялку&r (&bSpinning Wheel&r) в радиусе &eАлтаря&r. Спряди из снопов сена и &eДуновения магии&r &eЗолотую нить&r — она служит основой для кукол защиты и оккультных оберегов."
+      ]
+      tasks: [
+        {
+          id: "2B19F6284491171A"
+          type: "item"
+          item: "witchery:spinning_wheel"
+        }
+        {
+          id: "39127C5CEAB2A58C"
+          type: "item"
+          item: "witchery:golden_thread"
+          count: 3L
+        }
+      ]
+      rewards: [
+        {
+          id: "7478821D8917FC1B"
+          type: "xp"
+          xp: 400
+        }
+      ]
+    }
+    {
+      id: "43D01612229FFAA5"
+      title: "Таглок и Куклы Защиты"
+      subtitle: "Страховка от смерти и проклятий"
+      icon: "witchery:death_protection_poppet"
+      x: 5.0d
+      y: 2.2d
+      dependencies: [
+        "30CDDF3762ADA216"
+      ]
+      description: [
+        "&7&oТряпичный двойник принимает удар судьбы на себя, обманывая саму костлявую в миг гибели.&r"
+        ""
+        "&6Гайд:&r Собери свой образец в &eTaglock Kit&r (&bShift+ПКМ&r по своей кровати), сшей &eКуклу&r и &eКуклу защиты от смерти&r и привяжи её к себе в крафте. Носи её в инвентаре или храни на &eПолке для кукол&r — она спасёт от смертельного удара."
+      ]
+      tasks: [
+        {
+          id: "1E31F77E0E534A30"
+          type: "item"
+          item: "witchery:taglock_kit"
+        }
+        {
+          id: "43E969D1DC22694B"
+          type: "item"
+          item: "witchery:poppet"
+        }
+        {
+          id: "1625C86D767C8C12"
+          type: "item"
+          item: "witchery:death_protection_poppet"
+        }
+      ]
+      rewards: [
+        {
+          id: "300954127FE2A572"
+          type: "item"
+          item: "witchery:poppet_shelf"
+        }
+        {
+          id: "4B3D4F619F27FE65"
+          type: "xp"
+          xp: 440
+        }
+      ]
+    }
+    {
+      id: "5189880DE8C42BD2"
+      title: "Полёт на Метле"
+      subtitle: "Зачарованная метла ведьмы"
+      icon: "witchery:broom_enchanted"
+      x: 5.0d
+      y: 4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "43D01612229FFAA5"
+      ]
+      description: [
+        "&7&oКогда ветви метлы пропитаны лётной мазью, ночное небо становится открытой дорогой для ведьмы.&r"
+        ""
+        "&6Гайд:&r Свари &eЛетучую мазь&r (&bFlying Ointment&r) в Котелке и проведи ритуал зачарования обычной метлы в круге — ты получишь классическую &eЗачарованную метлу&r для свободного полёта."
+      ]
+      tasks: [
+        {
+          id: "10B0B4A1D71676B5"
+          type: "item"
+          item: "witchery:flying_ointment"
+        }
+        {
+          id: "214D4CB4642DC8C5"
+          type: "item"
+          item: "witchery:broom_enchanted"
+        }
+      ]
+      rewards: [
+        {
+          id: "3DA7EF1E9C99D8CB"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "77B09A1764C16719"
+      title: "Мел и Ритуальные Круги"
+      subtitle: "Магия кругов Witchery"
+      icon: "witchery:golden_chalk"
+      x: 1.0d
+      y: -2.2d
+      dependencies: [
+        "1289C1F2EDDE0433"
+      ]
+      description: [
+        "&7&oПроведённая мелом черта отсекает лишний мир, превращая землю внутри в послушный резонатор.&r"
+        ""
+        "&6Гайд:&r Прочти книгу &eМагия кругов&r (&bCircle Magic&r), скрафти &eРитуальный мел&r и &eЗолотой мел&r (ставится строго в центр круга). Начерти нужные кольца вокруг центра рядом с заряженным &eАлтарем&r."
+      ]
+      tasks: [
+        {
+          id: "1AE17DAA89642867"
+          type: "item"
+          item: "witchery:book_circle_magic"
+        }
+        {
+          id: "16FD4D2782938FB0"
+          type: "item"
+          item: "witchery:ritual_chalk"
+        }
+        {
+          id: "1258898F2E845023"
+          type: "item"
+          item: "witchery:golden_chalk"
+        }
+      ]
+      rewards: [
+        {
+          id: "628B7F1AD426547D"
+          type: "xp"
+          xp: 400
+        }
+      ]
+    }
+    {
+      id: "59CE2C9B1A0C42E7"
+      title: "Заряженный Настроенный Камень"
+      subtitle: "Rite of Charging"
+      icon: "witchery:attuned_stone_charged"
+      x: 3.0d
+      y: -2.2d
+      dependencies: [
+        "77B09A1764C16719"
+      ]
+      description: [
+        "&7&oОгранённый кристалл впитывает пульс алтарного круга и навсегда запоминает зов арканы.&r"
+        ""
+        "&6Гайд:&r Скрафти &eНастроенный камень&r (&bAttuned Stone&r) и заряди его ритуалом &dRite of Charging&r в белом ритуальном круге. Заряженный камень питает сложные обряды и нужен для &6Печати Забытых Тайн&r."
+      ]
+      tasks: [
+        {
+          id: "12F1C67405456EB7"
+          type: "item"
+          item: "witchery:attuned_stone"
+        }
+        {
+          id: "1136E51170E0158A"
+          type: "item"
+          item: "witchery:attuned_stone_charged"
+        }
+      ]
+      rewards: [
+        {
+          id: "5F9355BFEDCDD51B"
+          type: "xp"
+          xp: 430
+        }
+      ]
+    }
+    {
+      id: "4554A9327A2B3179"
+      title: "Мел Иномирья и Преисподней"
+      subtitle: "Otherwhere Chalk и Infernal Chalk"
+      icon: "witchery:infernal_chalk"
+      x: 5.0d
+      y: -2.2d
+      dependencies: [
+        "59CE2C9B1A0C42E7"
+      ]
+      description: [
+        "&7&oБелый мел держит земную силу, но для разрыва границ миров требуются чернила Бездны и огня.&r"
+        ""
+        "&6Гайд:&r Сделай &eФиолетовый мел Иномирья&r (&bOtherwhere Chalk&r) для телепортов и призывов, а также &eКрасный Адский мел&r (&bInfernal Chalk&r) для вызова демонов, бесов и &cРогатого Охотника&r."
+      ]
+      tasks: [
+        {
+          id: "5AB6C1DBB98E21BC"
+          type: "item"
+          item: "witchery:otherwhere_chalk"
+        }
+        {
+          id: "1E3DB034267FFBFD"
+          type: "item"
+          item: "witchery:infernal_chalk"
+        }
+      ]
+      rewards: [
+        {
+          id: "31ECCC9F3EABAB7F"
+          type: "xp"
+          xp: 460
+        }
+      ]
+    }
+    {
+      id: "469A98B4B763E3C1"
+      title: "Мир Снов и Кошмаров"
+      subtitle: "Измерение witchery:spirit_world"
+      icon: "witchery:brew_sleep"
+      x: 3.0d
+      y: 0.0d
+      dependencies: [
+        "53F0CE9117A80E78"
+        "59CE2C9B1A0C42E7"
+      ]
+      description: [
+        "&7&oЗа гранью бодрствования спит туманный двойник земли, где страх и надежда сплетаются в живые нити.&r"
+        ""
+        "&6Гайд:&r Свари &eНастой Сна&r (&bBrew of Sleeping&r) в Котелке и выпей его рядом с кроватью. &cВажно:&r инвентарь в &dМире Снов&r отдельный! Собери там &eТонкий хлопок&r (&bWispy Cotton&r) и &eТревожный хлопок&r."
+      ]
+      tasks: [
+        {
+          id: "313B662B33F72FD4"
+          type: "item"
+          item: "witchery:brew_sleep"
+        }
+        {
+          id: "71F45EF579B4915F"
+          type: "dimension"
+          dimension: "witchery:spirit_world"
+        }
+      ]
+      rewards: [
+        {
+          id: "5D7AB249B6AC7363"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "14D28DEC64FADEE5"
+      title: "Ловец Снов и Мучительная Нить"
+      subtitle: "Преобразование духов Мира Снов"
+      icon: "witchery:tormented_twine"
+      x: 5.0d
+      y: 0.0d
+      dependencies: [
+        "469A98B4B763E3C1"
+        "30CDDF3762ADA216"
+      ]
+      description: [
+        "&7&oДаже кошмары можно укротить, если пропустить их шёпот через ветви ловца и веретено.&r"
+        ""
+        "&6Гайд:&r Вынеси с собой из сна &eТонкий&r и &eТревожный хлопок&r (или свари &eСтруящийся дух&r), скрафти &eЛовец снов&r и спряди на Прялке &eМучительную нить&r (&bTormented Twine&r) со Зловонием несчастья — она обязательна для перехода в Эпоху 4."
+      ]
+      tasks: [
+        {
+          id: "50A2423DE67A97F9"
+          type: "item"
+          item: "witchery:dream_catcher"
+        }
+        {
+          id: "1414F88C97F938B4"
+          type: "item"
+          item: "witchery:tormented_twine"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "28FB52C85F782AB4"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "4138E921140107F2"
+      title: "Пакт и Сердце Демона"
+      subtitle: "Призыв Демона Witchery"
+      icon: "witchery:demon_heart"
+      x: 7.0d
+      y: -2.2d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "4554A9327A2B3179"
+      ]
+      description: [
+        "&7&oАлый мел и две жаровни с адским огнём прорывают завесу, выводя владыку серы на суд ковена.&r"
+        ""
+        "&6Гайд:&r Начерти большой адский круг с двумя жаровнями вокруг центра, призови &cДемона&r и одолей его в бою (или поторгуйся перед схваткой), чтобы забрать &eСердце демона&r."
+      ]
+      tasks: [
+        {
+          id: "3AB442C2F4633EE9"
+          type: "kill"
+          entity: "witchery:demon"
+          value: 1L
+        }
+        {
+          id: "4D2377935C84E877"
+          type: "item"
+          item: "witchery:demon_heart"
+        }
+      ]
+      rewards: [
+        {
+          id: "2EE940B05DC51D8D"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+    {
+      id: "7FA42EFC240F3E53"
+      title: "Рогатый Охотник"
+      subtitle: "Босс Witchery: Horned Huntsman"
+      icon: "witchery:huntsmans_spear"
+      x: 7.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "4138E921140107F2"
+        "14D28DEC64FADEE5"
+      ]
+      description: [
+        "&7&oРог дикой охоты зовёт хозяина чащоб — и тот приходит в ярости, чтобы испытать достойного.&r"
+        ""
+        "&6Гайд:&r Проведи обряд призыва с головой волка и плетнями в адском круге, чтобы вызвать &cРогатого Охотника&r (&bHorned Huntsman&r). Срази повелителя дикой охоты и забери его &eКопьё охотника&r!"
+      ]
+      tasks: [
+        {
+          id: "5C81DD25114F309C"
+          type: "kill"
+          entity: "witchery:horned_huntsman"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "53D87CAD46171CAA"
+          type: "item"
+          item: "witchery:huntsmans_spear"
+        }
+        {
+          id: "477C0617EC996307"
+          type: "xp"
+          xp: 620
+        }
+      ]
+    }
+    {
+      id: "4F31E5A405D5DD5F"
+      title: "Очищенное Зло"
+      subtitle: "Тайна Тьмы для Матрицы Эпохи 4"
+      icon: "witchery:refined_evil"
+      x: 7.0d
+      y: 2.2d
+      dependencies: [
+        "7FA42EFC240F3E53"
+        "43D01612229FFAA5"
+      ]
+      description: [
+        "&7&oОтбросив шелуху ярости, алхимик выделяет чистейшую крупицу первозданной тьмы без примеси хаоса.&r"
+        ""
+        "&6Гайд:&r Перегони &eСердце демона&r вместе с &eАлмазным паром&r в Дистилляторе, чтобы получить &eОчищенное зло&r (&bRefined Evil&r). Оно свяжет ведьмовство с &6Первородным Ядром&r в Эпохе 4."
+      ]
+      tasks: [
+        {
+          id: "429877874B1BB13F"
+          type: "item"
+          item: "witchery:refined_evil"
+        }
+      ]
+      rewards: [
+        {
+          id: "5BFE8C3002594B08"
+          type: "xp"
+          xp: 520
+        }
+      ]
+    }
+    {
+      id: "5D20D415E899D94A"
+      title: "Распутье Ночи: Выбор Пути"
+      subtitle: "Выбери 1 из 3 путей: Вампир, Оборотень или Охотник"
+      icon: "witchery:blood_rose"
+      x: 9.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.25d
+      dependencies: [
+        "7FA42EFC240F3E53"
+        "4F31E5A405D5DD5F"
+      ]
+      description: [
+        "&7&oОсновной круг ковена замкнут, но в глубине ночи перед чародеем расходятся три древние тропы силы и возмездия.&r"
+        ""
+        "&6Гайд:&r После завершения основной цепочки &dWitchery&r выбери &aлюбую 1 из 3 веток&r: верхняя — &cПуть Вампира&r (Лилит и кровь), средняя — &6Путь Оборотня&r (Волчий алтарь и Луна), нижняя — &bПуть Охотника на монстров&r (серебро и арбалет). Для перехода в Эпоху 4 достаточно пройти &eодну ветку&r, остальные можно закрыть позже ради наград."
+      ]
+      tasks: [
+        {
+          id: "78E51345ED7505E0"
+          type: "checkmark"
+          title: "Выбрать один из трёх путей Ночи"
+        }
+      ]
+      rewards: [
+        {
+          id: "23D06DB6C0D63F25"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "4D562977FE5977BC"
+      title: "Путь Вампира: Записки Бессмертного"
+      subtitle: "Книга бессмертного, тигель крови и гроб"
+      icon: "witchery:vampire_book"
+      x: 11.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "5D20D415E899D94A"
+      ]
+      description: [
+        "&7&oНа обугленных страницах древнего дневника описано, как обменять тепло живого сердца на вечную власть ночи.&r"
+        ""
+        "&6Гайд:&r Скрафти (из Звезды Незера, незер-нароста, книги и чеснока) или найди книгу &eЗаписки Бессмертного&r (&bObservations of an Immortal&r), подготовь &eКровавый тигель&r, &eСтеклянный кубок&r и &eГроб&r для укрытия от дневного солнца."
+      ]
+      tasks: [
+        {
+          id: "6994A91ADB31C40E"
+          type: "item"
+          item: "witchery:vampire_book"
+        }
+        {
+          id: "337D487CE5BBCBF8"
+          type: "item"
+          item: "witchery:blood_crucible"
+        }
+        {
+          id: "455B00A047AB0ACB"
+          type: "item"
+          item: "witchery:coffin"
+        }
+        {
+          id: "32F497A9C3780B36"
+          type: "item"
+          item: "witchery:glass_goblet"
+        }
+      ]
+      rewards: [
+        {
+          id: "7A1544925263C880"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+    {
+      id: "13D258560F0ED7FB"
+      title: "Путь Вампира: Мать Ночи Лилит"
+      subtitle: "Ритуал Creatures of the Night и кровь Лилит"
+      icon: "witchery:liliths_blood"
+      x: 13.0d
+      y: -3.0d
+      shape: "circle"
+      size: 1.2d
+      optional: true
+      dependencies: [
+        "4D562977FE5977BC"
+      ]
+      description: [
+        "&7&oПервородная тень спит под багровым небом Незера, и лишь пламя лавовых морей способно разбудить Мать ночи.&r"
+        ""
+        "&6Гайд:&r Призови Эллу ритуалом &dCreatures of the Night&r и приведи её к большому озеру лавы в &cНезере&r — она обратится в босса &cЛилит&r. Победи её в бою и получи &eКровь Лилит&r, чтобы стать вампиром и качать 10 уровней по заданиям из &bObservations of an Immortal&r."
+      ]
+      tasks: [
+        {
+          id: "122290869C73DF02"
+          type: "kill"
+          entity: "witchery:lilith"
+          value: 1L
+        }
+        {
+          id: "4A84A6C7F589DBF5"
+          type: "item"
+          item: "witchery:liliths_blood"
+        }
+      ]
+      rewards: [
+        {
+          id: "76E742EB8CC65996"
+          type: "xp"
+          xp: 650
+        }
+      ]
+    }
+    {
+      id: "12C5993FAC9EABEA"
+      title: "Путь Вампира: Повелитель Носферату"
+      subtitle: "Трость-клинок и аристократическое облачение"
+      icon: "witchery:cane_sword"
+      x: 15.0d
+      y: -3.0d
+      shape: "pentagon"
+      size: 1.15d
+      optional: true
+      dependencies: [
+        "13D258560F0ED7FB"
+      ]
+      description: [
+        "&7&oАристократы тьмы прятали смертоносную сталь под маской светской трости и шёлка полуночных приёмов.&r"
+        ""
+        "&6Гайд:&r Выкуй &eТрость-клинок&r (&bCane Sword&r), &eФрак вампира&r и &eЦилиндр вампира&r. Облачение защищает от части эффектов и завершает &cПуть Вампира&r, открывая врата к финалу Эпохи 3."
+      ]
+      tasks: [
+        {
+          id: "72EC424F1A89E83B"
+          type: "item"
+          item: "witchery:cane_sword"
+        }
+        {
+          id: "5EF44D376EF55627"
+          type: "item"
+          item: "witchery:vampire_coat"
+        }
+        {
+          id: "3320A0617009906D"
+          type: "item"
+          item: "witchery:vampire_hat"
+        }
+      ]
+      rewards: [
+        {
+          id: "5D99A1DBCE28957F"
+          type: "item"
+          item: "witchery:vampire_boots"
+        }
+        {
+          id: "147B709F586992D8"
+          type: "xp"
+          xp: 600
+        }
+      ]
+    }
+    {
+      id: "150FEA1C3F31C777"
+      title: "Путь Оборотня: Зов Полнолуния"
+      subtitle: "Аконит, капкан и заражение ликантропией"
+      icon: "witchery:wolfsbane"
+      x: 11.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "5D20D415E899D94A"
+      ]
+      description: [
+        "&7&oКогда полная луна встаёт над хвойной чащей, древний вой будит в крови хищника, не знающего пощады.&r"
+        ""
+        "&6Гайд:&r Вырасти &eБорец&r (&bWolfsbane&r) и подготовь &eВолчий капкан&r. Заразиться &6ликантропией&r можно от удара дикого оборотня ночью или через обряд &dCurse of the Wolf&r в полнолуние."
+      ]
+      tasks: [
+        {
+          id: "1AD19314BD6A02D2"
+          type: "item"
+          item: "witchery:wolfsbane"
+          count: 2L
+        }
+        {
+          id: "2CF10EC233EEDAE4"
+          type: "item"
+          item: "witchery:wolftrap"
+        }
+      ]
+      rewards: [
+        {
+          id: "3D5EE18B758A9BA8"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+    {
+      id: "11DC545263819B0F"
+      title: "Путь Оборотня: Алтарь Духа Волка"
+      subtitle: "Поединок с оборотнем и Волчий алтарь"
+      icon: "witchery:wolf_altar"
+      x: 13.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.2d
+      optional: true
+      dependencies: [
+        "150FEA1C3F31C777"
+      ]
+      description: [
+        "&7&oДикий зверь слеп без вожака — лишь перед каменной пастью Волчьего алтаря ярость обретает ритуал и смысл.&r"
+        ""
+        "&6Гайд:&r Победи дикого &cОборотня&r (&bWerewolf&r) и собери &eВолчий алтарь&r из камня, борца и волчьих голов. Помолись алтарю в облике оборотня, чтобы получать задания &6духа волка&r и расти до 10 уровня."
+      ]
+      tasks: [
+        {
+          id: "2158D0F04C1D49A1"
+          type: "item"
+          item: "witchery:wolf_altar"
+        }
+        {
+          id: "1C9BC3BF3CDC38F0"
+          type: "kill"
+          entity: "witchery:wolfman"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "5EA12C1F7EF4C9A0"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+    {
+      id: "684AABD02BC6215A"
+      title: "Путь Оборотня: Властелин Луны"
+      subtitle: "Лунный оберег и контроль зверя"
+      icon: "witchery:moon_charm"
+      x: 15.0d
+      y: 0.0d
+      shape: "pentagon"
+      size: 1.15d
+      optional: true
+      dependencies: [
+        "11DC545263819B0F"
+      ]
+      description: [
+        "&7&oТот, кто прошёл испытания стаи, больше не раб полнолуния — теперь серебристая луна сама подчиняется его воле.&r"
+        ""
+        "&6Гайд:&r Выполняй испытания &eВолчьего алтаря&r, пока дух не дарует тебе &eЛунный амулет&r (&bMoon Charm&r) — он позволяет превращаться по желанию. Получение оберега завершает &6Путь Оборотня&r!"
+      ]
+      tasks: [
+        {
+          id: "2ECB95C70E117546"
+          type: "item"
+          item: "witchery:moon_charm"
+        }
+      ]
+      rewards: [
+        {
+          id: "18E6A331B2859A1A"
+          type: "item"
+          item: "witchery:wolfsbane"
+          count: 4
+        }
+        {
+          id: "74B9D0A322AD2BFE"
+          type: "xp"
+          xp: 600
+        }
+      ]
+    }
+    {
+      id: "66A65CFA82FE87C2"
+      title: "Путь Охотника: Серебро и Чеснок"
+      subtitle: "Серебряный чан, клинок, осиновый кол и чеснок"
+      icon: "witchery:silver_sword"
+      x: 11.0d
+      y: 3.0d
+      optional: true
+      dependencies: [
+        "5D20D415E899D94A"
+      ]
+      description: [
+        "&7&oНе каждый ищущий силу склоняется перед тьмой — орден Охотников ковал серебро, чтобы резать саму ночь.&r"
+        ""
+        "&6Гайд:&r Собери &eСеребряный чан&r для выплавки серебра, выкуй &eСеребряный меч&r (сокрушителен против &6оборотней&r), вырежи &eДеревянный кол&r и сплети &eЧесночную гирлянду&r для защиты от &cвампиров&r."
+      ]
+      tasks: [
+        {
+          id: "78AB5FBE04A52498"
+          type: "item"
+          item: "witchery:silver_vat"
+        }
+        {
+          id: "54CF1BA282763ECF"
+          type: "item"
+          item: "witchery:silver_sword"
+        }
+        {
+          id: "343E9EDA6C249C99"
+          type: "item"
+          item: "witchery:wooden_stake"
+        }
+        {
+          id: "6DE1CB23D55F1ECD"
+          type: "item"
+          item: "witchery:garlic_garland"
+        }
+      ]
+      rewards: [
+        {
+          id: "707B65E3F59B6441"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+    {
+      id: "565DF204F81CA56C"
+      title: "Путь Охотника: Доспехи Инквизиции"
+      subtitle: "Полный сет брони Охотника на ведьм"
+      icon: "witchery:hunter_coat"
+      x: 13.0d
+      y: 3.0d
+      optional: true
+      dependencies: [
+        "66A65CFA82FE87C2"
+      ]
+      description: [
+        "&7&oПропитанный отварами плащ и широкополая шляпа гасят проклятия раньше, чем те коснутся живой души.&r"
+        ""
+        "&6Гайд:&r Сшей полный комплект брони &bОхотника на ведьм&r: шляпу, плащ, штаны и сапоги. Полный сет даёт мощную защиту от проклятий, иммунитет к вампирским куклам и улучшается серебром или чесноком."
+      ]
+      tasks: [
+        {
+          id: "7E92A43759877154"
+          type: "item"
+          item: "witchery:hunter_hat"
+        }
+        {
+          id: "206BF308EAB24014"
+          type: "item"
+          item: "witchery:hunter_coat"
+        }
+        {
+          id: "7420AB003D7EE61E"
+          type: "item"
+          item: "witchery:hunter_legs"
+        }
+        {
+          id: "6D6F9E7A67D11B02"
+          type: "item"
+          item: "witchery:hunter_boots"
+        }
+      ]
+      rewards: [
+        {
+          id: "24D31753D349AA96"
+          type: "xp"
+          xp: 520
+        }
+      ]
+    }
+    {
+      id: "1AF411C3653A9DEA"
+      title: "Путь Охотника: Арбалет Инквизитора"
+      subtitle: "Пистолетный арбалет и особые болты"
+      icon: "witchery:hand_bow"
+      x: 15.0d
+      y: 3.0d
+      shape: "pentagon"
+      size: 1.15d
+      optional: true
+      dependencies: [
+        "565DF204F81CA56C"
+      ]
+      description: [
+        "&7&oЩелчок взведённого затвора — и даже бессмертный повелитель ночи падает, пронзённый серебром и осиной.&r"
+        ""
+        "&6Гайд:&r Собери &eПистолетный арбалет&r (&bHand Bow&r, заряжается через &bShift+ПКМ&r) и изготовь боезапас: &eСеребряные болты&r против оборотней, &eОсиновые болты&r против вампиров и &eАннуляционные болты&r против магов. Это завершает &bПуть Охотника&r!"
+      ]
+      tasks: [
+        {
+          id: "75B43826CA2C14E2"
+          type: "item"
+          item: "witchery:hand_bow"
+        }
+        {
+          id: "16D759230ABFEF6F"
+          type: "item"
+          item: "witchery:bolt_silver"
+          count: 8L
+        }
+        {
+          id: "5B8DF90C9F72CD31"
+          type: "item"
+          item: "witchery:bolt_stake"
+          count: 8L
+        }
+        {
+          id: "39B5C87326B787E4"
+          type: "item"
+          item: "witchery:bolt_anti_magic"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "3960EB9D93F7AED4"
+          type: "item"
+          item: "witchery:bolt_holy"
+          count: 8
+        }
+        {
+          id: "7429BF6031D8A2DF"
+          type: "xp"
+          xp: 600
+        }
+      ]
+    }
+    {
+      id: "1746058242BE98F6"
+      title: "Обет Избранного Пути"
+      subtitle: "Заверши любую 1 из 3 веток для перехода дальше"
+      icon: "witchery:attuned_stone_charged"
+      x: 17.0d
+      y: 0.0d
+      shape: "octagon"
+      size: 1.3d
+      dependency_requirement: "one_completed"
+      min_required_dependencies: 1
+      dependencies: [
+        "12C5993FAC9EABEA"
+        "684AABD02BC6215A"
+        "1AF411C3653A9DEA"
+      ]
+      description: [
+        "&7&oКровь ночи, волчий вой или холодное серебро — лишь одно из этих клятвенных имён нужно древней печати.&r"
+        ""
+        "&6Гайд:&r Этот узел разблокируется автоматически, как только ты завершишь &aлюбую одну&r из трёх веток (&cВампир&r, &6Оборотень&r или &bОхотник&r). Подтверди обет, чтобы открыть финальный крафт Эпохи 3."
+      ]
+      tasks: [
+        {
+          id: "76E7C2204493F8F0"
+          type: "checkmark"
+          title: "Подтвердить завершение выбранного пути (1 из 3)"
+        }
+      ]
+      rewards: [
+        {
+          id: "1B7D2B626B3D4C49"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "1E511ACFD8410007"
+      title: "Печать Забытых Тайн"
+      subtitle: "Переход в Эпоху 4: Забытые Тайны и Погибель"
+      icon: "kubejs:eldritch_sigil"
+      x: 19.0d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "1746058242BE98F6"
+      ]
+      description: [
+        "&7&oСломанный круг Шабаша смыкается вновь — на сей раз вбирая жар Бездны и холод запредельных тайн.&r"
+        ""
+        "&6Гайд:&r Объедини &eПечать Шабаша&r с &eЗаряженным настроенным камнем&r, &eСердцем демона&r, &eКаплей удачи&r, &eМучительной нитью&r и &eMutandis Extremis&r, чтобы выковать &6Печать Забытых Тайн&r."
+        "&aПрогресс:&r Откроется &6Эпоха 4&r: Матрица инфузии, Пустотный металл, Древние земли, Террасталь, врата Альфхейма, Гайя и боссы &cBosses of Mass Destruction&r. Монстры мира станут сильнее!"
+      ]
+      tasks: [
+        {
+          id: "19BCF01F3F77C0F0"
+          type: "item"
+          item: "kubejs:eldritch_sigil"
+        }
+      ]
+      rewards: [
+        {
+          id: "25C75EA0737805AA"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_4"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "6672E615CBFED378"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 4: Забытые Тайны и Погибель\",\"color\":\"dark_purple\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "4DC79CE3F727BFBE"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:eldritch_sigil"
+          title: "§6✦ Открыта Эпоха 4: Забытые Тайны и Погибель"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 4."
+        }
+        {
+          id: "4755BFE1AEF5DECE"
+          type: "item"
+          item: "thaumcraft:eldritch_eye"
+          count: 2
+        }
+        {
+          id: "61A4DC3C77792848"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,548 @@
+{
+  id: "51B8ECC61DBD4025"
+  group: "4B1C792C85D8E63F"
+  order_index: 1
+  filename: "epoch_1_aspects"
+  title: "Эпоха 1: Аспекты и Тауматургия"
+  subtitle: [
+    "Тауматургия Thaumcraft 4C, базовые исследования, тигель, таум-металл и первые боссы."
+  ]
+  icon: "thaumcraft:thaumometer"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "110813C37123DB7C"
+      title: "Искры Салис Мундус"
+      subtitle: "Пробуждение Тауматургии"
+      icon: "thaumcraft:salis_mundus"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "46CCBC42E4916176"
+      ]
+      description: [
+        "&7&oЗолотистая пыльца вспыхивает над обычным котлом, напоминая вещам, что материя покорна воле тауматурга.&r"
+        ""
+        "&6Гайд:&r &aЭпоха 1 открыта!&r С помощью &dSalis Mundus&r превращай обычные блоки в магические (котёл в &eТигель&r, а верстак с жезлом — в &eМагический верстак&r)."
+        "&bСледующий шаг:&r скрафти &eТаумометр&r и &eСтол исследований&r для работы с аспектами."
+      ]
+      tasks: [
+        {
+          id: "37295CC5A0ED2E5A"
+          type: "item"
+          item: "thaumcraft:salis_mundus"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "646271B4B539B5A8"
+          type: "item"
+          item: "thaumcraft:scribing_tools"
+        }
+        {
+          id: "47084679B000920F"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "156CA5CBDA77E8CB"
+      title: "Глаза Тауматурга"
+      subtitle: "Сканирование мира и накопление аспектов"
+      icon: "thaumcraft:thaumometer"
+      x: -6.0d
+      y: 0.0d
+      dependencies: [
+        "110813C37123DB7C"
+      ]
+      description: [
+        "&7&oСквозь латунную линзу привычный камень и лист распадаются на светящиеся письмена первородных аспектов.&r"
+        ""
+        "&6Гайд:&r Возьми &eТаумометр&r в руки и зажимай &bПКМ&r по блокам, предметам, мобам и узлам ауры! Каждое новое сканирование даёт очки аспектов для исследований."
+      ]
+      tasks: [
+        {
+          id: "2DF367634919F739"
+          type: "item"
+          item: "thaumcraft:thaumometer"
+        }
+      ]
+      rewards: [
+        {
+          id: "6F0EE9616C12C71B"
+          type: "xp"
+          xp: 100
+        }
+      ]
+    }
+    {
+      id: "13907C9ACC1F230F"
+      title: "Стол Исследований"
+      subtitle: "Расшифровка схем в Таумономиконе"
+      icon: "thaumcraft:research_table"
+      x: -4.0d
+      y: 0.0d
+      dependencies: [
+        "156CA5CBDA77E8CB"
+      ]
+      description: [
+        "&7&oЗа столом под тусклым фонарём обрывки формул и древние символы сплетаются в стройную науку магии.&r"
+        ""
+        "&6Гайд:&r Поставь &eСтол исследований&r, положи туда Письменные принадлежности и записки из Таумономикона. Соединяй аспекты в цепочки, а лишние предметы разбирай на &bСтоле расщепления&r."
+      ]
+      tasks: [
+        {
+          id: "72DE220E8AACCE25"
+          type: "item"
+          item: "thaumcraft:research_table"
+        }
+        {
+          id: "30B6CF24B0219E59"
+          type: "item"
+          item: "thaumcraft:deconstruction_table"
+        }
+      ]
+      rewards: [
+        {
+          id: "60CE90E36174C401"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "50718A78C28B50CB"
+      title: "Магический Верстак"
+      subtitle: "Крафт с расходом Вис"
+      icon: "thaumcraft:arcane_workbench"
+      x: -2.0d
+      y: 0.0d
+      dependencies: [
+        "13907C9ACC1F230F"
+      ]
+      description: [
+        "&7&oОбычному ремеслу не удержать Вис — лишь освящённая столешница выдерживает плетение нитора и огненного топлива.&r"
+        ""
+        "&6Гайд:&r Поставь верстак и нажми по нему жезлом (или создай &eМагический верстак&r). Внутрь вставляется жезл, заряженный &dВис&r из узлов ауры — так создаются &bНитор&r и &bАлюментум&r."
+      ]
+      tasks: [
+        {
+          id: "5D2F704AD3D55713"
+          type: "item"
+          item: "thaumcraft:arcane_workbench"
+        }
+        {
+          id: "33311ED75B210DA3"
+          type: "item"
+          item: "thaumcraft:nitor"
+        }
+        {
+          id: "76FC11ACAC98221C"
+          type: "item"
+          item: "thaumcraft:alumentum"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "5436758694987379"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "581A4B130A9AB867"
+      title: "Алхимия в Тигле"
+      subtitle: "Растворение аспектов в кипящей воде"
+      icon: "thaumcraft:crucible"
+      x: 0.0d
+      y: 0.0d
+      dependencies: [
+        "50718A78C28B50CB"
+      ]
+      description: [
+        "&7&oВ кипящем котле сущность вещей растворяется без следа, но жадность алхимика оборачивается ядовитой Порчей.&r"
+        ""
+        "&6Гайд:&r Поставь &eТигель&r над огнём, лавой или нитором и налей воды. Бросай туда предметы с нужными аспектами (например, &dPraecantatio + Terra&r), а затем железный слиток — и &cне переполняй тигель&r, чтобы не вызвать Порчу (Flux)!"
+      ]
+      tasks: [
+        {
+          id: "23CE9B94D086E41D"
+          type: "item"
+          item: "thaumcraft:crucible"
+        }
+      ]
+      rewards: [
+        {
+          id: "722B59729EB228AE"
+          type: "xp"
+          xp: 140
+        }
+      ]
+    }
+    {
+      id: "4FEEA2BC68400EEB"
+      title: "Таум-металл"
+      subtitle: "Магическая сталь тауматурга"
+      icon: "thaumcraft:thaumium_ingot"
+      x: 2.0d
+      y: 0.0d
+      dependencies: [
+        "581A4B130A9AB867"
+      ]
+      description: [
+        "&7&oСиневатый сплав впитал тайную силу тигля — он поёт под резцом рунодела и жадно принимает любые чары.&r"
+        ""
+        "&6Гайд:&r Выплавь первые слитки &dТаум-металла&r в тигле. Он удерживает чары лучше золота, служит основой для жезлов и нужен для &eКатализатора Сумерек&r."
+      ]
+      tasks: [
+        {
+          id: "2F7EF3EDF69FBA0B"
+          type: "item"
+          item: "thaumcraft:thaumium_ingot"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "428C968EEA43B50D"
+          type: "xp"
+          xp: 150
+        }
+      ]
+    }
+    {
+      id: "1BD2E64D0EB18B72"
+      title: "Очки Откровения"
+      subtitle: "Видеть аспекты и узлы ауры"
+      icon: "thaumcraft:goggles"
+      x: 2.0d
+      y: -2.0d
+      dependencies: [
+        "4FEEA2BC68400EEB"
+      ]
+      description: [
+        "&7&oЛишь надев таум-линзы, учёный начинает видеть скрытые потоки Вис, дремлющие в банках и древних узлах.&r"
+        ""
+        "&6Гайд:&r Создай &eОчки откровения&r — с ними ты видишь состав аспектов внутри тигля, банок и узлов ауры, а также получаешь &aскидку на расход Вис&r."
+      ]
+      tasks: [
+        {
+          id: "281F32C344744FB8"
+          type: "item"
+          item: "thaumcraft:goggles"
+        }
+      ]
+      rewards: [
+        {
+          id: "66074ACAAC26FE92"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "2F03B89D39F45334"
+      title: "Доспех и Жезл Чародея"
+      subtitle: "Великодревесный стержень и таум-броня"
+      icon: "thaumcraft:thaumium_chestplate"
+      x: 4.0d
+      y: 0.0d
+      dependencies: [
+        "4FEEA2BC68400EEB"
+      ]
+      description: [
+        "&7&oВеликое древо хранит в сердцевине больше маны, а зачарованный нагрудник выдержит натиск древних стражей.&r"
+        ""
+        "&6Гайд:&r Улучши жезл до &eВеликодревесного стержня&r с золотыми или таум-наконечниками и выкуй &bТаумиевый нагрудник&r перед битвой с боссами Эпохи 1."
+      ]
+      tasks: [
+        {
+          id: "2402FB167D403E73"
+          type: "item"
+          item: "thaumcraft:wand_rod_greatwood"
+        }
+        {
+          id: "47566653CBF888C9"
+          type: "item"
+          item: "thaumcraft:thaumium_chestplate"
+        }
+      ]
+      rewards: [
+        {
+          id: "1B8F6B14B78E2BBD"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
+    {
+      id: "64111F61D9669858"
+      title: "Челюсти Болот"
+      subtitle: "Босс Meet Your Fight: Swampjaw"
+      icon: "meetyourfight:mossy_tooth"
+      x: -2.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "50718A78C28B50CB"
+      ]
+      description: [
+        "&7&oНа запах древней приманки из трясины поднимается чудовище, чьи клыки помнят первобытные охоты.&r"
+        ""
+        "&6Гайд:&r Приготовь &eFossil Bait&r и призови первого призывного босса &cSwampjaw&r! Выпавший &bМоховой клык&r — обязательный компонент Катализатора Сумерек."
+      ]
+      tasks: [
+        {
+          id: "62ECB2A89E39A322"
+          type: "item"
+          item: "meetyourfight:fossil_bait"
+        }
+        {
+          id: "7E801F177DD78CE7"
+          type: "kill"
+          entity: "meetyourfight:swampjaw"
+          value: 1L
+        }
+        {
+          id: "27230D1A8DE85AF5"
+          type: "item"
+          item: "meetyourfight:mossy_tooth"
+        }
+      ]
+      rewards: [
+        {
+          id: "2DC72918B1AC446D"
+          type: "xp"
+          xp: 220
+        }
+      ]
+    }
+    {
+      id: "7E120F7582A41C3A"
+      title: "Звон Погибели"
+      subtitle: "Босс Meet Your Fight: Bellringer"
+      icon: "meetyourfight:phantoplasm"
+      x: 0.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "64111F61D9669858"
+      ]
+      description: [
+        "&7&oНадтреснутый колокол будит звонаря из мира теней, и воздух холодеет от дыхания призрачной плазмы.&r"
+        ""
+        "&6Гайд:&r Сделай &eHaunted Bell&r и сразись с парящим духом &cBellringer&r, чтобы добыть &dФантоплазму&r и открыть мощные аксессуары."
+      ]
+      tasks: [
+        {
+          id: "33E110754C6B1D56"
+          type: "item"
+          item: "meetyourfight:haunted_bell"
+        }
+        {
+          id: "41495FD977FA0380"
+          type: "kill"
+          entity: "meetyourfight:bellringer"
+          value: 1L
+        }
+        {
+          id: "5E72492824BB3CA9"
+          type: "item"
+          item: "meetyourfight:phantoplasm"
+        }
+      ]
+      rewards: [
+        {
+          id: "3C3763DE3E9CF00B"
+          type: "xp"
+          xp: 250
+        }
+      ]
+    }
+    {
+      id: "660307E2AFB7B6BE"
+      title: "Кованый Титан"
+      subtitle: "Босс Mowzie's Mobs: Ferrous Wroughtnaut"
+      icon: "mowziesmobs:wrought_helmet"
+      x: 2.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "7E120F7582A41C3A"
+      ]
+      description: [
+        "&7&oВ забытом подземном зале веками ждёт рыцарь из живого железа, чья броня не знает ни усталости, ни пощады.&r"
+        ""
+        "&6Гайд:&r Найди под землёй зал &cЖелезного Кованого Стража&r. Он неуязвим спереди — дождись удара, когда его секира застрянет в камне, и &aбей в спину&r!"
+      ]
+      tasks: [
+        {
+          id: "22112328BDF11A3A"
+          type: "kill"
+          entity: "mowziesmobs:ferrous_wroughtnaut"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "6B726EE660275F82"
+          type: "xp"
+          xp: 340
+        }
+      ]
+    }
+    {
+      id: "7501D93765857641"
+      title: "Склад Тауматурга"
+      subtitle: "Открытие Tom's Simple Storage"
+      icon: "toms_storage:ts.crafting_terminal"
+      x: -6.0d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "110813C37123DB7C"
+      ]
+      description: [
+        "&7&oСотни свитков и реагентов превращают мастерскую в хаос, пока единый терминал не свяжет все сундуки воедино.&r"
+        ""
+        "&6Гайд:&r Объедини все сундуки базы через &eInventory Connector&r и &eCrafting Terminal&r из &bTom's Simple Storage&r — удобная сеть до самого открытия AE2."
+      ]
+      tasks: [
+        {
+          id: "18A4909EEA352AE6"
+          type: "item"
+          item: "toms_storage:ts.inventory_connector"
+        }
+        {
+          id: "3B50ACF35D2AD38C"
+          type: "item"
+          item: "toms_storage:ts.crafting_terminal"
+        }
+      ]
+      rewards: [
+        {
+          id: "2578020709BB652E"
+          type: "item"
+          item: "toms_storage:ts.inventory_cable"
+          count: 16
+        }
+        {
+          id: "383DB93F33536C0E"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "26939D9684AC8D9A"
+      title: "Инструменты Аддонов"
+      subtitle: "Automagy и Thaumic Bases"
+      icon: "automagy:thirsty_tank"
+      x: 6.5d
+      y: -2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "4FEEA2BC68400EEB"
+      ]
+      description: [
+        "&7&oУченики тауматургии расширили учение — их сосуды и реторты сами следят за влагой, огнём и порядком.&r"
+        ""
+        "&6Гайд:&r В Эпохе 1 открылись &bAutomagy&r и &bThaumic Bases&r. Больше рецептов и механизмов по ним ищи в побочной главе &6«Тайные Аддоны Тауматургии»&r."
+      ]
+      tasks: [
+        {
+          id: "28188E8FBD1A4C8B"
+          type: "item"
+          item: "automagy:thirsty_tank"
+        }
+      ]
+      rewards: [
+        {
+          id: "19DE8EDA31108553"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "7AD6C1CF2782BD00"
+      title: "Катализатор Сумерек"
+      subtitle: "Переход в Эпоху 2: Сумеречный Лес"
+      icon: "kubejs:twilight_catalyst"
+      x: 6.5d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "2F03B89D39F45334"
+        "660307E2AFB7B6BE"
+      ]
+      description: [
+        "&7&oТрофеи поверженных тварей, эссенция стали и свет маны сливаются в ключ, способный пробить барьер иного мира.&r"
+        ""
+        "&6Гайд:&r Обычный алмаз больше не пробьёт завесу. Объедини таум-металл, манасталь, Фантоплазму, Salis Mundus и Моховой клык в &dКатализатор Сумерек&r."
+        "&aОткрытие Эпохи 2:&r брось катализатор в озеро воды &b2×2&r, окружённое цветами. Также откроются &eлатунь Create&r, &bперегонка эссенции&r и &dруны Botania&r."
+      ]
+      tasks: [
+        {
+          id: "4377ABAFA5FF4373"
+          type: "item"
+          item: "kubejs:twilight_catalyst"
+        }
+      ]
+      rewards: [
+        {
+          id: "7EB961FB0DB04092"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_2"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "2E7F04E465641CFA"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 2: Сумеречный Лес\",\"color\":\"dark_aqua\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "2A7BB7E416E5AAD2"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:twilight_catalyst"
+          title: "§6✦ Открыта Эпоха 2: Сумеречный Лес"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 2."
+        }
+        {
+          id: "2975EAEF345B846D"
+          type: "item"
+          item: "kubejs:twilight_catalyst"
+        }
+        {
+          id: "76320A063BCB5FD5"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

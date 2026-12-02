@@ -1,0 +1,8 @@
+name = "Meet Your Fight"
+filename = "meetyourfight-1.20.1-1.6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D9r5EYDa/versions/f5pZH4Tl/meetyourfight-1.20.1-1.6.2.jar"
+hash-format = "sha256"
+hash = "624624471b8b3aefa98a798ae6d20ff6efef02d74f4702c05c21306714b02bda"

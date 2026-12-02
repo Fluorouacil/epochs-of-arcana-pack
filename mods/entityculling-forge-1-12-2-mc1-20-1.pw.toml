@@ -1,0 +1,8 @@
+name = "EntityCulling"
+filename = "entityculling-forge-1.12.2-mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar"
+hash-format = "sha256"
+hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"

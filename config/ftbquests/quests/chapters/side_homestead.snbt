@@ -1,0 +1,650 @@
+{
+  id: "4660A0433698EC1D"
+  group: "25C81377570130D8"
+  order_index: 10
+  filename: "side_homestead"
+  title: "Быт, Кулинария и Хранилища"
+  subtitle: [
+    "Farmer's Delight, Sophisticated Backpacks/Storage, Waystones, декор и Tom's Simple Storage."
+  ]
+  icon: "farmersdelight:cooking_pot"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "515AA8949F19E456"
+      title: "Разделка и Заготовки"
+      subtitle: "Нож и Разделочная доска"
+      icon: "farmersdelight:iron_knife"
+      x: -6.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oПосле Раскола выживают те, кто уважает ремесло: остро отточенный клинок и дубовая доска извлекают пропитание даже из диких пустошей.&r"
+        ""
+        "&6Гайд:&r Срежь высокую траву &eЖелезным ножом&r, чтобы добыть &aсолому (Straw)&r для верёвок и компоста. На &eРазделочной доске&r кликай ПКМ мясом или кожей с ножом в руке — так выход ингредиентов станет заметно больше."
+      ]
+      tasks: [
+        {
+          id: "309441608CCA2E2E"
+          type: "item"
+          item: "farmersdelight:cutting_board"
+        }
+        {
+          id: "5DD83B09938ACBC2"
+          type: "item"
+          item: "farmersdelight:iron_knife"
+        }
+      ]
+      rewards: [
+        {
+          id: "6A92D87A1ADE0FBB"
+          type: "xp"
+          xp: 45
+        }
+      ]
+    }
+    {
+      id: "28548F53141B342C"
+      title: "Плита, Сковорода и Котелок"
+      subtitle: "Тепло домашнего очага"
+      icon: "farmersdelight:stove"
+      x: -4.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "515AA8949F19E456"
+      ]
+      description: [
+        "&7&oПока в печи тлеет уголь, а над котелком поднимается пряный пар, странник забывает о холоде теней за стенами убежища.&r"
+        ""
+        "&6Гайд:&r Поставь &eКотелок (Cooking Pot)&r прямо на зажжённую &eПлиту (Stove)&r, а для готовки на ходу держи &eСковороду (Skillet)&r в руке или размести её над костром. В котелке с помощью мисок варятся сытные блюда с долгими баффами!"
+      ]
+      tasks: [
+        {
+          id: "4FF18F5058190550"
+          type: "item"
+          item: "farmersdelight:stove"
+        }
+        {
+          id: "3819FD35108151D5"
+          type: "item"
+          item: "farmersdelight:cooking_pot"
+        }
+        {
+          id: "205E53C230CABC6F"
+          type: "item"
+          item: "farmersdelight:skillet"
+        }
+      ]
+      rewards: [
+        {
+          id: "27A2CA72E9C7DA50"
+          type: "xp"
+          xp: 65
+        }
+      ]
+    }
+    {
+      id: "1426716F44A393BB"
+      title: "Плодородный Огород"
+      subtitle: "Богатая почва и овощи Farmer's Delight"
+      icon: "farmersdelight:rich_soil"
+      x: -2.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "28548F53141B342C"
+      ]
+      description: [
+        "&7&oИстощённая катаклизмом земля с трудом даёт всходы, но гумус и живая влага возвращают грядкам древнее плодородие.&r"
+        ""
+        "&6Гайд:&r Скрафти &eОрганический компост&r и дождись его перегнивания, чтобы получить &aБогатую почву (Rich Soil)&r. Вскопай её мотыгой: капуста, томаты, лук и рис растут на ней быстрее и не вытаптываются!"
+      ]
+      tasks: [
+        {
+          id: "1CAC667367B211AC"
+          type: "item"
+          item: "farmersdelight:rich_soil"
+          count: 4L
+        }
+        {
+          id: "257561ADE55C3623"
+          type: "item"
+          item: "farmersdelight:tomato"
+          count: 4L
+        }
+        {
+          id: "65F58FE59D15C1C2"
+          type: "item"
+          item: "farmersdelight:cabbage"
+          count: 4L
+        }
+        {
+          id: "5BDF8DF0E0152A8B"
+          type: "item"
+          item: "farmersdelight:onion"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "281026F8B925504E"
+          type: "item"
+          item: "farmersdelight:rice"
+          count: 4
+        }
+        {
+          id: "16CBA48820229582"
+          type: "xp"
+          xp: 80
+        }
+      ]
+    }
+    {
+      id: "76E8D1552FC0D782"
+      title: "Согревающие Похлёбки"
+      subtitle: "Эффект Comfort против урона"
+      icon: "farmersdelight:beef_stew"
+      x: 0.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "1426716F44A393BB"
+      ]
+      description: [
+        "&7&oВ хрониках старых экспедиций отмечено: миска горячего рагу перед спуском в руины спасает жизнь не хуже зачарованного щита.&r"
+        ""
+        "&6Гайд:&r Свари в котелке &eГовяжье рагу&r и &eТыквенный суп&r. Они накладывают эффект &aComfort&r, который пассивно восстанавливает здоровье даже при неполном голоде."
+      ]
+      tasks: [
+        {
+          id: "368D99FE603B297A"
+          type: "item"
+          item: "farmersdelight:beef_stew"
+          count: 2L
+        }
+        {
+          id: "37690DAB935301A6"
+          type: "item"
+          item: "farmersdelight:pumpkin_soup"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "615A2AD0374892C8"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "6E324F29BFAFC7B3"
+      title: "Королевский Пир"
+      subtitle: "Праздничные блюда на стол"
+      icon: "farmersdelight:honey_glazed_ham_block"
+      x: 2.0d
+      y: -3.0d
+      optional: true
+      dependencies: [
+        "76E8D1552FC0D782"
+      ]
+      description: [
+        "&7&oДаже посреди эпохи забвения пиршественный стол остаётся символом победы жизни над хаосом и усталостью долгого пути.&r"
+        ""
+        "&6Гайд:&r Приготовь &eЖареную курицу&r, &eОкорок в медовой глазури&r и &eФаршированную тыкву&r. Эти блюда ставятся прямо на стол блоком — бери с них порции в миску перед каждым рейдом!"
+      ]
+      tasks: [
+        {
+          id: "67538DA96F63688A"
+          type: "item"
+          item: "farmersdelight:roast_chicken_block"
+        }
+        {
+          id: "7490800A30BF7491"
+          type: "item"
+          item: "farmersdelight:honey_glazed_ham_block"
+        }
+        {
+          id: "64F614E95333DD18"
+          type: "item"
+          item: "farmersdelight:stuffed_pumpkin_block"
+        }
+      ]
+      rewards: [
+        {
+          id: "74BC5201A70C29EE"
+          type: "xp"
+          xp: 140
+        }
+      ]
+    }
+    {
+      id: "1C43478644D8EFF6"
+      title: "Рюкзак Странника"
+      subtitle: "Sophisticated Backpacks"
+      icon: "sophisticatedbackpacks:backpack"
+      x: -6.0d
+      y: -0.6d
+      optional: true
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oПуть исследователя Забытой Арканы требует нести с собой десятки реликвий, и прочная кожаная сумка становится его верным спутником.&r"
+        ""
+        "&6Гайд:&r Сшей базовый &eРюкзак&r. Его можно экипировать в слот спины &dCurios&r и мгновенно открывать одной горячей клавишей (по умолчанию &bB&r), не занимая панель быстрого доступа!"
+      ]
+      tasks: [
+        {
+          id: "5CC7109C45BFF2A7"
+          type: "item"
+          item: "sophisticatedbackpacks:backpack"
+        }
+      ]
+      rewards: [
+        {
+          id: "6D47D3954BEDBE39"
+          type: "xp"
+          xp: 50
+        }
+      ]
+    }
+    {
+      id: "18B7C09360882DE5"
+      title: "Укрепление Рюкзака"
+      subtitle: "Железный и Золотой рюкзаки"
+      icon: "sophisticatedbackpacks:gold_backpack"
+      x: -4.0d
+      y: -0.6d
+      optional: true
+      dependencies: [
+        "1C43478644D8EFF6"
+      ]
+      description: [
+        "&7&oОбычная кожа быстро трещит под тяжестью руд и фолиантов, но металлические пластины превращают походный мешок в вместительный сейф.&r"
+        ""
+        "&6Гайд:&r Окружи рюкзак на верстаке слитками &eжелеза&r, а затем &eзолота&r. Каждый новый тир заметно увеличивает количество слотов хранения и ячеек под функциональные модули."
+      ]
+      tasks: [
+        {
+          id: "5F0254B335EDC8DB"
+          type: "item"
+          item: "sophisticatedbackpacks:iron_backpack"
+        }
+        {
+          id: "3791D010043C56A6"
+          type: "item"
+          item: "sophisticatedbackpacks:gold_backpack"
+        }
+      ]
+      rewards: [
+        {
+          id: "4B0B5CDA7E786C70"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "5C0CC18069D76566"
+      title: "Умные Модули Рюкзака"
+      subtitle: "Магнит, автоподбор и автокормление"
+      icon: "sophisticatedbackpacks:magnet_upgrade"
+      x: -2.0d
+      y: -0.6d
+      optional: true
+      dependencies: [
+        "18B7C09360882DE5"
+      ]
+      description: [
+        "&7&oПервые инженеры-полевики вшивали в подкладку походных ранцев рунические нити, чтобы сумка сама собирала трофеи и подавала провизию.&r"
+        ""
+        "&6Гайд:&r Вставь в боковые слоты рюкзака &eУлучшение магнита&r (притягивает и складывает лут) и &eУлучшение кормления&r (автоматически кормит тебя в бою и шахте по заданным настройкам)!"
+      ]
+      tasks: [
+        {
+          id: "2104472ABC2E5B26"
+          type: "item"
+          item: "sophisticatedbackpacks:magnet_upgrade"
+        }
+        {
+          id: "11442E6CE60F006F"
+          type: "item"
+          item: "sophisticatedbackpacks:feeding_upgrade"
+        }
+      ]
+      rewards: [
+        {
+          id: "6CCC302FFCD90EB2"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "73C810456FA02D76"
+      title: "Бездонный Рюкзак"
+      subtitle: "Алмазный и Незеритовый тир"
+      icon: "sophisticatedbackpacks:netherite_backpack"
+      x: 0.0d
+      y: -0.6d
+      optional: true
+      dependencies: [
+        "5C0CC18069D76566"
+      ]
+      description: [
+        "&7&oЗакалённый в пламени Незера рюкзак не боится ни лавовых рек, ни бездны, храня богатства целых экспедиций в одном переплёте.&r"
+        ""
+        "&6Гайд:&r Прокачай рюкзак до &bАлмазного&r тира, а после похода в Незер улучши на столе кузнеца до &dНезеритового&r. Незеритовый рюкзак не сгорает в лаве и открывает максимум слотов под модули!"
+      ]
+      tasks: [
+        {
+          id: "235AED0A698592B2"
+          type: "item"
+          item: "sophisticatedbackpacks:diamond_backpack"
+        }
+        {
+          id: "66E139AFFBCD44D6"
+          type: "item"
+          item: "sophisticatedbackpacks:netherite_backpack"
+        }
+      ]
+      rewards: [
+        {
+          id: "578ACA72F1C5E0C1"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
+    {
+      id: "56A012E0D85851FC"
+      title: "Умные Сундуки"
+      subtitle: "Sophisticated Storage"
+      icon: "sophisticatedstorage:iron_chest"
+      x: -6.0d
+      y: 1.6d
+      optional: true
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oСтарые дубовые сундуки быстро переполняются осколками кристаллов и свитками — время перековать саму основу твоего склада.&r"
+        ""
+        "&6Гайд:&r Примени &eBasic Tier Upgrade&r на стоящем ванильном сундуке (ПКМ), чтобы сразу превратить его в &eЖелезный сундук&r без переноса вещей, а затем улучши до Золотого с поддержкой стак-апгрейдов."
+      ]
+      tasks: [
+        {
+          id: "179332DAF887C66F"
+          type: "item"
+          item: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+        }
+        {
+          id: "677078E8D4AFDFAD"
+          type: "item"
+          item: "sophisticatedstorage:iron_chest"
+        }
+      ]
+      rewards: [
+        {
+          id: "7C42222D1F641F1F"
+          type: "xp"
+          xp: 60
+        }
+      ]
+    }
+    {
+      id: "53D272A7F26F9FE7"
+      title: "Контроллер Хранилища"
+      subtitle: "Единый блок приёма предметов"
+      icon: "sophisticatedstorage:controller"
+      x: -4.0d
+      y: 1.6d
+      optional: true
+      dependencies: [
+        "56A012E0D85851FC"
+      ]
+      description: [
+        "&7&oОпытные хранители больше не бегают вдоль рядов ящиков: единый узел распределения сам знает, где лежит каждый слиток.&r"
+        ""
+        "&6Гайд:&r Поставь &eStorage Controller&r рядом со своими сундуками и бочками — нажимай дважды &aПКМ&r предметами по контроллеру, чтобы они сами разлетелись по нужным сундукам!"
+      ]
+      tasks: [
+        {
+          id: "5164FA9DF372102B"
+          type: "item"
+          item: "sophisticatedstorage:gold_chest"
+        }
+        {
+          id: "5396E03B1EFA8B2C"
+          type: "item"
+          item: "sophisticatedstorage:controller"
+        }
+      ]
+      rewards: [
+        {
+          id: "2015156640DA5EA8"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "2536D214DB801CBF"
+      title: "Сеть Путеводных Камней"
+      subtitle: "Телепортация между базами и данжами"
+      icon: "waystones:waystone"
+      x: -6.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oДревние обелиски прорезают разорванное пространство мира, связывая уединённые святилища и далёкие руины невидимыми нитями.&r"
+        ""
+        "&6Гайд:&r Соединяй удалённые биомы и замки боссов с помощью &eWaystone&r и &eSharestone&r, а для мгновенного возврата домой носи &bWarp Stone&r или скрафти запас одноразовых &bWarp Scroll&r."
+      ]
+      tasks: [
+        {
+          id: "4E751E6FE560724F"
+          type: "item"
+          item: "waystones:waystone"
+        }
+        {
+          id: "4B6C2B1F7F784C8C"
+          type: "item"
+          item: "waystones:warp_stone"
+        }
+        {
+          id: "7131F31106454E85"
+          type: "item"
+          item: "waystones:sharestone"
+        }
+      ]
+      rewards: [
+        {
+          id: "7CD579B45D4C1A30"
+          type: "item"
+          item: "waystones:warp_scroll"
+          count: 4
+        }
+        {
+          id: "7B75C04DE3D617E1"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "20C7AB3DB06206AB"
+      title: "Обитель Архимага"
+      subtitle: "Декор Handcrafted и Supplementaries"
+      icon: "supplementaries:brass_lantern"
+      x: -4.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "2536D214DB801CBF"
+      ]
+      description: [
+        "&7&oМастерская великого мага — это не сырой каменный бункер, а зал с резной мебелью, тёплым светом латуни и картами открытых земель.&r"
+        ""
+        "&6Гайд:&r Обустрой лабораторию резными столами &eHandcrafted&r, латунными фонарями и глобусом &eSupplementaries&r, чтобы превратить базу в уютную обитель архимага."
+      ]
+      tasks: [
+        {
+          id: "4F1432CD89BB999E"
+          type: "item"
+          item: "handcrafted:oak_table"
+        }
+        {
+          id: "17DFB22884DE3F36"
+          type: "item"
+          item: "supplementaries:brass_lantern"
+        }
+      ]
+      rewards: [
+        {
+          id: "1B0EEC3C2D966024"
+          type: "item"
+          item: "supplementaries:globe"
+        }
+        {
+          id: "638073F1EAE9707C"
+          type: "xp"
+          xp: 70
+        }
+      ]
+    }
+    {
+      id: "32A113CCD78C1433"
+      title: "Звук Династии"
+      subtitle: "Колонки JBL и DJ-пульт"
+      icon: "dynastysound:dj_controller"
+      x: -2.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "20C7AB3DB06206AB"
+      ]
+      description: [
+        "&7&oСреди забытых реликвий нашлись странные акустические кристаллы Династии, способные наполнить даже мрачную цитадель живым ритмом.&r"
+        ""
+        "&6Гайд:&r Поставь &eJBL Boombox&r или свяжи несколько колонок в единую сеть от &eDJ Controller&r с помощью &bAudio Link Cable&r. В интерфейсе пульта или колонки можно загрузить свои &aMP3-треки&r или использовать &dMusic USB&r!"
+      ]
+      tasks: [
+        {
+          id: "63AEBE6D2B0B42BC"
+          type: "item"
+          item: "dynastysound:jbl_boombox_black"
+        }
+        {
+          id: "32A6647C2DDDCC24"
+          type: "item"
+          item: "dynastysound:dj_controller"
+        }
+      ]
+      rewards: [
+        {
+          id: "66DCA5F952A6BC5C"
+          type: "item"
+          item: "dynastysound:audio_cable"
+          count: 2
+        }
+        {
+          id: "4D70C585E1FD8E3C"
+          type: "item"
+          item: "dynastysound:music_usb"
+        }
+        {
+          id: "3F4ACB5D193E8AF1"
+          type: "xp"
+          xp: 80
+        }
+      ]
+    }
+    {
+      id: "2B50A8E204BF27FD"
+      title: "Единый Магический Склад"
+      subtitle: "Эпоха 1: Tom's Simple Storage"
+      icon: "toms_storage:ts.inventory_connector"
+      x: -2.0d
+      y: 1.6d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "53D272A7F26F9FE7"
+        "46CCBC42E4916176"
+      ]
+      description: [
+        "&7&oС открытием первой Эпохи аспекты порядка позволяют сплести все сундуки базы в единую логическую сеть ещё до эры кристаллов.&r"
+        ""
+        "&6Гайд:&r В Эпохе 1 открывается &dTom's Simple Storage&r! Подключи &eInventory Connector&r к контроллеру Sophisticated Storage или объедини разрозненные сундуки с помощью &eInventory Cable&r."
+      ]
+      tasks: [
+        {
+          id: "41BAEC671932C2B9"
+          type: "item"
+          item: "toms_storage:ts.inventory_connector"
+        }
+        {
+          id: "254832D9FC7C8E4D"
+          type: "item"
+          item: "toms_storage:ts.inventory_cable"
+          count: 12L
+        }
+      ]
+      rewards: [
+        {
+          id: "3E41B3BED7DACE12"
+          type: "xp"
+          xp: 120
+        }
+      ]
+    }
+    {
+      id: "329AD1718B0C0AE1"
+      title: "Крафтовый и Беспроводной Терминалы"
+      subtitle: "Поиск по всем сундукам до эры AE2"
+      icon: "toms_storage:ts.crafting_terminal"
+      x: 0.0d
+      y: 1.6d
+      optional: true
+      dependencies: [
+        "2B50A8E204BF27FD"
+      ]
+      description: [
+        "&7&oЕдиное окно доступа к каждому свитку и слитку экономит часы рутины и готовит ум к будущей цифровой матрице ME-сети.&r"
+        ""
+        "&6Гайд:&r Поставь &eCrafting Terminal&r на коннектор, чтобы искать вещи и крафтить прямо из общего склада. А с &bWireless Terminal&r открывай хранилище из любой точки базы!"
+      ]
+      tasks: [
+        {
+          id: "19818D5F75579A69"
+          type: "item"
+          item: "toms_storage:ts.crafting_terminal"
+        }
+        {
+          id: "2ADF1B44457A07C2"
+          type: "item"
+          item: "toms_storage:ts.wireless_terminal"
+        }
+      ]
+      rewards: [
+        {
+          id: "2361A424C67E4F75"
+          type: "xp"
+          xp: 160
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

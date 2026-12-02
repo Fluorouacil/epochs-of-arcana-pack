@@ -1,0 +1,8 @@
+name = "ProbeJS"
+filename = "probejs-6.0.0-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JJNYRb4B/versions/XIxTqWLF/probejs-6.0.0-forge.jar"
+hash-format = "sha256"
+hash = "dfb621e92b22069e235753947586b4b2f17cd3597804962f36100192a078f834"

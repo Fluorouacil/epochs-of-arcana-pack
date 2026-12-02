@@ -1,0 +1,363 @@
+{
+  id: "3EBD2A25D0FE0530"
+  group: "25C81377570130D8"
+  order_index: 12
+  filename: "side_botania_mastery"
+  title: "Флора и Автоматизация Botania"
+  subtitle: [
+    "Функциональные и генерирующие цветы, кольца маны, Корпорея и эндгейм-реликвии."
+  ]
+  icon: "botania:gourmaryllis"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "2B04045F6208CCCE"
+      title: "Носимая Мана"
+      subtitle: "Эпоха 0: Планшет и Кольцо маны"
+      icon: "botania:mana_ring"
+      x: -6.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "78A77C2F3BA648C1"
+      ]
+      description: [
+        "&7&oИстинный друид не привязан к каменному бассейну: он носит концентрированный свет маны прямо на пальце и в руке.&r"
+        ""
+        "&6Гайд:&r Заряди &eПланшет маны&r, бросив его в Бассейн маны, и вплавь его в &bКольцо маны&r для слота кольца &dCurios&r — оно питает твои инструменты и броню прямо из кармана."
+      ]
+      tasks: [
+        {
+          id: "627327348CB10A51"
+          type: "item"
+          item: "botania:mana_tablet"
+        }
+        {
+          id: "595A4127F893F979"
+          type: "item"
+          item: "botania:mana_ring"
+        }
+      ]
+      rewards: [
+        {
+          id: "44E3BFB5D5ADAF39"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "14294BC22AC8437D"
+      title: "Цветы-Помощники"
+      subtitle: "Воронок, Экзопламя и Агрогвоздика"
+      icon: "botania:hopperhock"
+      x: -4.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "2B04045F6208CCCE"
+      ]
+      description: [
+        "&7&oЖивые лепестки слушают шёпот маны и сами берут на себя заботу о горнах, пашнях и сборе рассыпанных сокровищ.&r"
+        ""
+        "&6Гайд:&r Свяжи функциональные цветы с Бассейном маны: &eВоронок (Hopperhock)&r подбирает предметы вокруг в ближайшие сундуки, &cЭкзопламя&r греет печи маной без угля, а &aАгрогвоздика&r ускоряет рост культур и трав!"
+      ]
+      tasks: [
+        {
+          id: "61289619482B223F"
+          type: "item"
+          item: "botania:hopperhock"
+        }
+        {
+          id: "22F3191F2DC1E297"
+          type: "item"
+          item: "botania:exoflame"
+        }
+        {
+          id: "7AA65F7CFDFDEB5B"
+          type: "item"
+          item: "botania:agricarnation"
+        }
+      ]
+      rewards: [
+        {
+          id: "596DBC16D83520AF"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "11B73DB860E38606"
+      title: "Магическая Глина"
+      subtitle: "Clayconia для печей и гончарства"
+      icon: "botania:clayconia"
+      x: -4.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "2B04045F6208CCCE"
+      ]
+      description: [
+        "&7&oТам, где иссякают речные отмели, расцветает синий бутон, силой маны насыщающий сухой песок влагой древних рек.&r"
+        ""
+        "&6Гайд:&r Поставь &eClayconia&r в радиусе Бассейна маны и размести вокруг песок — цветок силой маны превратит его в комочки &bглины&r, став идеальным бесконечным источником ресурса."
+      ]
+      tasks: [
+        {
+          id: "7A4650314A3668B9"
+          type: "item"
+          item: "botania:clayconia"
+        }
+      ]
+      rewards: [
+        {
+          id: "64DAB4A4FC9CC761"
+          type: "xp"
+          xp: 85
+        }
+      ]
+    }
+    {
+      id: "2D6CC0ADDF1D6047"
+      title: "Руны Стихий и Времён Года"
+      subtitle: "Эпоха 2: Рунический алтарь"
+      icon: "botania:rune_spring"
+      x: -1.5d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "14294BC22AC8437D"
+        "11B73DB860E38606"
+        "7AD6C1CF2782BD00"
+      ]
+      description: [
+        "&7&oВо второй Эпохе камни начинают запоминать смену сезонов, запечатывая дыхание весны, зной лета и силу стихий на алтаре.&r"
+        ""
+        "&6Гайд:&r С открытием Эпохи 2 выкуй на &eРуническом алтаре&r стихийные руны (Земли и Воздуха), а из них — сезонные &aРуны Весны&r и &eЛета&r для мощной генерации маны. Для финализации крафта брось на алтарь Жизнекамень и кликни Посохом леса."
+      ]
+      tasks: [
+        {
+          id: "1CEA5F2563C37B3A"
+          type: "item"
+          item: "botania:rune_earth"
+        }
+        {
+          id: "5273E4FA77384840"
+          type: "item"
+          item: "botania:rune_air"
+        }
+        {
+          id: "1AB9567501B4D39B"
+          type: "item"
+          item: "botania:rune_spring"
+        }
+        {
+          id: "5DB5C35447BCD208"
+          type: "item"
+          item: "botania:rune_summer"
+        }
+      ]
+      rewards: [
+        {
+          id: "4604841225651601"
+          type: "xp"
+          xp: 240
+        }
+      ]
+    }
+    {
+      id: "633C2030D98D1FA5"
+      title: "Гурмалис, Роза и Термалилия"
+      subtitle: "Переход на промышленную ману"
+      icon: "botania:gourmaryllis"
+      x: 0.5d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "2D6CC0ADDF1D6047"
+      ]
+      description: [
+        "&7&oПростые водолейки уже не утоляют жажду алтарей: пришло время цветов, питающихся пиршествами, магмой и самим опытом мага.&r"
+        ""
+        "&6Гайд:&r &eГурмалис&r даёт тонны маны за чередование разной еды (отлично дружит с &aFarmer's Delight&r!), &cТермалилия&r пьёт лаву с задержкой на остывание, а &dРоза Аркана&r поглощает опыт игрока и орбы XP!"
+      ]
+      tasks: [
+        {
+          id: "6EA82E1C1DA920D2"
+          type: "item"
+          item: "botania:gourmaryllis"
+        }
+        {
+          id: "5EDFE7558BD1521B"
+          type: "item"
+          item: "botania:thermalily"
+        }
+        {
+          id: "322193345FD7DE20"
+          type: "item"
+          item: "botania:rosa_arcana"
+        }
+      ]
+      rewards: [
+        {
+          id: "17F8F76CD600A858"
+          type: "xp"
+          xp: 280
+        }
+      ]
+    }
+    {
+      id: "4588309C922E0A6D"
+      title: "Рудоцвет (Orechid)"
+      subtitle: "Создание руд из чистого камня"
+      icon: "botania:orechid"
+      x: 0.5d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "2D6CC0ADDF1D6047"
+      ]
+      description: [
+        "&7&oКорни этого цветка уходят в саму память недр, пробуждая жилы железа, золота и самоцветов прямо в толще гладкого камня.&r"
+        ""
+        "&6Гайд:&r Поставь &eРудоцвет (Orechid)&r рядом с обычным камнем и подай много маны — он превратит стоящий вокруг камень в случайные руды мира!"
+      ]
+      tasks: [
+        {
+          id: "7AD38FA8CF7B9CE2"
+          type: "item"
+          item: "botania:orechid"
+        }
+      ]
+      rewards: [
+        {
+          id: "71F9A4E0455D5EBA"
+          type: "xp"
+          xp: 290
+        }
+      ]
+    }
+    {
+      id: "1EC473C4E3DA183E"
+      title: "Кекимурус и Энтропинниум"
+      subtitle: "Эпоха 4: Топовые генераторы маны"
+      icon: "botania:kekimurus"
+      x: 3.0d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "633C2030D98D1FA5"
+        "4588309C922E0A6D"
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oНа пороге высших эпох флора обретает невиданный аппетит, превращая сладости и ярость взрывов в ослепительные реки маны.&r"
+        ""
+        "&6Гайд:&r &eКекимурус&r поедает стоящие рядом торты, а &cЭнтропинниум&r преобразует взрывы ТНТ в огромные потоки маны для Террастали (главное, чтобы буфер цветка был пуст перед взрывом)!"
+      ]
+      tasks: [
+        {
+          id: "11FEDF9E2CFD8EE7"
+          type: "item"
+          item: "botania:kekimurus"
+        }
+        {
+          id: "2378E9A1F432FB45"
+          type: "item"
+          item: "botania:entropinnyum"
+        }
+      ]
+      rewards: [
+        {
+          id: "3A633B358FDDACFB"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+    {
+      id: "57CB5F59FBC7769B"
+      title: "Зеркало Маны и Корпорея"
+      subtitle: "Удалённый доступ к бассейнам и сети"
+      icon: "botania:corporea_index"
+      x: 5.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "1EC473C4E3DA183E"
+      ]
+      description: [
+        "&7&oОтражённый свет бассейнов преодолевает расстояния, а кристальные искры Корпореи разносят вещи по единому зову мысли.&r"
+        ""
+        "&6Гайд:&r Привяжи &bЗеркало маны&r к стационарному бассейну (Shift+ПКМ), и оно будет питать носимые предметы бесконечно. &dИскры Корпореи&r над сундуками строят беспроводной заказ предметов через &eИндекс Корпореи&r!"
+      ]
+      tasks: [
+        {
+          id: "1A7B31662A9A558E"
+          type: "item"
+          item: "botania:mana_mirror"
+        }
+        {
+          id: "6486CBB6FF93DE11"
+          type: "item"
+          item: "botania:corporea_spark"
+          count: 4L
+        }
+        {
+          id: "2E8FC842698A3140"
+          type: "item"
+          item: "botania:corporea_index"
+        }
+      ]
+      rewards: [
+        {
+          id: "1281301E1987A408"
+          type: "xp"
+          xp: 620
+        }
+      ]
+    }
+    {
+      id: "735C520B519E6FF6"
+      title: "Крылья Флюгеля и Реликвии Гайи"
+      subtitle: "Награда за победу над Гайей II"
+      icon: "botania:flight_tiara"
+      x: 5.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "1EC473C4E3DA183E"
+      ]
+      description: [
+        "&7&oПобедившему Духа Гайи II открывается наследие богов: небесный полёт и кольца древних повелителей, вплетённые в нити судьбы.&r"
+        ""
+        "&6Гайд:&r Собери &bТиару Флюгеля&r (крылья за ману) и открой Кости Судьбы после победы над &dГайей II&r ради легендарных реликвий: &eКольца Одина&r (+сердца и защита от стихий), Кольца Тора и Кольца Локи."
+      ]
+      tasks: [
+        {
+          id: "349DE153E5F87255"
+          type: "item"
+          item: "botania:flight_tiara"
+        }
+        {
+          id: "43B989C8EBE60E2B"
+          type: "item"
+          item: "botania:odin_ring"
+        }
+      ]
+      rewards: [
+        {
+          id: "685F9319519AC8E9"
+          type: "xp"
+          xp: 850
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

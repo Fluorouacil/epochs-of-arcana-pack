@@ -1,0 +1,8 @@
+name = "Thaumic Tinkerer"
+filename = "TC4Continuation.Thaumic-Tinkerer-2.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Tinkerer-2.6.jar"
+hash-format = "sha256"
+hash = "91339243e21518ab5c50c0da937a052e25ec5575d884d3af124c442ef3d5d89b"

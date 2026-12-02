@@ -1,0 +1,741 @@
+{
+  id: "7CF0CF93C22689B0"
+  group: "4B1C792C85D8E63F"
+  order_index: 4
+  filename: "epoch_4_eldritch_doom"
+  title: "Эпоха 4: Забытые Тайны и Погибель"
+  subtitle: [
+    "Матрица инфузии, Древние земли, Эльфы и Гайя Botania и Bosses of Mass Destruction."
+  ]
+  icon: "thaumcraft:infusion_matrix"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "321966B3AC256738"
+      title: "Сердце Инфузии"
+      subtitle: "Алтарь инфузии Thaumcraft"
+      icon: "thaumcraft:infusion_matrix"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oВисящий в воздухе камень жаждет приношений: здесь материя переплавляется под диктовку чистых аспектов.&r"
+        ""
+        "&6Гайд:&r Выстрой &eМатрицу инфузии&r (&b4&r магических камня, &b4&r кирпича и &eRunic Matrix&r сверху по центру), активируй жезлом и расставь минимум &b7&r &eМагических пьедесталов&r строго симметрично вокруг."
+      ]
+      tasks: [
+        {
+          id: "3A82A0B7BC2BB52B"
+          type: "item"
+          item: "thaumcraft:infusion_matrix"
+        }
+        {
+          id: "6E8A1D95F76BD818"
+          type: "item"
+          item: "thaumcraft:arcane_pedestal"
+          count: 7L
+        }
+      ]
+      rewards: [
+        {
+          id: "6BC822F2230212EB"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+    {
+      id: "2ACACE955925BFC8"
+      title: "Стабилизация и Полёт"
+      subtitle: "Свечи/черепа и Тауматургический пояс"
+      icon: "thaumcraft:hover_harness"
+      x: -6.0d
+      y: -4.6d
+      dependencies: [
+        "321966B3AC256738"
+      ]
+      description: [
+        "&7&oНеукрощённая инфузия срывает артефакты с камня; лишь строгая симметрия и крылья тауматурга удержат баланс.&r"
+        ""
+        "&6Гайд:&r Размести вокруг или под алтарём симметричные пары свечей, черепов или кластеров кристаллов — без стабилизации реагенты срывает с пьедесталов. Затем проведи инфузию &eТауматургического пояса полёта&r (&bHover Harness&r) — он пригодится и для Пробуждённого Ихора."
+      ]
+      tasks: [
+        {
+          id: "24DFE551FE1E73FE"
+          type: "item"
+          item: "thaumcraft:hover_harness"
+        }
+      ]
+      rewards: [
+        {
+          id: "516AF1CF1A646B5B"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "1F8F9B61011389CC"
+      title: "Шёпот Пустоты"
+      subtitle: "Искажение, Багровый культ и Пустотный металл"
+      icon: "thaumcraft:void_ingot"
+      x: -6.0d
+      y: 0.0d
+      dependencies: [
+        "321966B3AC256738"
+      ]
+      description: [
+        "&7&oКогда разум тауматурга надламывается под грузом искажения, из трещин реальности проступает живой чёрный металл.&r"
+        ""
+        "&6Гайд:&r Накопи &dИскажение (Warp)&r, открой раздел &dДревние знания&r (&bEldritch&r) и выбей из Багровых культистов книгу &eCrimson Rites&r. Переработай &eСемена пустоты&r в &eПустотный металл&r — самовосстанавливающийся сплав Бездны."
+      ]
+      tasks: [
+        {
+          id: "2BC9057244ABE56E"
+          type: "item"
+          item: "thaumcraft:void_seed"
+          count: 4L
+        }
+        {
+          id: "2D39C971247DB0E3"
+          type: "item"
+          item: "thaumcraft:void_ingot"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "7E98DFF7068CF391"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "2C7BE05520AB287E"
+      title: "Мантия Бездны"
+      subtitle: "Броня древнего мага"
+      icon: "thaumcraft:void_robe_chestplate"
+      x: -4.0d
+      y: -4.6d
+      dependencies: [
+        "1F8F9B61011389CC"
+        "2ACACE955925BFC8"
+      ]
+      description: [
+        "&7&oТот, кто облачается в шёлк и пластины Бездны, сам становится похож на древних стражей забытых руин.&r"
+        ""
+        "&6Гайд:&r Проведи инфузию &eШлема Бездны&r и &eМантии Бездны&r на Матрице. Эта броня даёт отличную защиту, скидку на &dВис&r, встроенное зрение ауры в шлеме и автопочинку."
+      ]
+      tasks: [
+        {
+          id: "7CA48CEADB41EF2B"
+          type: "item"
+          item: "thaumcraft:void_robe_helmet"
+        }
+        {
+          id: "19CD9B1E8656B663"
+          type: "item"
+          item: "thaumcraft:void_robe_chestplate"
+        }
+      ]
+      rewards: [
+        {
+          id: "298A2DFC0B26C378"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "38183F86249F349E"
+      title: "Древние Земли (Outer Lands)"
+      subtitle: "Лабиринт Древних Стражей"
+      icon: "thaumcraft:eldritch_eye"
+      x: -2.0d
+      y: -4.6d
+      dependencies: [
+        "2C7BE05520AB287E"
+      ]
+      description: [
+        "&7&oЗа чёрными обелисками таится лабиринт, в стенах которого навечно застыл холод вымершей цивилизации.&r"
+        ""
+        "&6Гайд:&r Найди Древний обелиск с алтарём, вставь &b4&r &eДревних ока&r (&bEldritch Eye&r) и шагни в портал &dOuter Lands&r. &cВнимание:&r в лабиринте отключён полёт — возьми лучшую броню, зелья и прочную кирку."
+      ]
+      tasks: [
+        {
+          id: "1A3C73ADBB53146D"
+          type: "item"
+          item: "thaumcraft:eldritch_eye"
+          count: 4L
+        }
+        {
+          id: "7F946A9861F040DA"
+          type: "dimension"
+          dimension: "thaumcraft:outer_lands"
+        }
+      ]
+      rewards: [
+        {
+          id: "6D48E45A9FA6C816"
+          type: "xp"
+          xp: 600
+        }
+      ]
+    }
+    {
+      id: "46373EA85745D430"
+      title: "Первородная Жемчужина"
+      subtitle: "Сердце босса Outer Lands"
+      icon: "thaumcraft:primordial_pearl"
+      x: 4.0d
+      y: -4.6d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "38183F86249F349E"
+      ]
+      description: [
+        "&7&oВ самом центре каменного склепа пульсирует сгусток первотворения, охраняемый бессмертным стражем.&r"
+        ""
+        "&6Гайд:&r Отыщи в лабиринте &dOuter Lands&r руническую скрижаль, открой зал босса и сокруши Древнего хранителя, чтобы получить &eПервородную жемчужину&r (&bPrimordial Pearl&r)."
+      ]
+      tasks: [
+        {
+          id: "55438BFD8B83C73F"
+          type: "item"
+          item: "thaumcraft:primordial_pearl"
+        }
+      ]
+      rewards: [
+        {
+          id: "36D92EE2A2391609"
+          type: "xp"
+          xp: 720
+        }
+      ]
+    }
+    {
+      id: "15F54142E5E49288"
+      title: "Плита Агломерации"
+      subtitle: "Botania: Поток маны от Искр"
+      icon: "botania:terra_plate"
+      x: -4.0d
+      y: 0.0d
+      dependencies: [
+        "1F8F9B61011389CC"
+      ]
+      description: [
+        "&7&oКамень и лазурит сплетаются в алтарь сжатия, способный сплавить живую ману в плоть металла.&r"
+        ""
+        "&6Гайд:&r Выложи площадку &b3x3&r в шахматном порядке из блоков лазурита и жизнекамня, поставь в центр &eПлиту земной агломерации&r и подключи её к бассейнам маны с помощью &eИскр&r (&bSparks&r)."
+      ]
+      tasks: [
+        {
+          id: "6C2730F12B29AD44"
+          type: "item"
+          item: "botania:terra_plate"
+        }
+        {
+          id: "1290B0B43D25C0A4"
+          type: "item"
+          item: "botania:spark"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "2B18D6F5C17E0740"
+          type: "xp"
+          xp: 460
+        }
+      ]
+    }
+    {
+      id: "2DC0B6A386EE50B0"
+      title: "Слиток Террастали"
+      subtitle: "Синтез манастали, мана-жемчуга и мана-алмаза"
+      icon: "botania:terrasteel_ingot"
+      x: -2.0d
+      y: 0.0d
+      dependencies: [
+        "15F54142E5E49288"
+      ]
+      description: [
+        "&7&oВспышка изумрудного света рождает сплав, в котором бьётся сама кровь земли и леса.&r"
+        ""
+        "&6Гайд:&r Брось на &eПлиту земной агломерации&r слиток манастали, мана-жемчуг и мана-алмаз — на один слиток уходит &bполбассейна маны&r. &eТеррасталь&r откроет тебе дорогу в Альфхейм!"
+      ]
+      tasks: [
+        {
+          id: "1DC0ABAB93E7736F"
+          type: "item"
+          item: "botania:terrasteel_ingot"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "3BBCE3E05CFA0E9C"
+          type: "xp"
+          xp: 520
+        }
+      ]
+    }
+    {
+      id: "3FA3A7C6DE7B1C95"
+      title: "Врата Альфхейма"
+      subtitle: "Обмен с эльфами"
+      icon: "botania:alfheim_portal"
+      x: 0.0d
+      y: 0.0d
+      dependencies: [
+        "2DC0B6A386EE50B0"
+      ]
+      description: [
+        "&7&oДревний народ светлых лесов отвечает лишь тем, кто сумел зажечь зелёную арку потоком живой маны.&r"
+        ""
+        "&6Гайд:&r Собери арку из жизнедерева с &eЯдром эльфийских врат&r, поставь рядом &b2&r бассейна маны с &eПриродными пилонами&r и направь в ядро луч из распространителя, чтобы открыть портал."
+      ]
+      tasks: [
+        {
+          id: "535689F09673E9E6"
+          type: "item"
+          item: "botania:alfheim_portal"
+        }
+        {
+          id: "5A18C11C06FAD808"
+          type: "item"
+          item: "botania:natura_pylon"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "2AF589E00D6E9D3C"
+          type: "xp"
+          xp: 540
+        }
+      ]
+    }
+    {
+      id: "112B3E2B2F4533CC"
+      title: "Дары Альфхейма"
+      subtitle: "Элементий, пыль фей и драконий камень"
+      icon: "botania:elementium_ingot"
+      x: 2.0d
+      y: 0.0d
+      dependencies: [
+        "3FA3A7C6DE7B1C95"
+      ]
+      description: [
+        "&7&oСветлые кузнецы по ту сторону арки не жалуют чужаков, но охотно меняют диковины на земную ману.&r"
+        ""
+        "&6Гайд:&r Брось в открытые врата Альфхейма жизнедерево, манасталь, мана-жемчуг и мана-алмазы — взамен эльфы выбросят &eДревесину мечтаний&r, &eЭлементий&r, &eПыль пикси&r и &eДраконий камень&r."
+      ]
+      tasks: [
+        {
+          id: "2206C47601C086BB"
+          type: "item"
+          item: "botania:elementium_ingot"
+          count: 4L
+        }
+        {
+          id: "407CF4084B50BAA5"
+          type: "item"
+          item: "botania:pixie_dust"
+          count: 4L
+        }
+        {
+          id: "58D1A6FE78C1E182"
+          type: "item"
+          item: "botania:dragonstone"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "26B75DE5EA6F9BDE"
+          type: "xp"
+          xp: 560
+        }
+      ]
+    }
+    {
+      id: "2FD919D155A40A51"
+      title: "Арена Стража Гайи"
+      subtitle: "4 Пилона Гайи вокруг Маяка"
+      icon: "botania:gaia_pylon"
+      x: 4.0d
+      y: 0.0d
+      dependencies: [
+        "112B3E2B2F4533CC"
+      ]
+      description: [
+        "&7&oЧетыре пилона вычерчивают границу священного круга — здесь сама природа сойдёт для поединка.&r"
+        ""
+        "&6Гайд:&r Расчисти ровную открытую арену вокруг активированного &eМаяка&r (проверь отсутствие ям и препятствий) и установи по диагоналям &b4&r &eПилона Гайи&r согласно Лексикону."
+      ]
+      tasks: [
+        {
+          id: "2D80EB1A4F4E44C2"
+          type: "item"
+          item: "botania:gaia_pylon"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "15A5D8AE681A2F47"
+          type: "xp"
+          xp: 540
+        }
+      ]
+    }
+    {
+      id: "3D486FA34DBBC785"
+      title: "Страж Природы"
+      subtitle: "Босс Botania: Guardian of Gaia"
+      icon: "botania:life_essence"
+      x: 6.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "2FD919D155A40A51"
+      ]
+      description: [
+        "&7&oОсколок гнева самой земли принимает облик воина, чтобы проверить, достоин ли маг высших тайн.&r"
+        ""
+        "&6Гайд:&r Нажми &bShift+ПКМ&r слитком &eТеррастали&r по Маяку и победи &cСтража Гайи&r (&bGuardian of Gaia&r). Выпавшие &eДухи Гайи&r обязательны для &6Первородного Ядра&r и создания Ихора."
+      ]
+      tasks: [
+        {
+          id: "17637087925EEA23"
+          type: "kill"
+          entity: "botania:doppleganger"
+          value: 1L
+        }
+        {
+          id: "1753222F116578AA"
+          type: "item"
+          item: "botania:life_essence"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "57CE904A8E798307"
+          type: "item"
+          item: "botania:gaia_ingot"
+        }
+        {
+          id: "1FAF2C9691D3FC1A"
+          type: "xp"
+          xp: 780
+        }
+      ]
+    }
+    {
+      id: "5A09ED27003E64FF"
+      title: "Испытание Гайи II"
+      subtitle: "Дополнение: Кость Судьбы и Реликвии"
+      icon: "botania:dice"
+      x: 6.0d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "3D486FA34DBBC785"
+      ]
+      description: [
+        "&7&oБросив в маяк слиток духа самой Гайи, смельчак пробуждает бурю, наградой за которую служит судьба.&r"
+        ""
+        "&6Гайд:&r Активируй Маяк &eСлитком духа Гайи&r (&bGaia Spirit Ingot&r), чтобы вызвать усиленную вторую версию босса и выбить &eКость Судьбы&r с редкими реликвиями Botania."
+      ]
+      tasks: [
+        {
+          id: "486DB06138D26807"
+          type: "item"
+          item: "botania:dice"
+        }
+      ]
+      rewards: [
+        {
+          id: "56608A35552E16BD"
+          type: "xp"
+          xp: 900
+        }
+      ]
+    }
+    {
+      id: "4550F70174591818"
+      title: "Глубинный Цветок"
+      subtitle: "Босс BOMD: Void Blossom"
+      icon: "bosses_of_mass_destruction:void_thorn"
+      x: -4.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "1F8F9B61011389CC"
+      ]
+      description: [
+        "&7&oВ самых глубоких расщелинах земли расцвёл ядовитый бутон Погибели, питающийся тьмой недр.&r"
+        ""
+        "&6Гайд:&r Скрафти &eПустотную лилию&r (&bVoid Lily&r) и следуй за её частицами к глубоким сланцевым пещерам у дна мира. Срази &cVoid Blossom&r, не забывая срубать лечащие его шипы!"
+      ]
+      tasks: [
+        {
+          id: "6E854BB6E9E48363"
+          type: "item"
+          item: "bosses_of_mass_destruction:void_lily"
+        }
+        {
+          id: "20B1BD4FCB998804"
+          type: "kill"
+          entity: "bosses_of_mass_destruction:void_blossom"
+          value: 1L
+        }
+        {
+          id: "59DF610411B0D626"
+          type: "item"
+          item: "bosses_of_mass_destruction:void_thorn"
+        }
+      ]
+      rewards: [
+        {
+          id: "22A0853AB6A7CD25"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+    {
+      id: "1BFD750D59CA0D2A"
+      title: "Владыка Стужи"
+      subtitle: "Босс BOMD: Night Lich"
+      icon: "bosses_of_mass_destruction:ancient_anima"
+      x: -1.5d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "4550F70174591818"
+      ]
+      description: [
+        "&7&oЛедяной шпиль хранит корону мертвеца, чьё дыхание замораживает время и уносит блуждающие души.&r"
+        ""
+        "&6Гайд:&r Отыщи ледяную башню по направлению &eЗвезды душ&r (&bSoul Star&r) и вставь &b4&r звезды в алтари на вершине. Победи &cНочного Лича&r (&bNight Lich&r), чтобы получить &eДревнюю аниму&r."
+      ]
+      tasks: [
+        {
+          id: "21926825903EB3D3"
+          type: "item"
+          item: "bosses_of_mass_destruction:soul_star"
+          count: 4L
+        }
+        {
+          id: "12A8C3B3D788FD88"
+          type: "kill"
+          entity: "bosses_of_mass_destruction:lich"
+          value: 1L
+        }
+        {
+          id: "10FC433494DB6A31"
+          type: "item"
+          item: "bosses_of_mass_destruction:ancient_anima"
+        }
+      ]
+      rewards: [
+        {
+          id: "65564EB2E81C0E35"
+          type: "xp"
+          xp: 650
+        }
+      ]
+    }
+    {
+      id: "13709763C9B378FC"
+      title: "Кулак Преисподней"
+      subtitle: "Босс BOMD: Nether Gauntlet"
+      icon: "bosses_of_mass_destruction:blazing_eye"
+      x: 1.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "1BFD750D59CA0D2A"
+      ]
+      description: [
+        "&7&oСреди лавовых морей покоится каменная длань титана, и в её ладони тлеет неугасимое око гнева.&r"
+        ""
+        "&6Гайд:&r Найди в Незере чернитную арену и сломай &eЗапечатанный чернит&r в центре. Уклоняйся от атак &cNether Gauntlet&r, бей в &bоткрытый глаз&r на его ладони и забери &eПылающее око&r."
+      ]
+      tasks: [
+        {
+          id: "6265E86F41B6684A"
+          type: "kill"
+          entity: "bosses_of_mass_destruction:gauntlet"
+          value: 1L
+        }
+        {
+          id: "1804C895A2C2BBE8"
+          type: "item"
+          item: "bosses_of_mass_destruction:blazing_eye"
+        }
+      ]
+      rewards: [
+        {
+          id: "5D334E7521DB708D"
+          type: "xp"
+          xp: 700
+        }
+      ]
+    }
+    {
+      id: "522E42B384046A27"
+      title: "Осколки Греха"
+      subtitle: "Forbidden Magic и Thaumic Horizons"
+      icon: "forbidden_magic:morph_pickaxe"
+      x: -4.0d
+      y: 4.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "1F8F9B61011389CC"
+      ]
+      description: [
+        "&7&oСреди запретных манускриптов таятся чернила греха и иглы хирурга, меняющие саму плоть живого.&r"
+        ""
+        "&6Гайд:&r В Эпохе 4 открылся доступ к &dForbidden Magic&r, &dThaumic Horizons&r и &dThaumic Futures&r. Собери базовые инструменты и изучай их ветку подробнее в главе &6«Тайные Аддоны Тауматургии»&r."
+      ]
+      tasks: [
+        {
+          id: "3FE3126F1307759B"
+          type: "item"
+          item: "forbidden_magic:morph_pickaxe"
+        }
+        {
+          id: "4BB6B75BF4205123"
+          type: "item"
+          item: "thaumichorizons:empty_syringe"
+        }
+      ]
+      rewards: [
+        {
+          id: "1B19461640C93C3E"
+          type: "xp"
+          xp: 420
+        }
+      ]
+    }
+    {
+      id: "146F7F1A1EF5C2DE"
+      title: "Набалдашник: Первородный"
+      subtitle: "Компонент для Пробуждённого Ихора"
+      icon: "thaumcraft:focus_primal"
+      x: 4.0d
+      y: -6.6d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "46373EA85745D430"
+      ]
+      description: [
+        "&7&oЗамкнутая в хрустале жемчужина из Древних земель концентрирует ярость всех шести стихий сразу.&r"
+        ""
+        "&6Гайд:&r Создай &eНабалдашник: Первородный&r (&bFocus: Primal&r) на основе Первородной жемчужины — он обязательно потребуется для пробуждения &dИхорной кирасы&r в Эпохе 5."
+      ]
+      tasks: [
+        {
+          id: "55988A9607BE40C8"
+          type: "item"
+          item: "thaumcraft:focus_primal"
+        }
+      ]
+      rewards: [
+        {
+          id: "19A45D85BA6D3F96"
+          type: "xp"
+          xp: 550
+        }
+      ]
+    }
+    {
+      id: "3EA85341055225B5"
+      title: "Первородное Ядро"
+      subtitle: "Переход в Эпоху 5: Ихор и Катаклизм"
+      icon: "kubejs:primordial_core"
+      x: 8.5d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "46373EA85745D430"
+        "3D486FA34DBBC785"
+        "13709763C9B378FC"
+      ]
+      description: [
+        "&7&oВсе нити арканы сходятся воедино: от ведьмовской тьмы до эльфийского света и трофеев Погибели.&r"
+        ""
+        "&6Гайд:&r Проведи великую инфузию вокруг &eПечати Забытых Тайн&r: соедини &eДух Гайи&r, &eЭлементий&r, &eПустотный металл&r, &eТеррасталь&r, &eОчищенное зло&r и трофеи трёх боссов Погибели в &6Первородное Ядро&r."
+        "&aПрогресс:&r Откроется &6Эпоха 5&r: измерение &dКрая (The End)&r, &dИхор&r, &bApplied Energistics 2 + Thaumic Energistics&r и титаны &cL_Ender's Cataclysm&r!"
+      ]
+      tasks: [
+        {
+          id: "30E40240AA35D9EA"
+          type: "item"
+          item: "kubejs:primordial_core"
+        }
+      ]
+      rewards: [
+        {
+          id: "32FD605249E587D5"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_5"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "614161C4625B03E3"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 5: Ихор и Катаклизм\",\"color\":\"aqua\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "35AC71F33D946C0C"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:primordial_core"
+          title: "§6✦ Открыта Эпоха 5: Ихор и Катаклизм"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 5."
+        }
+        {
+          id: "64DA274C34C9301B"
+          type: "item"
+          item: "thaumic_tinkerer:nether_shard"
+          count: 4
+        }
+        {
+          id: "43C3B4619BC577CC"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

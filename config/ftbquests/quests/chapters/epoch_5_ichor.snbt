@@ -1,0 +1,789 @@
+{
+  id: "5C8AE7CC80727761"
+  group: "4B1C792C85D8E63F"
+  order_index: 5
+  filename: "epoch_5_ichor"
+  title: "Эпоха 5: Ихор и Катаклизм"
+  subtitle: [
+    "Покорение Энда, Пробуждённый Ихор, AE2 + Thaumic Energistics и боссы L_Ender's Cataclysm."
+  ]
+  icon: "thaumic_tinkerer:awakened_ichorcloth_chest"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "4E3A58F4D8CBCF8D"
+      title: "Раскол Края"
+      subtitle: "Измерение The End и Эндер-дракон"
+      icon: "minecraft:dragon_head"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "3EA85341055225B5"
+      ]
+      description: [
+        "&7&oЗавеса Пустоты рухнула, открыв бездну Края — небо над искажёнными островами рассекает крыльями древний дракон.&r"
+        ""
+        "&6Гайд:&r Отправься в &bКрай&r (переработанный модом &eNullscape&r) и победи &cЭндер-дракона&r. Во время боя собирай пустыми пузырьками &dДыхание дракона&r из фиолетовых облаков — оно пригодится для &6Катализатора Дракона&r."
+      ]
+      tasks: [
+        {
+          id: "7BD7DA9324474968"
+          type: "dimension"
+          dimension: "minecraft:the_end"
+        }
+        {
+          id: "172E08E779D66BCC"
+          type: "kill"
+          entity: "minecraft:ender_dragon"
+          value: 1L
+        }
+        {
+          id: "1134254E4CAAA4EE"
+          type: "item"
+          item: "minecraft:dragon_breath"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "6E43BA2A513A2888"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+    {
+      id: "3E32225BB810CD2B"
+      title: "Твердыня Обсидилита"
+      subtitle: "Босс BOMD: Obsidilith"
+      icon: "bosses_of_mass_destruction:obsidian_heart"
+      x: -6.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "4E3A58F4D8CBCF8D"
+      ]
+      description: [
+        "&7&oНа дальних островах дремлет монолит из живого обсидиана — его сердце бьётся в такт древней магии Края.&r"
+        ""
+        "&6Гайд:&r Найди на внешних островах &bКрая&r башню &cОбсидилита&r. Во время схватки сначала разрушай лечебные столбы-руны по краям арены, затем добей босса и забери &dОбсидиановое сердце&r для крафта &6Пробуждённого Ихора&r."
+      ]
+      tasks: [
+        {
+          id: "1963635B2E14B838"
+          type: "kill"
+          entity: "bosses_of_mass_destruction:obsidilith"
+          value: 1L
+        }
+        {
+          id: "587E4B9C6772A7FA"
+          type: "item"
+          item: "bosses_of_mass_destruction:obsidian_heart"
+        }
+      ]
+      rewards: [
+        {
+          id: "46540CEE5AB1DA29"
+          type: "xp"
+          xp: 850
+        }
+      ]
+    }
+    {
+      id: "2AC91D52FF4ADD68"
+      title: "Осколки Двух Измерений"
+      subtitle: "Подготовка к крафту Ихора"
+      icon: "thaumic_tinkerer:ender_shard"
+      x: -4.0d
+      y: 0.0d
+      dependencies: [
+        "3E32225BB810CD2B"
+      ]
+      description: [
+        "&7&oПламя преисподней и холод бездны оседают в кристальных гранях — тауматурги зовут их плотью двух миров.&r"
+        ""
+        "&6Гайд:&r Собери по &a4 шт.&r &cОсколков Незера&r и &dОсколков Края&r: они выпадают при убийстве мобов в &6Незере&r и &bКраю&r (особенно при использовании заряженного имбуэд-оружия или по рецептам &eThaumic Tinkerer&r)."
+      ]
+      tasks: [
+        {
+          id: "463660194D41773F"
+          type: "item"
+          item: "thaumic_tinkerer:nether_shard"
+          count: 4L
+        }
+        {
+          id: "593A0FC38A7DC45F"
+          type: "item"
+          item: "thaumic_tinkerer:ender_shard"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "29657B77EF9940BC"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+    {
+      id: "353A74C630542022"
+      title: "Кровь Богов — Ихор"
+      subtitle: "Инфузия Ихора вокруг Первородного Ядра"
+      icon: "thaumic_tinkerer:ichor"
+      x: -2.0d
+      y: 0.0d
+      dependencies: [
+        "2AC91D52FF4ADD68"
+      ]
+      description: [
+        "&7&oЗолотистая влага, что течёт в венах забытых божеств — одна её капля способна переплавить законы самой Арканы.&r"
+        ""
+        "&6Гайд:&r Проведи ритуал на &bМатрице инфузии&r: в центр помести &6Первородное Ядро&r, а на пьедесталы — &eЗвезду Незера&r, &aДух Гайи&r, &dПустотный металл&r, &cОгненный слиток&r и осколки двух измерений. Не забудь мощную стабилизацию!"
+      ]
+      tasks: [
+        {
+          id: "25C16293C43EBA79"
+          type: "item"
+          item: "thaumic_tinkerer:ichor"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "2C73BEDD6AF6EC7B"
+          type: "xp"
+          xp: 950
+        }
+      ]
+    }
+    {
+      id: "7EC351FEB8CCADE2"
+      title: "Ихорий и Ихорная Ткань"
+      subtitle: "Сверхпрочный металл и ткань"
+      icon: "thaumic_tinkerer:ichorium"
+      x: 0.0d
+      y: 0.0d
+      dependencies: [
+        "353A74C630542022"
+      ]
+      description: [
+        "&7&oВ горниле тауматурга ихор сплавляется с металлом и нитью, рождая материю, не знавшую тлена.&r"
+        ""
+        "&6Гайд:&r Создай на магическом верстаке слитки &6Ихория&r и сотки &dИхорную ткань&r (Ichorcloth) — это базовые материалы для божественной брони и пробуждённых инструментов."
+      ]
+      tasks: [
+        {
+          id: "679AD195A3E3C48F"
+          type: "item"
+          item: "thaumic_tinkerer:ichorium"
+          count: 6L
+        }
+        {
+          id: "34A82A9A77438F7B"
+          type: "item"
+          item: "thaumic_tinkerer:ichor_cloth"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "2616A5C48A35494B"
+          type: "xp"
+          xp: 950
+        }
+      ]
+    }
+    {
+      id: "2021ED699D5B6F19"
+      title: "Ихорная Мантия"
+      subtitle: "Заготовка для Пробуждения"
+      icon: "thaumic_tinkerer:ichorcloth_chest"
+      x: 2.0d
+      y: 0.0d
+      dependencies: [
+        "7EC351FEB8CCADE2"
+      ]
+      description: [
+        "&7&oЛёгкое касание ихорной ткани дарует тело ветрам, а руны отражения сводят на нет вражеские чары.&r"
+        ""
+        "&6Гайд:&r Сшей базовую &dИхорную кирасу&r (Ichorcloth Robe Chestplate) и подготовь &bНабалдашник Полёта&r и &eНабалдашник Отражения&r (а также &6Первородный набалдашник&r по рецепту инфузии) — всё это пойдёт в пробуждение брони."
+      ]
+      tasks: [
+        {
+          id: "59B7B1B3D95F0AB2"
+          type: "item"
+          item: "thaumic_tinkerer:ichorcloth_chest"
+        }
+        {
+          id: "572894AC7A713312"
+          type: "item"
+          item: "thaumic_tinkerer:focus_flight"
+        }
+        {
+          id: "2A88AE5C680AC722"
+          type: "item"
+          item: "thaumic_tinkerer:focus_deflection"
+        }
+      ]
+      rewards: [
+        {
+          id: "6BC08DEC285FBA44"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+    {
+      id: "1582E8C588584C2C"
+      title: "Пробуждённый Ихор"
+      subtitle: "Основа будущей Виверновой брони"
+      icon: "thaumic_tinkerer:awakened_ichorcloth_chest"
+      x: 4.0d
+      y: 0.0d
+      dependencies: [
+        "2021ED699D5B6F19"
+      ]
+      description: [
+        "&7&oКогда ихорная мантия впитывает сердце обсидиана и волю Гайи, она обретает собственную душу и крылья света.&r"
+        ""
+        "&6Гайд:&r Пробуди &dИхорную кирасу&r на &bМатрице инфузии&r. В этом модпаке рецепт усилен: требуются &6Первородное Ядро&r, &dОбсидиановое сердце&r, &aСлиток духа Гайи&r и &aТеррасталь&r."
+        "&eВажно:&r Сохрани &6Пробуждённый ихорный нагрудник&r — в &bЭпохе 6&r он станет основой для слияния в &dНагрудник Виверны&r!"
+      ]
+      tasks: [
+        {
+          id: "1C803018766C7F46"
+          type: "item"
+          item: "thaumic_tinkerer:awakened_ichorcloth_chest"
+        }
+      ]
+      rewards: [
+        {
+          id: "201863CE9E3BB495"
+          type: "xp"
+          xp: 1350
+        }
+      ]
+    }
+    {
+      id: "7844668396DDF9EC"
+      title: "Полное Пробуждение"
+      subtitle: "Дополнение: Полный сет Ихора"
+      icon: "thaumic_tinkerer:awakened_ichorcloth_helm"
+      x: 4.0d
+      y: -2.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "1582E8C588584C2C"
+      ]
+      description: [
+        "&7&oЛишь облачённый в полный доспех пробуждённого ихора способен выстоять перед гневом древних титанов Катаклизма.&r"
+        ""
+        "&6Гайд:&r Пробуди на &bМатрице инфузии&r шлем, поножи и сапоги Ихора. Полный комплект дарует мощную защиту, ночное зрение, быстрый бег и поможет пережить схватки с &cИгнисом&r, &bЛевиафаном&r и &dМаледиктусом&r."
+      ]
+      tasks: [
+        {
+          id: "683057CF4CC67786"
+          type: "item"
+          item: "thaumic_tinkerer:awakened_ichorcloth_helm"
+        }
+        {
+          id: "6A296E8BB6517D43"
+          type: "item"
+          item: "thaumic_tinkerer:awakened_ichorcloth_legs"
+        }
+        {
+          id: "1EDC04C9AFB59CDE"
+          type: "item"
+          item: "thaumic_tinkerer:awakened_ichorcloth_boots"
+        }
+      ]
+      rewards: [
+        {
+          id: "2B2CD27AEBEDA4F5"
+          type: "xp"
+          xp: 1200
+        }
+      ]
+    }
+    {
+      id: "201535C44B1CC62F"
+      title: "Незеритовый Колосс"
+      subtitle: "Босс Cataclysm: Netherite Monstrosity"
+      icon: "cataclysm:monstrous_horn"
+      x: -4.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "3E32225BB810CD2B"
+      ]
+      description: [
+        "&7&oВ глубинах Незера гулко стучит молот — там в лавовых залах пробуждается живой бастион из проклятого незерита.&r"
+        ""
+        "&6Гайд:&r Скрафти &eMonstrous Eye&r и используй его в &cНезере&r, чтобы отыскать &6Кузницу души&r. Победи &cНезеритовое чудовище&r (Netherite Monstrosity) — берегись лавовых атак — и забери &dРог чудовища&r."
+      ]
+      tasks: [
+        {
+          id: "60333E5EBE4BCCDE"
+          type: "item"
+          item: "cataclysm:monstrous_eye"
+        }
+        {
+          id: "7E4DD08428896E7A"
+          type: "kill"
+          entity: "cataclysm:netherite_monstrosity"
+          value: 1L
+        }
+        {
+          id: "426E8776811C9032"
+          type: "item"
+          item: "cataclysm:monstrous_horn"
+        }
+      ]
+      rewards: [
+        {
+          id: "28C3F9EAAC9F1B8B"
+          type: "xp"
+          xp: 900
+        }
+      ]
+    }
+    {
+      id: "25E1B5B31E0594A5"
+      title: "Страж Руин Края"
+      subtitle: "Босс Cataclysm: Ender Guardian"
+      icon: "cataclysm:void_core"
+      x: -2.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.2d
+      dependencies: [
+        "201535C44B1CC62F"
+      ]
+      description: [
+        "&7&oПод сводами разрушенной цитадели несёт вечную вахту колосс пустоты, сжимающий в ладонях гравитацию.&r"
+        ""
+        "&6Гайд:&r Кидай &dVoid Eye&r в &bКраю&r, чтобы найти &6Разрушенную цитадель&r. Спустись на нижнюю арену, победи &cEnder Guardian&r (уворачивайся от гравитационных рывков) и забери &dЯдро пустоты&r."
+      ]
+      tasks: [
+        {
+          id: "2F123F1F4C8613BC"
+          type: "item"
+          item: "cataclysm:void_eye"
+        }
+        {
+          id: "6BBEB1F27694E7E5"
+          type: "kill"
+          entity: "cataclysm:ender_guardian"
+          value: 1L
+        }
+        {
+          id: "1360B9B35B04A3AF"
+          type: "item"
+          item: "cataclysm:void_core"
+        }
+      ]
+      rewards: [
+        {
+          id: "5DCB5F1A0370FB42"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+    {
+      id: "36B53EC30D3F9586"
+      title: "Повелитель Пепла"
+      subtitle: "Босс Cataclysm: Ignis"
+      icon: "cataclysm:ignitium_ingot"
+      x: 0.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "25E1B5B31E0594A5"
+      ]
+      description: [
+        "&7&oНад обугленными колоннами Пылающей арены парит клинок из чистого жара — Игнис не прощает медлительных.&r"
+        ""
+        "&6Гайд:&r Найди &6Пылающую арену&r в Незере с помощью &eFlame Eye&r. Победи стражей арены ради &cПылающего праха&r (Burning Ashes) и возложи его на центральный алтарь для призыва &cИгниса&r."
+        "&eСовет:&r Уходи в сторону от его огненных рывков и щитовых атак. В награду добудешь &6Игнитиум&r — он нужен и для Катализатора Дракона, и для Дракониевой брони."
+      ]
+      tasks: [
+        {
+          id: "7FA50500304EA7E4"
+          type: "item"
+          item: "cataclysm:flame_eye"
+        }
+        {
+          id: "184458C270D31061"
+          type: "kill"
+          entity: "cataclysm:ignis"
+          value: 1L
+        }
+        {
+          id: "47617A1CA3A70E4E"
+          type: "item"
+          item: "cataclysm:ignitium_ingot"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "49FD3B85D4ED4C52"
+          type: "xp"
+          xp: 1300
+        }
+      ]
+    }
+    {
+      id: "3EA61BDEEE6D733E"
+      title: "Проклятый Полководец"
+      subtitle: "Босс Cataclysm: Maledictus"
+      icon: "cataclysm:cursium_ingot"
+      x: 2.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "36B53EC30D3F9586"
+      ]
+      description: [
+        "&7&oСквозь вьюгу ледяной цитадели раздаётся звон призрачной алебарды — проклятый полководец ждёт достойного врага.&r"
+        ""
+        "&6Гайд:&r Следуй за &bCursed Eye&r к ледяной цитадели Фростмура в обычном мире. Пробейся через нежить, вызови и одолей &cМаледиктуса&r, чтобы получить &bКурсиум&r — важный реагент для перехода в Эпоху 6."
+      ]
+      tasks: [
+        {
+          id: "39154B2C9E870D42"
+          type: "item"
+          item: "cataclysm:cursed_eye"
+        }
+        {
+          id: "5D510BEA21B8A375"
+          type: "kill"
+          entity: "cataclysm:maledictus"
+          value: 1L
+        }
+        {
+          id: "2A73A3CBEEF0DE2F"
+          type: "item"
+          item: "cataclysm:cursium_ingot"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "7EFC5C9668C5BD21"
+          type: "xp"
+          xp: 1400
+        }
+      ]
+    }
+    {
+      id: "4117EFF8C7EAC347"
+      title: "Ужас Бездны"
+      subtitle: "Босс Cataclysm: The Leviathan"
+      icon: "cataclysm:abyssal_egg"
+      x: 4.0d
+      y: 2.4d
+      shape: "circle"
+      size: 1.25d
+      dependencies: [
+        "3EA61BDEEE6D733E"
+      ]
+      description: [
+        "&7&oНа океанском дне покоится Затонувший город, где в чёрной воде кружит древний змей, пожирающий свет.&r"
+        ""
+        "&6Гайд:&r По наводке &bAbyss Eye&r погрузись в &6Затонувший город&r (пригодятся зелья или чары подводного дыхания). Призови с алтаря и победи &cЛевиафана&r — последнего владыку Катаклизма перед &dЭпохой Дракона&r."
+      ]
+      tasks: [
+        {
+          id: "4FF07C03E6FC97AF"
+          type: "item"
+          item: "cataclysm:abyss_eye"
+        }
+        {
+          id: "407FDAE7399DA26E"
+          type: "kill"
+          entity: "cataclysm:the_leviathan"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "678F273D641D385E"
+          type: "xp"
+          xp: 1600
+        }
+      ]
+    }
+    {
+      id: "6E8C21C34C4E42F3"
+      title: "Цифровая Сеть Арканы"
+      subtitle: "Applied Energistics 2 + Thaumic Energistics"
+      icon: "ae2:controller"
+      x: -6.0d
+      y: -4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "4E3A58F4D8CBCF8D"
+      ]
+      description: [
+        "&7&oУпавшие с неба метеориты принесли кристаллы памяти — магия Арканы обретает порядок цифровой сети.&r"
+        ""
+        "&6Гайд:&r В Эпохе 5 открылись &bApplied Energistics 2&r и &dThaumic Energistics&r! Скрафти &eВысекатель&r (Inscriber) и &bМЭ-контроллер&r."
+        "&eСовет:&r Подробное пошаговое руководство по метеоритным прессам, процессорам и автокрафту ищи в побочной главе &6«Цифровая Аркана: AE2»&r."
+      ]
+      tasks: [
+        {
+          id: "1C465CD1A046B925"
+          type: "item"
+          item: "ae2:inscriber"
+        }
+        {
+          id: "1A5F794B5CBC3C9A"
+          type: "item"
+          item: "ae2:controller"
+        }
+      ]
+      rewards: [
+        {
+          id: "641557027B776AAB"
+          type: "item"
+          item: "ae2:item_storage_cell_16k"
+        }
+        {
+          id: "28357C3A71AD02CB"
+          type: "xp"
+          xp: 650
+        }
+      ]
+    }
+    {
+      id: "78FF6B7490918339"
+      title: "МЭ-Эссенция"
+      subtitle: "Провайдер инфузии Thaumic Energistics"
+      icon: "thaumicenergistics:infusion_provider"
+      x: -4.0d
+      y: -4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "6E8C21C34C4E42F3"
+      ]
+      description: [
+        "&7&oСтеклянные банки уступают место потокам света — эссенция аспектов растворяется в цифровой памяти.&r"
+        ""
+        "&6Гайд:&r Скрафти &bМистический терминал&r (Arcane Terminal) и &dПровайдер инфузии&r (Infusion Provider). Храни аспекты в МЭ-ячейках эссенции и подавай их на Матрицу инфузии автоматически прямо из сети!"
+      ]
+      tasks: [
+        {
+          id: "310E86F4F504075E"
+          type: "item"
+          item: "thaumicenergistics:arcane_terminal"
+        }
+        {
+          id: "3225578D430E6C2D"
+          type: "item"
+          item: "thaumicenergistics:infusion_provider"
+        }
+      ]
+      rewards: [
+        {
+          id: "27BF7FD370602FB7"
+          type: "item"
+          item: "thaumicenergistics:essentia_cell_64k"
+        }
+        {
+          id: "142E04FFE3D0748C"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+    {
+      id: "7C6564406E0846BC"
+      title: "Забытые Владыки Катаклизма"
+      subtitle: "Предвестник, Древний Останок и Сцилла"
+      icon: "cataclysm:witherite_ingot"
+      x: -4.0d
+      y: 4.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "201535C44B1CC62F"
+      ]
+      description: [
+        "&7&oПомимо главных титанов в песках и старых бункерах скрываются забытые стражи древних войн.&r"
+        ""
+        "&6Гайд:&r Собери &eMech Eye&r и &6Desert Eye&r для поиска дополнительных боссов Катаклизма. Полное прохождение испытаний против &cThe Harbinger&r, &eAncient Remnant&r, &bScylla&r и &dRosalyne&r описано в побочной главе &6«Арсенал, Боёвка и Охота на Боссов»&r."
+      ]
+      tasks: [
+        {
+          id: "6BA8CD51211EEFF6"
+          type: "item"
+          item: "cataclysm:mech_eye"
+        }
+        {
+          id: "133901D58C6810C8"
+          type: "item"
+          item: "cataclysm:desert_eye"
+        }
+      ]
+      rewards: [
+        {
+          id: "5E54350F8D7C98A8"
+          type: "xp"
+          xp: 800
+        }
+      ]
+    }
+    {
+      id: "281F9F92132461B7"
+      title: "Пробуждение Коренной Породы"
+      subtitle: "Ихорная кирка и скрытые жилы"
+      icon: "thaumic_tinkerer:awakened_ichor_pick"
+      x: 2.0d
+      y: -4.2d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "7EC351FEB8CCADE2"
+      ]
+      description: [
+        "&7&oДаже незыблемая коренная порода мира дрожит и трескается под ударом лезвия, закалённого в крови богов.&r"
+        ""
+        "&6Гайд:&r Пробуди &6Ихорную кирку&r (Awakened Ichorium Pickaxe) на Матрице инфузии. Её усиленный режим способен пробить бедрок на дне мира и открыть вход в &dБедроковое измерение&r &eThaumic Tinkerer&r, полное скрытых рудных жил!"
+      ]
+      tasks: [
+        {
+          id: "48F3C7A894252AE0"
+          type: "item"
+          item: "thaumic_tinkerer:awakened_ichor_pick"
+        }
+      ]
+      rewards: [
+        {
+          id: "64A383B0D297E1CC"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
+    {
+      id: "6E747CBC2033BBAD"
+      title: "Клинок Сумерек: Розалин"
+      subtitle: "Финальная дуэль Meet Your Fight"
+      icon: "meetyourfight:violet_bloom"
+      x: -2.0d
+      y: 4.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "7C6564406E0846BC"
+      ]
+      description: [
+        "&7&oВ фиолетовых сумерках звучит звон рапиры — Розалин испытывает каждого, кто осмелился бросить ей вызов.&r"
+        ""
+        "&6Гайд:&r Скрафти &dDusk Key&r и активируй его на открытой площадке, чтобы вызвать &cRosalyne, Blade of Dusk&r из мода &eMeet Your Fight&r. Следи за её быстрыми выпадами и фазой смены клинков!"
+      ]
+      tasks: [
+        {
+          id: "4F732CCCE2095519"
+          type: "item"
+          item: "meetyourfight:dusk_key"
+        }
+        {
+          id: "70902DE352E8B82B"
+          type: "kill"
+          entity: "meetyourfight:rosalyne"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "2C79F03F867920CF"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+    {
+      id: "5F7D63B3BF51635C"
+      title: "Катализатор Дракона"
+      subtitle: "Переход в Эпоху 6: Дракон и Хаос"
+      icon: "kubejs:draconic_catalyst"
+      x: 6.5d
+      y: 0.0d
+      shape: "gear"
+      size: 1.55d
+      dependencies: [
+        "1582E8C588584C2C"
+        "4117EFF8C7EAC347"
+      ]
+      description: [
+        "&7&oТрофеи павших владык сливаются с дыханием дракона и ихорием, зажигая маяк последней, самой дерзкой эпохи.&r"
+        ""
+        "&6Гайд:&r Объедини трофеи Катаклизма (&cИгнитиум&r, &bКурсиум&r, &eРог чудовища&r, &dЯдро пустоты&r), &dДыхание дракона&r и &6Ихорий&r в &6Катализатор Дракона&r."
+        "&aОткрытие:&r Завершение этого задания откроет финальную &dЭпоху 6&r — доступ к &bDraconic Evolution&r, &ePowah!&r и &cFlux Networks&r!"
+      ]
+      tasks: [
+        {
+          id: "28614003C10CAA67"
+          type: "item"
+          item: "kubejs:draconic_catalyst"
+        }
+      ]
+      rewards: [
+        {
+          id: "196B73BF5403FBBD"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/astages add @p epoch_6"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "40C9F26FAD52C25B"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Эпоха 6: Дракон и Хаос\",\"color\":\"red\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "128264749CCDB0B6"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:draconic_catalyst"
+          title: "§6✦ Открыта Эпоха 6: Дракон и Хаос"
+          description: "Открыты новые моды, рецепты в JEI, измерения и ветки квестов Эпохи 6."
+        }
+        {
+          id: "2175A9F1A259DCD2"
+          type: "item"
+          item: "draconicevolution:draconium_ingot"
+          count: 8
+        }
+        {
+          id: "2A1FE38760CA59F4"
+          type: "xp"
+          xp: 1800
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

@@ -1,0 +1,8 @@
+name = "Sophisticated Storage"
+filename = "sophisticatedstorage-1.20.1-1.5.25.2254.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hMlaZH8f/versions/iEMYkZ1b/sophisticatedstorage-1.20.1-1.5.25.2254.jar"
+hash-format = "sha256"
+hash = "caf6c6d2c83d9c5a818b79079bac572613e2064eed9a41ba7df053600cac169a"

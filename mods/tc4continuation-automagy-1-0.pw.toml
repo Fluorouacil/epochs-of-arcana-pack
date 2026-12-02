@@ -1,0 +1,8 @@
+name = "Automagy"
+filename = "TC4Continuation.Automagy-1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Automagy-1.0.jar"
+hash-format = "sha256"
+hash = "43cecc7af4739742ca1cd552a78ce4d9321f72e4420e290ece8cde006dc7d9c0"

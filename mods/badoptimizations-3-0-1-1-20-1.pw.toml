@@ -1,0 +1,8 @@
+name = "BadOptimizations"
+filename = "BadOptimizations-3.0.1-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/o0bSalN4/BadOptimizations-3.0.1-1.20.1.jar"
+hash-format = "sha256"
+hash = "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df"

@@ -1,0 +1,8 @@
+name = "GeckoLib 4"
+filename = "geckolib-forge-1.20.1-4.8.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+hash-format = "sha256"
+hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"

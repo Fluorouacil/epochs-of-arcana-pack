@@ -1,0 +1,37 @@
+StartupEvents.registry('item', event => {
+  event.create('twilight_catalyst')
+    .displayName('§bКатализатор Сумерек')
+    .tooltip('§7Пробуждает портал в Сумеречный лес вместо алмаза (Эпоха 2)')
+    .glow(true)
+    .maxStackSize(16)
+
+  event.create('coven_sigil')
+    .displayName('§2Печать Шабаша')
+    .tooltip('§7Пробуждает древнюю магию ведьмовства и круги ковена (Эпоха 3)')
+    .glow(true)
+    .maxStackSize(16)
+
+  event.create('eldritch_sigil')
+    .displayName('§5Печать Забытых Тайн')
+    .tooltip('§7Ключ к матрице инфузии и Древним землям (Эпоха 4)')
+    .glow(true)
+    .maxStackSize(16)
+
+  event.create('primordial_core')
+    .displayName('§6Первородное Ядро')
+    .tooltip('§7Синтез духа Гайи, демонической крови и погибели боссов (Эпоха 5)')
+    .glow(true)
+    .maxStackSize(16)
+
+  event.create('draconic_catalyst')
+    .displayName('§cКатализатор Дракона')
+    .tooltip('§7Сердцевина катаклизма для пробуждения дракониевой энергии (Эпоха 6)')
+    .glow(true)
+    .maxStackSize(16)
+
+  event.create('arcana_heart')
+    .displayName('§dСердце Арканы')
+    .tooltip('§7Финальный артефакт, объединяющий всю магию и технологии мира')
+    .glow(true)
+    .maxStackSize(1)
+})

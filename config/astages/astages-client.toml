@@ -1,0 +1,7 @@
+[Mechanics]
+	#Which recipe viewer integration to use.
+	#DEFAULT automatically chooses the highest priority installed mod (REI > EMI > JEI).
+	#NONE disables all recipe viewer integrations.
+	#Changes require a server reload to take effect.
+	#Allowed Values: JEI, REI, EMI, DEFAULT, NONE
+	"Recipe Viewer" = "JEI"

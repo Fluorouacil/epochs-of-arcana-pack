@@ -1,0 +1,8 @@
+name = "AStages"
+filename = "astages-2.5.3-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6wy8fmIk/versions/oLPT8b39/astages-2.5.3-1.20.1.jar"
+hash-format = "sha256"
+hash = "e5f529ac8d0c863b7b9e9a9971103ce19491f583251f196096c9f8de99fa1073"

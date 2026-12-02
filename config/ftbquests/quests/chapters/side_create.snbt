@@ -1,0 +1,516 @@
+{
+  id: "3BDCEA9084AAC54D"
+  group: "25C81377570130D8"
+  order_index: 11
+  filename: "side_create"
+  title: "Инженерия Create"
+  subtitle: [
+    "Андезитовый век в Эпохе 0, а затем Латунь, Паровые котлы и Электричество FE в Эпохе 2."
+  ]
+  icon: "create:precision_mechanism"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "21659600E3CEA9E4"
+      title: "Андезитовый Сплав"
+      subtitle: "Эпоха 0: Основа кинетики"
+      icon: "create:andesite_alloy"
+      x: -8.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "546BB16CCED932EC"
+      ]
+      description: [
+        "&7&oКогда магия стихла, первые мастера обратили взор к камню и металлу, заложив фундамент механической традиции в андезитовом сплаве.&r"
+        ""
+        "&6Гайд:&r Объедини андезит с самородками железа или цинка, чтобы получить &eАндезитовый сплав&r. Сделай первые валы, шестерёнки и обязательный &bГаечный ключ (Wrench)&r для настройки механизмов."
+      ]
+      tasks: [
+        {
+          id: "26A39C66A1286F46"
+          type: "item"
+          item: "create:andesite_alloy"
+          count: 16L
+        }
+        {
+          id: "134FF7CBDB769217"
+          type: "item"
+          item: "create:shaft"
+          count: 8L
+        }
+        {
+          id: "598D7C5093FB1940"
+          type: "item"
+          item: "create:cogwheel"
+          count: 8L
+        }
+        {
+          id: "1AAB1B7E90EC5D41"
+          type: "item"
+          item: "create:wrench"
+        }
+      ]
+      rewards: [
+        {
+          id: "4C1E64FD0D35AF1B"
+          type: "xp"
+          xp: 55
+        }
+      ]
+    }
+    {
+      id: "2A5F25D9F1D34CE2"
+      title: "Вода и Ветер"
+      subtitle: "Водяное колесо и Ветряная мельница"
+      icon: "create:windmill_bearing"
+      x: -6.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "21659600E3CEA9E4"
+      ]
+      description: [
+        "&7&oРечные потоки и порывы ветра над вершинами несут неиссякаемую силу — нужно лишь укротить её деревянными лопастями и парусами.&r"
+        ""
+        "&6Гайд:&r Создай первые единицы нагрузки (&aSU&r): поставь &eВодяное колесо&r в поток воды или собери &eПодшипник ветряной мельницы&r с парусами. Надень &bОчки инженера&r, чтобы видеть скорость и нагрузку!"
+      ]
+      tasks: [
+        {
+          id: "2914D7BE321AE9E5"
+          type: "item"
+          item: "create:water_wheel"
+          count: 2L
+        }
+        {
+          id: "2578345C50B06666"
+          type: "item"
+          item: "create:windmill_bearing"
+        }
+        {
+          id: "38F92C0EAFAFF946"
+          type: "item"
+          item: "create:goggles"
+        }
+      ]
+      rewards: [
+        {
+          id: "122692EE5D0E5414"
+          type: "xp"
+          xp: 75
+        }
+      ]
+    }
+    {
+      id: "19FC3D4F46ACF5D6"
+      title: "Жернов и Вентилятор"
+      subtitle: "Помол, промывка и плавка без угля"
+      icon: "create:encased_fan"
+      x: -4.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "2A5F25D9F1D34CE2"
+      ]
+      description: [
+        "&7&oМастера быстро поняли, что сила вращения заменяет горн и ступку, вымывая крупицы золота из речного камня и раздувая пламя.&r"
+        ""
+        "&6Гайд:&r &eЖернов (Millstone)&r перемалывает руды и зерно, а &eВентилятор в корпусе&r меняет обработку потоком воздуха: через &bводу&r промывает гравий на железо и лазурит, а через &cлаву&r — бесплатно плавит руды!"
+      ]
+      tasks: [
+        {
+          id: "6D680D19F55D81B6"
+          type: "item"
+          item: "create:millstone"
+        }
+        {
+          id: "10BCC993F20439C2"
+          type: "item"
+          item: "create:encased_fan"
+        }
+      ]
+      rewards: [
+        {
+          id: "39D71F6A7254C10A"
+          type: "xp"
+          xp: 85
+        }
+      ]
+    }
+    {
+      id: "239BE4196CDC5F52"
+      title: "Штамповка и Смешивание"
+      subtitle: "Механический пресс, миксер и чаша"
+      icon: "create:mechanical_press"
+      x: -4.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "2A5F25D9F1D34CE2"
+      ]
+      description: [
+        "&7&oРитмичный стук пресса и гул миксера возвещают рождение кузницы нового типа, где каждый слиток ложится под точный удар стали.&r"
+        ""
+        "&6Гайд:&r &eМеханический пресс&r над Депо штампует металлические пластины, а &eМиксер&r над &eЧашей (Basin)&r готовит сплавы вдвое выгоднее (ускорь вращение шестернями до нужного порога)."
+      ]
+      tasks: [
+        {
+          id: "12B43EE7118E2627"
+          type: "item"
+          item: "create:mechanical_press"
+        }
+        {
+          id: "2BDEA766C76FF083"
+          type: "item"
+          item: "create:mechanical_mixer"
+        }
+        {
+          id: "62A894F925DEB223"
+          type: "item"
+          item: "create:basin"
+        }
+      ]
+      rewards: [
+        {
+          id: "7F34CFB6674FA727"
+          type: "xp"
+          xp: 95
+        }
+      ]
+    }
+    {
+      id: "272D205F2F28B075"
+      title: "Медная Гидравлика"
+      subtitle: "Трубы, насосы и сбор урожая"
+      icon: "create:copper_casing"
+      x: -2.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "19FC3D4F46ACF5D6"
+        "239BE4196CDC5F52"
+      ]
+      description: [
+        "&7&oМедные магистрали пульсируют потоками воды и расплавов, а самоходные жнецы освобождают мага от монотонной работы в поле.&r"
+        ""
+        "&6Гайд:&r Сделай &eМедный корпус&r, &eТрубы&r и &eМеханическую помпу&r для перекачки воды и лавы, а &eПила&r и &eЖнец (Harvester)&r на вращающихся конструкциях автоматизируют фермы дерева и трав."
+      ]
+      tasks: [
+        {
+          id: "59615202F7E074CC"
+          type: "item"
+          item: "create:copper_casing"
+          count: 2L
+        }
+        {
+          id: "39AADE5E03D31972"
+          type: "item"
+          item: "create:fluid_pipe"
+          count: 8L
+        }
+        {
+          id: "6F04CD7BDB058928"
+          type: "item"
+          item: "create:mechanical_pump"
+        }
+        {
+          id: "659CFF4985F8C9DF"
+          type: "item"
+          item: "create:mechanical_harvester"
+        }
+      ]
+      rewards: [
+        {
+          id: "68F3DFC63122E58C"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "59BA11ACCA758D44"
+      title: "Горелка Всполоха и Латунь"
+      subtitle: "Эпоха 2: Сплав меди и цинка"
+      icon: "create:brass_ingot"
+      x: 0.5d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "272D205F2F28B075"
+        "7AD6C1CF2782BD00"
+      ]
+      description: [
+        "&7&oС приходом второй Эпохи огонь Незера удаётся заточить в железную решётку, а в раскалённой чаше рождается золотистая латунь.&r"
+        ""
+        "&6Гайд:&r В Эпохе 2 открылась латунная инженерия! Поймай Ифрита в &eПустую горелку всполоха&r, поставь &cГорелку&r под Чашу Миксера, накорми углём и выплавь &eЛатунные слитки&r и &eЛатунный корпус&r."
+      ]
+      tasks: [
+        {
+          id: "1ACD96DA0C2E6A0B"
+          type: "item"
+          item: "create:blaze_burner"
+        }
+        {
+          id: "664F252B82DB5BDB"
+          type: "item"
+          item: "create:brass_ingot"
+          count: 12L
+        }
+        {
+          id: "2EB43BCC08662DBB"
+          type: "item"
+          item: "create:brass_casing"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "2462CE2E562D16E8"
+          type: "xp"
+          xp: 240
+        }
+      ]
+    }
+    {
+      id: "45F77E81F2AFDD17"
+      title: "Точные Механизмы"
+      subtitle: "Автономный активатор (Deployer)"
+      icon: "create:precision_mechanism"
+      x: 2.5d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "59BA11ACCA758D44"
+      ]
+      description: [
+        "&7&oШестерня к шестерне, пластина к оси — так зарождаются часовые сердца машин, способные управлять скоростью целых заводов.&r"
+        ""
+        "&6Гайд:&r Собери &eDeployer&r и выстрой последовательную сборку на конвейере: золотая пластина + шестерни + железные самородки дадут &dТочный механизм&r для крафта &bКонтроллера скорости&r!"
+      ]
+      tasks: [
+        {
+          id: "31DB860D26F7F398"
+          type: "item"
+          item: "create:deployer"
+        }
+        {
+          id: "26C0E73144E58D39"
+          type: "item"
+          item: "create:precision_mechanism"
+          count: 2L
+        }
+        {
+          id: "317C5CEE7DCC9EA7"
+          type: "item"
+          item: "create:rotation_speed_controller"
+        }
+      ]
+      rewards: [
+        {
+          id: "5DAC1A23D6BFB760"
+          type: "xp"
+          xp: 280
+        }
+      ]
+    }
+    {
+      id: "605272873A6A6EA0"
+      title: "Дробильные Колёса и Буры"
+      subtitle: "Удвоение руд и проходка шахт"
+      icon: "create:crushing_wheel"
+      x: 2.5d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "59BA11ACCA758D44"
+      ]
+      description: [
+        "&7&oГигантские зубчатые валы перемалывают горную породу в пыль, высвобождая скрытые крупицы редких металлов и самоцветов.&r"
+        ""
+        "&6Гайд:&r Собери &eМеханический сборщик (Mechanical Crafter 5×5)&r, создай пару &eДробильных колёс&r (устанавливай с зазором и крути навстречу друг другу) и &eТуннельные буры&r для шахт."
+      ]
+      tasks: [
+        {
+          id: "42C3A8047909E672"
+          type: "item"
+          item: "create:mechanical_crafter"
+          count: 21L
+        }
+        {
+          id: "333DF768DC172686"
+          type: "item"
+          item: "create:crushing_wheel"
+          count: 2L
+        }
+        {
+          id: "7C0411ECF8F27BD3"
+          type: "item"
+          item: "create:mechanical_drill"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "2DE126D414E0E71B"
+          type: "xp"
+          xp: 320
+        }
+      ]
+    }
+    {
+      id: "2FC45217BE1CBA5F"
+      title: "Паровой Двигатель"
+      subtitle: "Десятки тысяч SU энергии вращения"
+      icon: "create:steam_engine"
+      x: 4.5d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "45F77E81F2AFDD17"
+        "605272873A6A6EA0"
+      ]
+      description: [
+        "&7&oУкрощённый пар рвётся из медных котлов, вращая маховики с силой, о которой не смели мечтать строители водяных мельниц.&r"
+        ""
+        "&6Гайд:&r Построй котёл из &eЖидкостных баков&r (минимум 2×2), поставь снизу нагретые &cГорелки всполоха&r, подай воду помпой и прикрепи &eПаровой двигатель&r с валом — получишь десятки тысяч &aSU&r!"
+      ]
+      tasks: [
+        {
+          id: "207A0F0F00F0BE3F"
+          type: "item"
+          item: "create:fluid_tank"
+          count: 8L
+        }
+        {
+          id: "53D63460F46D5648"
+          type: "item"
+          item: "create:steam_engine"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "74039E7AF4B56597"
+          type: "xp"
+          xp: 350
+        }
+      ]
+    }
+    {
+      id: "49FCD52505D30526"
+      title: "Прокатный Стан и Катушки"
+      subtitle: "Create: Crafts & Additions"
+      icon: "createaddition:rolling_mill"
+      x: 2.5d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "59BA11ACCA758D44"
+      ]
+      description: [
+        "&7&oДревняя механика сближается с новой наукой: вытянутая в тонкие нити медь готовится принять первый электрический заряд.&r"
+        ""
+        "&6Гайд:&r &eПрокатный стан (Rolling Mill)&r вытягивает из слитков и пластин проволоку и стержни, из которых на верстаке мотаются &eМедные катушки&r для генераторов."
+      ]
+      tasks: [
+        {
+          id: "2CB6D8F7AA0AB212"
+          type: "item"
+          item: "createaddition:rolling_mill"
+        }
+        {
+          id: "1DF9094DEB9BCC86"
+          type: "item"
+          item: "createaddition:copper_spool"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "11A398A0AB2110A7"
+          type: "xp"
+          xp: 260
+        }
+      ]
+    }
+    {
+      id: "2ABB39A69F365D3A"
+      title: "Первое Электричество (FE)"
+      subtitle: "Альтернатор и Модульный аккумулятор"
+      icon: "createaddition:alternator"
+      x: 4.5d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "49FCD52505D30526"
+        "605272873A6A6EA0"
+      ]
+      description: [
+        "&7&oВращение катушек в магнитном поле высекает невидимую искру FE — энергию, которая скоро оживит будущие квантовые сети.&r"
+        ""
+        "&6Гайд:&r Подключи &eАльтернатор&r к высокоскоростному валу от Парового двигателя — он превратит вращение в &bFE-энергию&r и накопит её в &eМодульном аккумуляторе&r."
+      ]
+      tasks: [
+        {
+          id: "3E85D355B28EF03F"
+          type: "item"
+          item: "createaddition:alternator"
+        }
+        {
+          id: "4E86C7B652342982"
+          type: "item"
+          item: "createaddition:modular_accumulator"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "25C43DAB5813293B"
+          type: "xp"
+          xp: 320
+        }
+      ]
+    }
+    {
+      id: "569A232D499C8CE1"
+      title: "Электродвигатель и Катушка Теслы"
+      subtitle: "Синтез кинетики и электричества"
+      icon: "createaddition:tesla_coil"
+      x: 6.5d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "2ABB39A69F365D3A"
+        "2FC45217BE1CBA5F"
+      ]
+      description: [
+        "&7&oКруг замкнулся: энергия проводов вновь рождает вращение, а разряды Теслы бьют молниями по незваным гостям лаборатории.&r"
+        ""
+        "&6Гайд:&r &eЭлектродвигатель&r превращает FE обратно в управляемое вращение Create, а &dКатушка Теслы&r заряжает предметы на Депо и бьёт молниями по врагам!"
+      ]
+      tasks: [
+        {
+          id: "2A7D9CC9DFBBDF03"
+          type: "item"
+          item: "createaddition:electric_motor"
+        }
+        {
+          id: "3656E3664BB76C5A"
+          type: "item"
+          item: "createaddition:tesla_coil"
+        }
+      ]
+      rewards: [
+        {
+          id: "10DC0229CBE2C2D4"
+          type: "xp"
+          xp: 380
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

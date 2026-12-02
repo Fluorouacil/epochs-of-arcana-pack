@@ -1,0 +1,8 @@
+name = "Bosses of Mass Destruction"
+filename = "BOMD-Forge-1.20.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hFUzfDsn/versions/2Kw4xPhp/BOMD-Forge-1.20.1-1.1.2.jar"
+hash-format = "sha256"
+hash = "2b17c8333d2c63ee60ee3d316a2d75d5c19d581cbb7dce9f38a9931aab221188"

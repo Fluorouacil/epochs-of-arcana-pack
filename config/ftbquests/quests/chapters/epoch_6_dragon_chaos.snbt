@@ -1,0 +1,790 @@
+{
+  id: "3479271EFEF8FB0F"
+  group: "4B1C792C85D8E63F"
+  order_index: 6
+  filename: "epoch_6_dragon_chaos"
+  title: "Эпоха 6: Дракон и Хаос"
+  subtitle: [
+    "Энергия Powah!, Flux Networks, слияние Draconic Evolution, Страж Хаоса и Сердце Арканы."
+  ]
+  icon: "kubejs:arcana_heart"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "21EACE9799AE84C4"
+      title: "Пробуждение Дракония"
+      subtitle: "Дракониевая руда и первые ядра"
+      icon: "draconicevolution:draconium_ingot"
+      x: -8.0d
+      y: 0.0d
+      shape: "hexagon"
+      size: 1.35d
+      hide_until_deps_complete: true
+      dependencies: [
+        "5F7D63B3BF51635C"
+      ]
+      description: [
+        "&7&oВ недрах Края таится фиолетовый металл, впитавший память о первых драконах и неистовую мощь космоса.&r"
+        ""
+        "&6Гайд:&r Финальная &dЭпоха 6&r открыта! Добывай &dДракониевую руду&r на островах Края (ищи метеориты и жилы в эндстоуне), переплавляй &e16 слитков дракония&r и скрафти &a4 Дракониевых ядра&r."
+      ]
+      tasks: [
+        {
+          id: "349871E0F008D43E"
+          type: "item"
+          item: "draconicevolution:draconium_ingot"
+          count: 16L
+        }
+        {
+          id: "4F56B399542AAC97"
+          type: "item"
+          item: "draconicevolution:draconium_core"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "14EA6F03CDC9B480"
+          type: "xp"
+          xp: 900
+        }
+      ]
+    }
+    {
+      id: "45D4DF6343C8FE27"
+      title: "Сфера Энергизации"
+      subtitle: "Powah!: Диэлектрик и базовый крафт"
+      icon: "powah:energizing_orb"
+      x: -6.0d
+      y: -2.4d
+      dependencies: [
+        "21EACE9799AE84C4"
+      ]
+      description: [
+        "&7&oЭнергия перестаёт быть лишь искрой в проводах — в фокусе энергетических лучей она кристаллизуется в твёрдую материю.&r"
+        ""
+        "&6Гайд:&r Приготовь &a16 шт.&r &eДиэлектрической пасты&r, поставь &bСферу энергизации&r (Energizing Orb) и окружи её минимум двумя запитанными &bСтержнями энергизации&r (Energizing Rods) в радиусе 4 блоков — они будут заряжать рецепты внутри сферы."
+      ]
+      tasks: [
+        {
+          id: "242DDEBBA977276F"
+          type: "item"
+          item: "powah:dielectric_paste"
+          count: 16L
+        }
+        {
+          id: "7DCA2F9FFBD2651A"
+          type: "item"
+          item: "powah:energizing_orb"
+        }
+        {
+          id: "28F1115C1F0DF7C9"
+          type: "item"
+          item: "powah:energizing_rod_basic"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "7CF598D1873CAE51"
+          type: "xp"
+          xp: 900
+        }
+      ]
+    }
+    {
+      id: "5D18049EAE085E64"
+      title: "Эволюция Кристаллов"
+      subtitle: "Energised Steel, Blazing, Niotic и Spirited"
+      icon: "powah:crystal_spirited"
+      x: -4.0d
+      y: -2.4d
+      dependencies: [
+        "45D4DF6343C8FE27"
+      ]
+      description: [
+        "&7&oОт стали к пламени, от лазури к живому изумруду — каждый виток разряда поднимает материю на новую ступень силы.&r"
+        ""
+        "&6Гайд:&r Последовательно заряжай материалы в &bСфере энергизации&r: железо и золото дадут &eEnergized Steel&r, стержни ифрита — &cBlazing&r, алмазы — &bNiotic&r, а изумруды — &aВоодушевлённый кристалл&r (Spirited), нужный для &dВиверновой брони&r!"
+      ]
+      tasks: [
+        {
+          id: "18C050F758182AE3"
+          type: "item"
+          item: "powah:steel_energized"
+          count: 4L
+        }
+        {
+          id: "4C62840A6062F92B"
+          type: "item"
+          item: "powah:crystal_blazing"
+          count: 2L
+        }
+        {
+          id: "5F097C6833EB7782"
+          type: "item"
+          item: "powah:crystal_niotic"
+          count: 2L
+        }
+        {
+          id: "4BC6F64931025590"
+          type: "item"
+          item: "powah:crystal_spirited"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "4B4FBE04C4C41B77"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
+    {
+      id: "1D521914EECF2F91"
+      title: "Ядерный Реактор Powah!"
+      subtitle: "Нитро-кристаллы и мегаватты FE"
+      icon: "powah:reactor_nitro"
+      x: -2.0d
+      y: -2.4d
+      dependencies: [
+        "5D18049EAE085E64"
+      ]
+      description: [
+        "&7&oЧтобы расщепить грань между порядком и хаосом, магам понадобилось обуздать искусственное солнце в тридцати шести ячейках.&r"
+        ""
+        "&6Гайд:&r Собери &a36 блоков&r &aРеактора Powah! (Spirited)&r — при установке одного блока остальные автоматически выстроят конструкцию 3×4×3. Подавай внутрь &aуранит&r, уголь, редстоун и охлаждающую воду (или сухой лёд), а затем выведи &cНитро-кристаллы&r!"
+      ]
+      tasks: [
+        {
+          id: "44D9F64906AA7042"
+          type: "item"
+          item: "powah:reactor_spirited"
+          count: 36L
+        }
+        {
+          id: "5DE4BF9ACA6437D6"
+          type: "item"
+          item: "powah:crystal_nitro"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "59F5DC54841A2874"
+          type: "xp"
+          xp: 1400
+        }
+      ]
+    }
+    {
+      id: "757F7C22ED6B6BC5"
+      title: "Пыль Флакса"
+      subtitle: "Flux Networks: Начало беспроводной сети"
+      icon: "fluxnetworks:flux_dust"
+      x: -6.0d
+      y: 2.4d
+      dependencies: [
+        "21EACE9799AE84C4"
+      ]
+      description: [
+        "&7&oРаздавленный между несокрушимым бедроком и обсидианом красный камень теряет вес и учится шагать сквозь пространство.&r"
+        ""
+        "&6Гайд:&r Помести &cКрасную пыль&r на &5бедрок&r (или на блок под ним, как указано в JEI), размести над ней &5Обсидиан&r и нажми ЛКМ, чтобы сжать пыль в &cFlux Dust&r. Скрафти первые &dFlux Core&r для беспроводной сети."
+      ]
+      tasks: [
+        {
+          id: "55309221C0177EE4"
+          type: "item"
+          item: "fluxnetworks:flux_dust"
+          count: 16L
+        }
+        {
+          id: "26A6CE5F3197242B"
+          type: "item"
+          item: "fluxnetworks:flux_core"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "7719BCA9698B1F58"
+          type: "xp"
+          xp: 850
+        }
+      ]
+    }
+    {
+      id: "5D2B72A3264713B9"
+      title: "Беспроводная Энергосеть"
+      subtitle: "Flux Plug, Point, Controller и Хранилище"
+      icon: "fluxnetworks:flux_controller"
+      x: -4.0d
+      y: 2.4d
+      dependencies: [
+        "757F7C22ED6B6BC5"
+      ]
+      description: [
+        "&7&oНити проводов исчезают — энергия течёт по невидимым каналам эфира прямо к механизмам и броне архимага.&r"
+        ""
+        "&6Гайд:&r Создай собственную сеть в интерфейсе &cFlux Networks&r. Подключи &cFlux Plug&r к реактору, поставь &dFlux Controller&r для беспроводной зарядки инвентаря и брони, а &bFlux Point&r подсоедини к инжекторам слияния!"
+      ]
+      tasks: [
+        {
+          id: "60A90ACDF5634507"
+          type: "item"
+          item: "fluxnetworks:flux_controller"
+        }
+        {
+          id: "26AA19F7E6C349C0"
+          type: "item"
+          item: "fluxnetworks:flux_plug"
+        }
+        {
+          id: "41A89242F8160F5E"
+          type: "item"
+          item: "fluxnetworks:flux_point"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "2AFD120BCED47483"
+          type: "item"
+          item: "fluxnetworks:herculean_flux_storage"
+        }
+        {
+          id: "1535A1001D417A8E"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
+    {
+      id: "32E8F861248CB13A"
+      title: "Ядро Слияния"
+      subtitle: "Fusion Crafting Draconic Evolution"
+      icon: "draconicevolution:crafting_core"
+      x: -5.5d
+      y: 0.0d
+      dependencies: [
+        "21EACE9799AE84C4"
+      ]
+      description: [
+        "&7&oВосемь алтарей сходятся в одной точке, сжимая молнии мегаваттов до невозможного синтеза.&r"
+        ""
+        "&6Гайд:&r Поставь &6Ядро слияния&r (Fusion Crafting Core) и размести вокруг него &a8 Виверновых инжекторов слияния&r на расстоянии от 1 до 16 блоков (лицевой стороной к ядру). Подведи к каждому инжектору питание через &cFlux Point&r!"
+      ]
+      tasks: [
+        {
+          id: "50234075693987F5"
+          type: "item"
+          item: "draconicevolution:crafting_core"
+        }
+        {
+          id: "1C9CE9DBB4347884"
+          type: "item"
+          item: "draconicevolution:wyvern_crafting_injector"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "474A1E04ADE7783B"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+    {
+      id: "4F2F748EA087C504"
+      title: "Виверновые Ядра"
+      subtitle: "Подготовка к Виверновому нагруднику"
+      icon: "draconicevolution:wyvern_core"
+      x: -3.0d
+      y: 0.0d
+      dependencies: [
+        "32E8F861248CB13A"
+        "5D2B72A3264713B9"
+      ]
+      description: [
+        "&7&oХолодный отблеск дракония сгущается в пульсирующие сферы — первые вместилища драконьей силы.&r"
+        ""
+        "&6Гайд:&r Скрафти &a2 Виверновых ядра&r, &bВиверново-энергетическое ядро&r и &e2 базовых релейных кристалла&r — они понадобятся для создания Нагрудника Виверны и передачи энергии в системе Draconic Evolution."
+      ]
+      tasks: [
+        {
+          id: "244FDF28D081648B"
+          type: "item"
+          item: "draconicevolution:wyvern_core"
+          count: 2L
+        }
+        {
+          id: "5F6DEF0958E28DC4"
+          type: "item"
+          item: "draconicevolution:wyvern_energy_core"
+        }
+        {
+          id: "109B2384C872BABC"
+          type: "item"
+          item: "draconicevolution:basic_relay_crystal"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "40BEC7B36F28EF23"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
+    {
+      id: "1EAD11BE058A837F"
+      title: "Нагрудник Виверны"
+      subtitle: "Слияние Пробуждённого Ихора и Катализатора"
+      icon: "draconicevolution:wyvern_chestpiece"
+      x: -0.5d
+      y: 0.0d
+      dependencies: [
+        "4F2F748EA087C504"
+        "5D18049EAE085E64"
+      ]
+      description: [
+        "&7&oБожественный ихор перерождается в чешуе виверны — старые руны становятся энергетическим щитом новой эры.&r"
+        ""
+        "&6Гайд:&r Положи &dПробуждённый ихорный нагрудник&r в &6Ядро слияния&r, а на инжекторы выложи &6Катализатор Дракона&r, &aВоодушевлённый кристалл&r Powah и виверновые компоненты. Проверь заряд инжекторов и запусти слияние в интерфейсе ядра!"
+      ]
+      tasks: [
+        {
+          id: "77D54D487B1ADABA"
+          type: "item"
+          item: "draconicevolution:wyvern_chestpiece"
+        }
+      ]
+      rewards: [
+        {
+          id: "73E4743054D6800B"
+          type: "xp"
+          xp: 1500
+        }
+      ]
+    }
+    {
+      id: "33671D05B2BB73F5"
+      title: "Пробуждённый Драконий"
+      subtitle: "Энергия Сердца Дракона"
+      icon: "draconicevolution:awakened_draconium_ingot"
+      x: 1.5d
+      y: 0.0d
+      dependencies: [
+        "1EAD11BE058A837F"
+      ]
+      description: [
+        "&7&oСердце древнего ящера ещё хранит остаточный жар творения — в слиянии с драконием оно пробуждает металл цвета заката.&r"
+        ""
+        "&6Гайд:&r Добывай &cСердца Дракона&r (падают с Эндер-дракона — призови его повторно 4 кристаллами Края при нужде). Проведи слияние с блоками дракония в &6Ядре слияния&r, чтобы получить &6Пробуждённый драконий&r и &6Пробуждённые ядра&r!"
+      ]
+      tasks: [
+        {
+          id: "3C56C05AA0181C9B"
+          type: "item"
+          item: "draconicevolution:dragon_heart"
+        }
+        {
+          id: "2FD14C68E4C029A5"
+          type: "item"
+          item: "draconicevolution:awakened_draconium_ingot"
+          count: 12L
+        }
+        {
+          id: "468A8D3E1D12B057"
+          type: "item"
+          item: "draconicevolution:awakened_core"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "6037CED0ACFE8992"
+          type: "xp"
+          xp: 1700
+        }
+      ]
+    }
+    {
+      id: "499C1D622A0FB4D1"
+      title: "Дракониевые Инжекторы"
+      subtitle: "Апгрейд системы слияния"
+      icon: "draconicevolution:awakened_crafting_injector"
+      x: 1.5d
+      y: -2.4d
+      dependencies: [
+        "33671D05B2BB73F5"
+      ]
+      description: [
+        "&7&oОбычные пьедесталы оплавятся от грядущего жара — лишь пробуждённый металл выдержит тир Дракона.&r"
+        ""
+        "&6Гайд:&r Улучши все &a8 инжекторов слияния&r до уровня &6Draconic&r (Awakened Crafting Injector) через слияние. Без них ты не сможешь провести крафт &6Дракониевого нагрудника&r и топовых модулей!"
+      ]
+      tasks: [
+        {
+          id: "75A3617A5C222767"
+          type: "item"
+          item: "draconicevolution:awakened_crafting_injector"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "5E86A00CBCCF5270"
+          type: "xp"
+          xp: 1600
+        }
+      ]
+    }
+    {
+      id: "504C7C2C99A93EC9"
+      title: "Энергетическая Сфера"
+      subtitle: "Многоблочное хранилище миллиардов FE"
+      icon: "draconicevolution:energy_core"
+      x: -0.5d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "1EAD11BE058A837F"
+      ]
+      description: [
+        "&7&oПарящее солнце в кольцах стабилизаторов способно удержать океаны энергии, недоступные ни одной батарее.&r"
+        ""
+        "&6Гайд:&r Построй многоблочное &6Ядро энергии&r со &b4 Стабилизаторами&r (удобно использовать встроенный гайд и автопостройку в интерфейсе ядра). Подключи &eEnergy Pylon&r со стеклянной сферой для ввода и вывода гигантских объёмов FE."
+      ]
+      tasks: [
+        {
+          id: "651C63B9B3D58FCD"
+          type: "item"
+          item: "draconicevolution:energy_core"
+        }
+        {
+          id: "1DA804FAFBDD9F06"
+          type: "item"
+          item: "draconicevolution:energy_core_stabilizer"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "5BDCF982F641A315"
+          type: "xp"
+          xp: 1400
+        }
+      ]
+    }
+    {
+      id: "6D1B13439B8D9F4F"
+      title: "Дракониевый Нагрудник"
+      subtitle: "Вершина защиты перед Стражем Хаоса"
+      icon: "draconicevolution:draconic_chestpiece"
+      x: 3.5d
+      y: 0.0d
+      dependencies: [
+        "33671D05B2BB73F5"
+        "499C1D622A0FB4D1"
+        "1D521914EECF2F91"
+      ]
+      description: [
+        "&7&oВ огненной вспышке слияния броня виверны впитывает пепел Игниса, проклятие Маледиктуса и пылающее ядро дракона.&r"
+        ""
+        "&6Гайд:&r Помести &dНагрудник Виверны&r в центр Ядра слияния, а на &6Дракониевые инжекторы&r выложи &cИгнитиум&r, &bКурсиум&r, &cНитро-кристалл Powah!&r и &6Пробуждённый драконий&r — так куётся &6Дракониевый нагрудник&r!"
+      ]
+      tasks: [
+        {
+          id: "66488B52CD9FD029"
+          type: "item"
+          item: "draconicevolution:draconic_chestpiece"
+        }
+      ]
+      rewards: [
+        {
+          id: "24017363D25D50E9"
+          type: "xp"
+          xp: 2200
+        }
+      ]
+    }
+    {
+      id: "69CFE2C22F77E00F"
+      title: "Крылья и Эгида Дракона"
+      subtitle: "Модули нагрудника"
+      icon: "draconicevolution:item_draconic_flight"
+      x: 3.5d
+      y: -2.4d
+      dependencies: [
+        "6D1B13439B8D9F4F"
+      ]
+      description: [
+        "&7&oСама броня лишь панцирь; истинное могущество скрыто в модулях, дарующих крылья и нерушимую эгиду.&r"
+        ""
+        "&6Гайд:&r Открой модульную сетку &6Дракониевого нагрудника&r (горячая клавиша настройки брони) и установи &bМодуль полёта&r и &aМодуль ёмкости щита&r (желательно добавить и регенерацию). Без крепкого энергетического щита &cСтраж Хаоса&r убьёт мгновенно!"
+      ]
+      tasks: [
+        {
+          id: "6AA16E42C54F3DBD"
+          type: "item"
+          item: "draconicevolution:item_draconic_flight"
+        }
+        {
+          id: "70414DFE9DCC65F8"
+          type: "item"
+          item: "draconicevolution:item_draconic_shield_capacity"
+        }
+      ]
+      rewards: [
+        {
+          id: "4BE3FBD69B6CD742"
+          type: "xp"
+          xp: 1800
+        }
+      ]
+    }
+    {
+      id: "7756D0693A31FEDE"
+      title: "Посох Всевластия и Лук"
+      subtitle: "Оружие против Стража Хаоса"
+      icon: "draconicevolution:draconic_staff"
+      x: 3.5d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "6D1B13439B8D9F4F"
+      ]
+      description: [
+        "&7&oИнструмент, способный сносить горы одним взмахом, и тетива, посылающая разряды быстрее молнии.&r"
+        ""
+        "&6Гайд:&r Скрафти &6Дракониевый посох силы&r (Draconic Staff of Power) и &bДракониевый лук&r. Настрой режимы лука и дальность в модулях — это лучшее оружие для быстрого сбивания защитных кристаллов &cСтража Хаоса&r."
+      ]
+      tasks: [
+        {
+          id: "25D4F3D2DA42320D"
+          type: "item"
+          item: "draconicevolution:draconic_staff"
+        }
+        {
+          id: "39B0050CFF0EC929"
+          type: "item"
+          item: "draconicevolution:draconic_bow"
+        }
+      ]
+      rewards: [
+        {
+          id: "39D7C49EDE693013"
+          type: "xp"
+          xp: 2400
+        }
+      ]
+    }
+    {
+      id: "15B2C602311657B3"
+      title: "Сердце Реактора Дракона"
+      subtitle: "Предел инженерного риска"
+      icon: "draconicevolution:reactor_core"
+      x: 1.5d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "504C7C2C99A93EC9"
+        "33671D05B2BB73F5"
+      ]
+      description: [
+        "&7&oУкрощённая миниатюрная звезда даёт безграничный ток, но одна ошибка превращает её в катастрофу планетарного масштаба.&r"
+        ""
+        "&6Гайд:&r Строй &cДракониевый реактор&r только в отдельном пустом измерении или далеко от базы! Установи &b4 стабилизатора&r, инжектор и обязательно поставь &eFlux Gate&r на вход и выход энергии — при перегреве взрыв сотрёт всё в радиусе сотен блоков."
+      ]
+      tasks: [
+        {
+          id: "28C48053E960446E"
+          type: "item"
+          item: "draconicevolution:reactor_core"
+        }
+        {
+          id: "1DD541AA0065122E"
+          type: "item"
+          item: "draconicevolution:reactor_stabilizer"
+          count: 4L
+        }
+        {
+          id: "3A6118FB791F6CF3"
+          type: "item"
+          item: "draconicevolution:flux_gate"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "4775EE009F541223"
+          type: "xp"
+          xp: 2500
+        }
+      ]
+    }
+    {
+      id: "70EEEC88CA8A0877"
+      title: "Повелитель Хаоса"
+      subtitle: "Босс Эндгейма: Страж Хаоса"
+      icon: "draconicevolution:chaos_shard"
+      x: 5.5d
+      y: 0.0d
+      shape: "circle"
+      size: 1.35d
+      dependencies: [
+        "69CFE2C22F77E00F"
+      ]
+      description: [
+        "&7&oНа краю бесконечности, в десяти тысячах шагов от центра Края, парит чёрное пламя — сам Хаос обрёл драконьи крылья.&r"
+        ""
+        "&6Гайд:&r Лети в &bКраю&r на координаты, кратные &e10000&r (например, 10000, 0 или 0, 10000). Сначала разрушь защитные кристаллы по кругу (прячься за обсидиановыми столбами от лазера!), затем победи &cСтража Хаоса&r."
+        "&eТрофей:&r После победы добудь &5Осколки Хаоса&r из центрального кристалла под островом — не забудь вовремя уйти до взрыва!"
+      ]
+      tasks: [
+        {
+          id: "22A41C24749C54BC"
+          type: "item"
+          item: "draconicevolution:chaos_shard"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "530268BFC55B520A"
+          type: "xp"
+          xp: 3500
+        }
+      ]
+    }
+    {
+      id: "1592825426F9FAA7"
+      title: "Инжекторы Хаоса"
+      subtitle: "Финальный тир слияния"
+      icon: "draconicevolution:chaotic_crafting_injector"
+      x: 7.5d
+      y: 0.0d
+      dependencies: [
+        "70EEEC88CA8A0877"
+      ]
+      description: [
+        "&7&oОбуздав осколки первородного Хаоса, маг возводит алтарь, перед которым преклоняются сама материя и время.&r"
+        ""
+        "&6Гайд:&r Скрафти &5Ядро Хаоса&r и улучши все &a8 инжекторов слияния&r до финального уровня &5Chaotic&r. Они потребуются для последнего 150-миллионного ритуала создания &dСердца Арканы&r!"
+      ]
+      tasks: [
+        {
+          id: "3D777BEF41BE5210"
+          type: "item"
+          item: "draconicevolution:chaotic_core"
+        }
+        {
+          id: "342E321999D7A350"
+          type: "item"
+          item: "draconicevolution:chaotic_crafting_injector"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "76BC053BBEB84998"
+          type: "xp"
+          xp: 3200
+        }
+      ]
+    }
+    {
+      id: "2ADA0C88DD1A4C63"
+      title: "Абсолютная Броня Хаоса"
+      subtitle: "Дополнение: Chaotic Chestpiece"
+      icon: "draconicevolution:chaotic_chestpiece"
+      x: 7.5d
+      y: 2.4d
+      shape: "diamond"
+      optional: true
+      dependencies: [
+        "1592825426F9FAA7"
+      ]
+      description: [
+        "&7&oТёмная энергия Хаоса ложится поверх драконьей чешуи, делая носителя почти неуязвимым для любых стихий.&r"
+        ""
+        "&6Гайд:&r Проведи слияние уровня &5Chaotic&r, чтобы превратить &6Дракониевый нагрудник&r в &5Хаотический нагрудник&r — абсолютную вершину защиты и вместимости модулей в сборке."
+      ]
+      tasks: [
+        {
+          id: "243DF1BF434EB08E"
+          type: "item"
+          item: "draconicevolution:chaotic_chestpiece"
+        }
+      ]
+      rewards: [
+        {
+          id: "2FFA26885EA63DF4"
+          type: "xp"
+          xp: 5000
+        }
+      ]
+    }
+    {
+      id: "4B811DD11FEDCCA5"
+      title: "Сердце Арканы"
+      subtitle: "Финал «Хроник Забытой Арканы»"
+      icon: "kubejs:arcana_heart"
+      x: 10.0d
+      y: 0.0d
+      shape: "gear"
+      size: 1.65d
+      dependencies: [
+        "1592825426F9FAA7"
+      ]
+      description: [
+        "&7&oСемь эпох, тысячи нитей маны и искры звёзд сходятся в едином кристалле — Забытая Аркана вновь обрела своё бьющееся сердце.&r"
+        ""
+        "&6Гайд:&r Проведи финальное слияние тира &5CHAOTIC&r (&e150 000 000 FE&r): соедини &6Катализатор Дракона&r, &5Осколок и Ядро Хаоса&r, &6Пробуждённый драконий&r, &6Ихорий&r, &aДух Гайи&r, &cНитро-кристалл Powah!&r, &bДушу Мира Witchery&r и &cИгнитиум&r в &dСердце Арканы&r!"
+        "&dФинал:&r Поздравляем, &6Архимаг&r! Ты прошёл все &e7 эпох&r от первых ростков маны до абсолютного господства над Арканой и Хаосом."
+      ]
+      tasks: [
+        {
+          id: "1DE05C4286707026"
+          type: "item"
+          item: "kubejs:arcana_heart"
+        }
+      ]
+      rewards: [
+        {
+          id: "54183F884C4B4DC2"
+          type: "command"
+          auto: "invisible"
+          team_reward: true
+          command: "/title @p title {\"text\":\"Архимаг Арканы!\",\"color\":\"light_purple\"}"
+          elevate_perms: true
+          silent: true
+        }
+        {
+          id: "5844D8CB715B500A"
+          type: "toast"
+          auto: "enabled"
+          icon: "kubejs:arcana_heart"
+          title: "§d✦ Хроники Забытой Арканы пройдены!"
+          description: "Ты собрал Сердце Арканы и покорил все 7 эпох."
+        }
+        {
+          id: "43EA764D43087FC3"
+          type: "xp"
+          xp: 10000
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

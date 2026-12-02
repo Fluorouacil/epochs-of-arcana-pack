@@ -1,0 +1,8 @@
+name = "Witchery"
+filename = "witchery-1.20.1-port_forge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9869/643/witchery-1.20.1-port_forge.jar"
+hash-format = "sha256"
+hash = "110c5b6ab055172cd07a15d9b061733e8da9534a29ea9de88504fb59bcc2538c"

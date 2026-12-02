@@ -1,0 +1,23 @@
+{
+  "__comment": "Epochs of Arcana: removed manasteel_ingot from stronghold corridor loot to prevent skipping Epoch 0 Botania progression",
+  "pools": [{
+    "name": "main",
+    "rolls": 1,
+    "entries": [
+      {
+        "type": "item",
+        "name": "botania:black_lotus",
+        "weight": 10
+      },
+      {
+        "type": "item",
+        "name": "botania:overgrowth_seed",
+        "weight": 5
+      },
+      {
+        "type": "empty",
+        "weight": 85
+      }
+    ]
+  }]
+}

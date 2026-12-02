@@ -1,0 +1,266 @@
+{
+  id: "7502698E88CF2020"
+  group: "25C81377570130D8"
+  order_index: 15
+  filename: "side_witchery_dark"
+  title: "Запретные Пути Ведьмовства"
+  subtitle: [
+    "Зеркальный мир, символьная магия, хобгоблины, измерение Мучений, Баба-Яга и поединок со Смертью."
+  ]
+  icon: "witchery:deaths_hood"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "400C311C21E74D1C"
+      title: "Зазеркалье"
+      subtitle: "Измерение witchery:mirror_world"
+      icon: "witchery:mirror"
+      x: -6.0d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "754F6EED8636E300"
+      ]
+      description: [
+        "&7&oЗа холодной гладью ртутного стекла скрыта изнанка реальности, где каждый шаг встречает твой собственный взгляд.&r"
+        ""
+        "&6Гайд:&r Скрафти &eМагическое зеркало&r и проведи ритуал входа в измерение &bMirror World&r. В Зазеркалье можно сразиться со своим &cОтражением&r и связать зеркала для мгновенной связи и перемещений."
+      ]
+      tasks: [
+        {
+          id: "6EDD00CCA39E5B98"
+          type: "item"
+          item: "witchery:mirror"
+        }
+        {
+          id: "479E24E6664B9942"
+          type: "dimension"
+          dimension: "witchery:mirror_world"
+        }
+      ]
+      rewards: [
+        {
+          id: "685D25D00F67B1F0"
+          type: "xp"
+          xp: 450
+        }
+      ]
+    }
+    {
+      id: "3CC16F2CD01F25A0"
+      title: "Магия Жестов и Ветвь"
+      subtitle: "Мистическая ветвь, Болин и Хрустальный шар"
+      icon: "witchery:mystic_branch"
+      x: -4.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "400C311C21E74D1C"
+      ]
+      description: [
+        "&7&oИстинные чародеи круга не шепчут формул — они чертят огненные знаки прямо в пустоте живой ветвью.&r"
+        ""
+        "&6Гайд:&r Создай &eМистическую ветвь&r, чтобы рисовать в воздухе заклинания символьной магии, &eБолин&r для срезания паутины и особых растений, а также &eХрустальный шар&r для предсказаний."
+      ]
+      tasks: [
+        {
+          id: "16921FD83C3FCC05"
+          type: "item"
+          item: "witchery:mystic_branch"
+        }
+        {
+          id: "1B38D51DEFF44D45"
+          type: "item"
+          item: "witchery:boline"
+        }
+        {
+          id: "2176C593879566D3"
+          type: "item"
+          item: "witchery:crystal_ball"
+        }
+      ]
+      rewards: [
+        {
+          id: "361DC847AF0AF1C6"
+          type: "xp"
+          xp: 480
+        }
+      ]
+    }
+    {
+      id: "34CA8967CDBF5CC5"
+      title: "Золото Кобольдита"
+      subtitle: "Покровительство Хобгоблинов"
+      icon: "witchery:koboldite_ingot"
+      x: -2.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "3CC16F2CD01F25A0"
+      ]
+      description: [
+        "&7&oПодземные хобгоблины шепчутся о золотистом самородке, рождающемся лишь там, где чтят их древнего идола.&r"
+        ""
+        "&6Гайд:&r Приручи &aхобгоблинов&r с помощью верёвки и статуи покровителя (или одолей Мога и Гульга), чтобы получать кобольдитовую пыль. Переплавь &e2 слитка кобольдита&r и выкуй &eКобольдитовую кирку&r с удачей."
+      ]
+      tasks: [
+        {
+          id: "70AF2383C5AB6C0E"
+          type: "item"
+          item: "witchery:koboldite_ingot"
+          count: 2L
+        }
+        {
+          id: "10FBC5418035079B"
+          type: "item"
+          item: "witchery:koboldite_pickaxe"
+        }
+      ]
+      rewards: [
+        {
+          id: "3E8B280D1FF4E220"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "2F1820E2F5AFC07E"
+      title: "Повелитель Мучений и Тень Леонарда"
+      subtitle: "Измерение witchery:torment и боссы"
+      icon: "witchery:leonards_urn"
+      x: -2.0d
+      y: -1.8d
+      shape: "circle"
+      size: 1.2d
+      optional: true
+      dependencies: [
+        "3CC16F2CD01F25A0"
+      ]
+      description: [
+        "&7&oЗа сделкой с бесом скрывается лабиринт вечной боли, а в урне изгнания всё ещё бьётся гордая тень архимага.&r"
+        ""
+        "&6Гайд:&r Договорись с &cОгненным бесом&r (&bFlame Imp&r) о Свитке Мучений и войди в измерение &bTorment&r. Одолей в лабиринте босса &cLord of Torment&r, а также призови и победи &cТень Леонарда&r."
+      ]
+      tasks: [
+        {
+          id: "4244EBB7EE81D5C9"
+          type: "dimension"
+          dimension: "witchery:torment"
+        }
+        {
+          id: "4FCED8A370BA0E79"
+          type: "kill"
+          entity: "witchery:lord_of_torment"
+          value: 1L
+        }
+        {
+          id: "66AAE00F45C14887"
+          type: "kill"
+          entity: "witchery:leonard"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "3FF03613A25054B8"
+          type: "xp"
+          xp: 720
+        }
+      ]
+    }
+    {
+      id: "444B5492229A586D"
+      title: "Тайна Бабы-Яги"
+      subtitle: "Босс Witchery: Baba Yaga"
+      icon: "witchery:babas_hat"
+      x: 0.5d
+      y: -1.8d
+      shape: "circle"
+      size: 1.2d
+      optional: true
+      dependencies: [
+        "2F1820E2F5AFC07E"
+      ]
+      description: [
+        "&7&oВ глубине сумеречного леса даже ведьмы шабаша стихают при скрипе ступы, предвещающей явление старой хозяйки.&r"
+        ""
+        "&6Гайд:&r Призови и победи &cБабу-Ягу&r — верховную хозяйку ведьмовского шабаша. Её трофейная &eШляпа Бабы-Яги&r даёт шанс &aспастись от гибели&r и усиливает действие твоих зелий."
+      ]
+      tasks: [
+        {
+          id: "2E424A48A5A5674D"
+          type: "kill"
+          entity: "witchery:baba_yaga"
+          value: 1L
+        }
+        {
+          id: "2DA118D1BD55DADC"
+          type: "item"
+          item: "witchery:babas_hat"
+        }
+      ]
+      rewards: [
+        {
+          id: "2A74E4A941F504E0"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+    {
+      id: "1340F39E3550E476"
+      title: "Поединок со Смертью"
+      subtitle: "Финальный секретный босс Witchery: Death"
+      icon: "witchery:deaths_hood"
+      x: 3.0d
+      y: 0.0d
+      shape: "circle"
+      size: 1.3d
+      optional: true
+      dependencies: [
+        "444B5492229A586D"
+        "34CA8967CDBF5CC5"
+      ]
+      description: [
+        "&7&oКогда все тайны шабаша покорены, остаётся последний вызов — перехитрить Того, кто приходит за каждой душой.&r"
+        ""
+        "&6Гайд:&r Собери полный &dшабаш ведьм&r и хитростью призови саму &cСмерть&r. Готовься к телепортациям и проклятиям — за победу и получение &eКапюшона&r с &eПлащом Смерти&r ты откроешь и &eДлань Смерти&r."
+      ]
+      tasks: [
+        {
+          id: "18644BC0C967974D"
+          type: "kill"
+          entity: "witchery:death"
+          value: 1L
+        }
+        {
+          id: "303130A0A0129891"
+          type: "item"
+          item: "witchery:deaths_hood"
+        }
+        {
+          id: "33085D3FBEEAD5FB"
+          type: "item"
+          item: "witchery:deaths_robe"
+        }
+      ]
+      rewards: [
+        {
+          id: "262DFA374CC8776C"
+          type: "item"
+          item: "witchery:deaths_hand"
+        }
+        {
+          id: "2C76F56983FDF9AB"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

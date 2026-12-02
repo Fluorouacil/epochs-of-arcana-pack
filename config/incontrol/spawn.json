@@ -1,0 +1,26 @@
+[
+  {
+    "when": "finalize",
+    "hostile": true,
+    "gamestage": "epoch_5",
+    "healthmultiply": 2.2,
+    "damagemultiply": 1.6,
+    "result": "default"
+  },
+  {
+    "when": "finalize",
+    "hostile": true,
+    "gamestage": "epoch_4",
+    "healthmultiply": 1.4,
+    "damagemultiply": 1.25,
+    "result": "default"
+  },
+  {
+    "when": "finalize",
+    "hostile": true,
+    "gamestage": "epoch_3",
+    "healthmultiply": 1.2,
+    "damagemultiply": 1.15,
+    "result": "default"
+  }
+]

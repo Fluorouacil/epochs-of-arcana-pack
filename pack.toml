@@ -1,0 +1,13 @@
+name = "Epochs of Arcana"
+author = "Artem"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d7768bba7cae71b20a5797cb488bc654d9d7a025e8098f344696ed042f445891"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

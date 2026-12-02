@@ -1,0 +1,477 @@
+{
+  id: "189BAFC7120A0253"
+  group: "25C81377570130D8"
+  order_index: 16
+  filename: "side_ae2_tech"
+  title: "Цифровая Аркана: AE2 и Автокрафт"
+  subtitle: [
+    "Метеориты, Высекатель, МЭ-сеть, Автокрафт по шаблонам и цифровая эссенция Thaumic Energistics."
+  ]
+  icon: "ae2:molecular_assembler"
+  default_quest_shape: ""
+  default_hide_dependency_lines: false
+  hide_quest_until_deps_visible: true
+  quests: [
+    {
+      id: "42DCCAABE3338E88"
+      title: "Охота на Метеориты"
+      subtitle: "Эпоха 5: Компас и 4 Пресса"
+      icon: "ae2:meteorite_compass"
+      x: -8.0d
+      y: 0.0d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "3EA85341055225B5"
+      ]
+      description: [
+        "&7&oЗадолго до Раскола с небес падали чёрные камни с кристаллами, хранившими чертежи древней цифровой арканы.&r"
+        ""
+        "&6Гайд:&r В Эпохе 5 открылась &bApplied Energistics 2&r. Скрафти &eМетеоритный компас&r, отыщи небесный кратер и разбей &bТаинственный куб&r в центре, чтобы добыть &eвсе 4 пресса&r и зарождающийся истинный кварц."
+      ]
+      tasks: [
+        {
+          id: "49E14D19C0E3BEBB"
+          type: "item"
+          item: "ae2:meteorite_compass"
+        }
+        {
+          id: "5264307954965524"
+          type: "item"
+          item: "ae2:calculation_processor_press"
+        }
+        {
+          id: "555886D834173C0E"
+          type: "item"
+          item: "ae2:engineering_processor_press"
+        }
+        {
+          id: "5861E4202D974DEB"
+          type: "item"
+          item: "ae2:logic_processor_press"
+        }
+        {
+          id: "311F89471118F258"
+          type: "item"
+          item: "ae2:silicon_press"
+        }
+      ]
+      rewards: [
+        {
+          id: "1B14144AD5EA9F78"
+          type: "xp"
+          xp: 600
+        }
+      ]
+    }
+    {
+      id: "6827590DDBBEBCF0"
+      title: "Зарядник и Флюикс"
+      subtitle: "Синтез кристаллов AE2"
+      icon: "ae2:fluix_crystal"
+      x: -6.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "42DCCAABE3338E88"
+      ]
+      description: [
+        "&7&oМолния, укрощённая в кварцевой жиле, пробуждает фиолетовый флюикс — живую кровь будущих сетей памяти.&r"
+        ""
+        "&6Гайд:&r Собери &eЗарядник&r (&bCharger&r) и подай в него &aFE&r от альтернатора Create, чтобы получить &e4 Заряженных кристалла истинного кварца&r. Брось в воду заряженный кварц, редстоун и кварц Незера — вырастут &e8 Кристаллов Флюикса&r."
+      ]
+      tasks: [
+        {
+          id: "548C3ECFB8879C87"
+          type: "item"
+          item: "ae2:charger"
+        }
+        {
+          id: "36EF572E44FE7573"
+          type: "item"
+          item: "ae2:charged_certus_quartz_crystal"
+          count: 4L
+        }
+        {
+          id: "1BDA0A19C70EC523"
+          type: "item"
+          item: "ae2:fluix_crystal"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "5B15E761A34DB9A2"
+          type: "xp"
+          xp: 650
+        }
+      ]
+    }
+    {
+      id: "2E2DFC9A2583B8C5"
+      title: "Высекатель и Процессоры"
+      subtitle: "Логика, Вычисления и Инженерия"
+      icon: "ae2:inscriber"
+      x: -4.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "6827590DDBBEBCF0"
+      ]
+      description: [
+        "&7&oПод тяжестью древних прессов металл и кремний обретают геометрию мысли, превращаясь в кристаллический разум.&r"
+        ""
+        "&6Гайд:&r Установи &eВысекатель&r (&bInscriber&r) и при помощи найденных прессов отпечатай кремний, золото, алмаз и истинный кварц. Соедини оттиски с редстоуном, чтобы создать по 4 &eЛогических&r, &eВычислительных&r и &eИнженерных процессора&r."
+      ]
+      tasks: [
+        {
+          id: "30A61E4F34A71C38"
+          type: "item"
+          item: "ae2:inscriber"
+        }
+        {
+          id: "5742647D6EF25F8B"
+          type: "item"
+          item: "ae2:logic_processor"
+          count: 4L
+        }
+        {
+          id: "29DDC4558D990FA3"
+          type: "item"
+          item: "ae2:calculation_processor"
+          count: 4L
+        }
+        {
+          id: "4EC4026AA65EA0F4"
+          type: "item"
+          item: "ae2:engineering_processor"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "47F133C91676287F"
+          type: "xp"
+          xp: 700
+        }
+      ]
+    }
+    {
+      id: "22671F554DCFEE3F"
+      title: "Сердце Сети: МЭ-Контроллер"
+      subtitle: "Каналы и питание AE"
+      icon: "ae2:controller"
+      x: -2.0d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "2E2DFC9A2583B8C5"
+      ]
+      description: [
+        "&7&oДесятки нитей данных сливаются в одном сияющем ядре, где хаос материи наконец подчиняется строгой логике.&r"
+        ""
+        "&6Гайд:&r Собери &eПриёмник энергии&r (&bEnergy Acceptor&r), &eМЭ-Контроллер&r и &e16 Умных флюиксовых кабелей&r. Запитай ядро от &aFE&r: каждая грань контроллера выдаёт до &b32 каналов&r по плотным кабелям."
+      ]
+      tasks: [
+        {
+          id: "2DA2403839F05EC4"
+          type: "item"
+          item: "ae2:energy_acceptor"
+        }
+        {
+          id: "47733CA547092999"
+          type: "item"
+          item: "ae2:controller"
+        }
+        {
+          id: "5378B50FA9F340FF"
+          type: "item"
+          item: "ae2:fluix_smart_cable"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "1B7AF531D2A46198"
+          type: "xp"
+          xp: 750
+        }
+      ]
+    }
+    {
+      id: "79FABDF008C74D18"
+      title: "Цифровой Склад и Терминал"
+      subtitle: "МЭ-Накопитель и Ячейки памяти"
+      icon: "ae2:drive"
+      x: 0.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "22671F554DCFEE3F"
+      ]
+      description: [
+        "&7&oГоры дубовых сундуков ушли в прошлое: тысячи слитков и рун уместились в сиянии крошечных ячеек памяти.&r"
+        ""
+        "&6Гайд:&r Скрафти &eМЭ-Накопитель&r, вставь в него &e2 16k ячейки хранения&r и подключи к кабелю &eТерминал крафта&r — все ресурсы базы соберутся в одном окне с мгновенным поиском и верстаком."
+      ]
+      tasks: [
+        {
+          id: "21FC9BA64E736326"
+          type: "item"
+          item: "ae2:drive"
+        }
+        {
+          id: "2948B131D4E3C6FD"
+          type: "item"
+          item: "ae2:item_storage_cell_16k"
+          count: 2L
+        }
+        {
+          id: "4F1102D25A471DC8"
+          type: "item"
+          item: "ae2:crafting_terminal"
+        }
+      ]
+      rewards: [
+        {
+          id: "516A4FAB9537D0F9"
+          type: "item"
+          item: "ae2:item_storage_cell_64k"
+        }
+        {
+          id: "2C1D46CD4186C836"
+          type: "xp"
+          xp: 800
+        }
+      ]
+    }
+    {
+      id: "490A5805AD464872"
+      title: "Процессор Крафта (CPU)"
+      subtitle: "Хранилище крафта и Ускорители"
+      icon: "ae2:16k_crafting_storage"
+      x: 2.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "79FABDF008C74D18"
+      ]
+      description: [
+        "&7&oЧтобы сеть сама сплетала многоступенчатые формулы, ей требуется собственный вычислительный чертог.&r"
+        ""
+        "&6Гайд:&r Собери многоблочный кубоид &bCrafting CPU&r: объедини минимум одно &e16k Хранилище крафта&r и &eУскоритель создания&r (&bCo-Processing Unit&r), чтобы сеть могла выполнять сложные цепочки крафта параллельно."
+      ]
+      tasks: [
+        {
+          id: "15E58148F0C20D7B"
+          type: "item"
+          item: "ae2:16k_crafting_storage"
+        }
+        {
+          id: "4CCC9A65B9E2B490"
+          type: "item"
+          item: "ae2:crafting_accelerator"
+        }
+      ]
+      rewards: [
+        {
+          id: "114A98A58733EE9E"
+          type: "xp"
+          xp: 850
+        }
+      ]
+    }
+    {
+      id: "4650D7BC2DF4A250"
+      title: "Магия Автокрафта"
+      subtitle: "Pattern Provider и Молекулярный сборщик"
+      icon: "ae2:molecular_assembler"
+      x: 4.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "490A5805AD464872"
+      ]
+      description: [
+        "&7&oЗаписанная в кристалл схема оживает в молекулярных камерах, освобождая руки архимага для великих замыслов.&r"
+        ""
+        "&6Гайд:&r Записывай рецепты на &eТерминале кодирования шаблонов&r в &e8 Пустых шаблонов&r и помещай их в &eПоставщик шаблонов&r (&bPattern Provider&r) рядом с &eМолекулярным сборщиком&r — сеть начнёт крафтить всё по одному клику."
+      ]
+      tasks: [
+        {
+          id: "6368D1037779D096"
+          type: "item"
+          item: "ae2:pattern_encoding_terminal"
+        }
+        {
+          id: "2DAF45B7A7DC17CA"
+          type: "item"
+          item: "ae2:blank_pattern"
+          count: 8L
+        }
+        {
+          id: "219E9C0E1F72B7FE"
+          type: "item"
+          item: "ae2:pattern_provider"
+        }
+        {
+          id: "6C1D7CAC69A480F9"
+          type: "item"
+          item: "ae2:molecular_assembler"
+        }
+      ]
+      rewards: [
+        {
+          id: "56A29CFB86D1B1C8"
+          type: "xp"
+          xp: 950
+        }
+      ]
+    }
+    {
+      id: "2CE783F7B3B0137B"
+      title: "Беспроводной Терминал"
+      subtitle: "Доступ к МЭ-сети из любой точки базы"
+      icon: "ae2:wireless_crafting_terminal"
+      x: 6.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "4650D7BC2DF4A250"
+      ]
+      description: [
+        "&7&oЛуч квантовой связи пронизывает стены цитадели, отдавая все сокровища хранилища прямо в ладонь путника.&r"
+        ""
+        "&6Гайд:&r Подключи &eБеспроводную точку доступа&r к МЭ-сети и привяжи к ней &eБеспроводной терминал крафта&r через интерфейс точки доступа — ты получишь доступ к складу и крафту из любой точки базы."
+      ]
+      tasks: [
+        {
+          id: "30692302515E99FF"
+          type: "item"
+          item: "ae2:wireless_access_point"
+        }
+        {
+          id: "52D3D7376AD6FF9F"
+          type: "item"
+          item: "ae2:wireless_crafting_terminal"
+        }
+      ]
+      rewards: [
+        {
+          id: "3E683ED7BC4716A3"
+          type: "xp"
+          xp: 900
+        }
+      ]
+    }
+    {
+      id: "4CC5EAE130CB1402"
+      title: "Магический МЭ-Терминал"
+      subtitle: "Thaumic Energistics: Крафт с Вис в МЭ-сети"
+      icon: "thaumicenergistics:arcane_terminal"
+      x: 0.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "22671F554DCFEE3F"
+      ]
+      description: [
+        "&7&oДва великих пути сошлись в одной линзе: цифровая сеть научилась черпать живой Вис прямо из ауры мира.&r"
+        ""
+        "&6Гайд:&r &bThaumic Energistics&r соединяет магию и цифру: повесь &eМагический МЭ-терминал&r (&bArcane Terminal&r) на сеть и подключи &eVis Interface&r к заряженному узлу ауры — теперь крафт в верстаке идёт без ручного жезла."
+      ]
+      tasks: [
+        {
+          id: "15D56EEDC5A77EF2"
+          type: "item"
+          item: "thaumicenergistics:arcane_terminal"
+        }
+        {
+          id: "1A247F167D93AF58"
+          type: "item"
+          item: "thaumicenergistics:vis_interface"
+        }
+      ]
+      rewards: [
+        {
+          id: "287CD98223810665"
+          type: "xp"
+          xp: 820
+        }
+      ]
+    }
+    {
+      id: "6A9F344563202DCA"
+      title: "Цифровая Эссенция"
+      subtitle: "Ячейки эссенции и Запись знаний"
+      icon: "thaumicenergistics:essentia_cell_64k"
+      x: 2.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "4CC5EAE130CB1402"
+      ]
+      description: [
+        "&7&oХрупкие склянки алхимика уступили место кристаллическим матрицам, в которых аспекты дремлют без потерь.&r"
+        ""
+        "&6Гайд:&r Скрафти &e16k&r и &e64k Ячейки эссенции&r и вставь их в МЭ-накопитель. Они превращают жидкие аспекты в цифровые данные, заменяя десятки стеклянных банок и громоздкие склады."
+      ]
+      tasks: [
+        {
+          id: "4D32A61799B0B55E"
+          type: "item"
+          item: "thaumicenergistics:essentia_cell_16k"
+        }
+        {
+          id: "3B2907B18C911A52"
+          type: "item"
+          item: "thaumicenergistics:essentia_cell_64k"
+        }
+      ]
+      rewards: [
+        {
+          id: "7720924E3AC54E30"
+          type: "xp"
+          xp: 880
+        }
+      ]
+    }
+    {
+      id: "1B8D195200F6ED40"
+      title: "МЭ-Матрица и Автосборка"
+      subtitle: "Провайдер инфузии и Arcane Assembler"
+      icon: "thaumicenergistics:infusion_provider"
+      x: 4.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "6A9F344563202DCA"
+      ]
+      description: [
+        "&7&oАлхимические трубы умолкли навсегда: рунная матрица заговорила с цифровой сетью на языке чистой эссенции.&r"
+        ""
+        "&6Гайд:&r Подвесь &eПровайдер инфузии&r над Матрицей инфузии — он мгновенно подаст нужные аспекты из МЭ-сети &aбез труб&r. А &eМагический автосборщик&r (&bArcane Assembler&r) полностью автоматизирует рецепты Магического верстака."
+      ]
+      tasks: [
+        {
+          id: "37635E984E10DECA"
+          type: "item"
+          item: "thaumicenergistics:infusion_provider"
+        }
+        {
+          id: "52BF5AD3155223BF"
+          type: "item"
+          item: "thaumicenergistics:arcane_assembler"
+        }
+      ]
+      rewards: [
+        {
+          id: "32F41695621333DC"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
+  ]
+  quest_links: []
+}

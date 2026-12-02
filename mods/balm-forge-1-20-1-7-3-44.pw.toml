@@ -1,0 +1,8 @@
+name = "Balm"
+filename = "balm-forge-1.20.1-7.3.44.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
+hash-format = "sha256"
+hash = "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810"
