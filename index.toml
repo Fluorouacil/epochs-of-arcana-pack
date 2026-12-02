@@ -62,7 +62,7 @@ hash = "ced3309fc9f883176bff19ff4e101340dbc6dd8134befec8b961358b72779bef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_homestead.snbt"
-hash = "7c0325a573f9e922fb86cbd17a5a6d6a065e2280a00c44b0a76dc3fda4a6bf69"
+hash = "c6e687144dcf05c1aa04e604544a82630d4a4d1167d6464f076c3c00c94974eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_thaum_addons.snbt"

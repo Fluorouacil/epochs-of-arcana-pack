@@ -483,56 +483,15 @@
       ]
     }
     {
-      id: "20C7AB3DB06206AB"
-      title: "Обитель Архимага"
-      subtitle: "Декор Handcrafted и Supplementaries"
-      icon: "supplementaries:brass_lantern"
+      id: "32A113CCD78C1433"
+      title: "Звук Династии"
+      subtitle: "Колонки JBL и DJ-пульт"
+      icon: "dynastysound:dj_controller"
       x: -4.0d
       y: 3.6d
       optional: true
       dependencies: [
         "2536D214DB801CBF"
-      ]
-      description: [
-        "&7&oМастерская великого мага — это не сырой каменный бункер, а зал с резной мебелью, тёплым светом латуни и картами открытых земель.&r"
-        ""
-        "&6Гайд:&r Обустрой лабораторию резными столами &eHandcrafted&r, латунными фонарями и глобусом &eSupplementaries&r, чтобы превратить базу в уютную обитель архимага."
-      ]
-      tasks: [
-        {
-          id: "4F1432CD89BB999E"
-          type: "item"
-          item: "handcrafted:oak_table"
-        }
-        {
-          id: "17DFB22884DE3F36"
-          type: "item"
-          item: "supplementaries:brass_lantern"
-        }
-      ]
-      rewards: [
-        {
-          id: "1B0EEC3C2D966024"
-          type: "item"
-          item: "supplementaries:globe"
-        }
-        {
-          id: "638073F1EAE9707C"
-          type: "xp"
-          xp: 70
-        }
-      ]
-    }
-    {
-      id: "32A113CCD78C1433"
-      title: "Звук Династии"
-      subtitle: "Колонки JBL и DJ-пульт"
-      icon: "dynastysound:dj_controller"
-      x: -2.0d
-      y: 3.6d
-      optional: true
-      dependencies: [
-        "20C7AB3DB06206AB"
       ]
       description: [
         "&7&oСреди забытых реликвий нашлись странные акустические кристаллы Династии, способные наполнить даже мрачную цитадель живым ритмом.&r"
