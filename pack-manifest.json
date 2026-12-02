@@ -1,0 +1,1105 @@
+{
+  "format": 1,
+  "name": "Epochs of Arcana",
+  "version": "1.0.1",
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "repo": "Fluorouacil/epochs-of-arcana-pack",
+  "files": [
+    {
+      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+      "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/DSVgwcji/versions/eJihmpNQ/AI-Improvements-1.20-0.5.2.jar"
+    },
+    {
+      "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+      "sha256": "63a4ea6ea11fa63982325306ae09268080c296633b6bfbf72dbd7c8514d4f114",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar"
+    },
+    {
+      "path": "mods/BOMD-Forge-1.20.1-1.1.2.jar",
+      "sha256": "2b17c8333d2c63ee60ee3d316a2d75d5c19d581cbb7dce9f38a9931aab221188",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/2Kw4xPhp/BOMD-Forge-1.20.1-1.1.2.jar"
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.1.jar",
+      "sha256": "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/o0bSalN4/BadOptimizations-3.0.1-1.20.1.jar"
+    },
+    {
+      "path": "mods/Botania-1.20.1-456-FORGE.jar",
+      "sha256": "3cf540357c9cb5e460266b17a02617656df6cc7090a565fca2a462b1c3aba4ae",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar"
+    },
+    {
+      "path": "mods/BrandonsCore-1.20.1-3.2.1.302-universal.jar",
+      "sha256": "79eb172fea57b1fa6424fda1c773aefb13c4e11277b810bb4c7577ed8c5f8ca6",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/iFDWVIFV/versions/qFTHdrDH/BrandonsCore-1.20.1-3.2.1.302-universal.jar"
+    },
+    {
+      "path": "mods/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+      "sha256": "54a0a20da56ab1af2d0d7f5cf1133c059a7523485d567521084f822e81505dfb",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/GkIc6rRo/versions/XWZQbKsr/CerbonsAPI-Forge-1.20.1-1.1.0.jar"
+    },
+    {
+      "path": "mods/Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar"
+    },
+    {
+      "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar"
+    },
+    {
+      "path": "mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+      "sha256": "754240e1cd05caaf511a808ddf6fc74ece68a8fca7d94548d9ac967287f7960d",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/2gq0ALnz/versions/5zfJEMhM/CodeChickenLib-1.20.1-4.4.0.528-universal.jar"
+    },
+    {
+      "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
+      "sha256": "cff8c3426a77f9e7412262b6d79e423979eff3831e010b3b1ea9677e1ecd74cd",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar"
+    },
+    {
+      "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar",
+      "sha256": "06ae009929799d7f912adcf83498b83328395bd53c90e4e03eb07d710b40441a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/nBqivi8H/versions/YR33MHbk/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar"
+    },
+    {
+      "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar"
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar"
+    },
+    {
+      "path": "mods/FluxNetworks-1.20.1-7.2.1.15.jar",
+      "sha256": "8d24f39b6e1b2d83426a28a62ae0b65294b7e6e925e39a26b62f8ae077f54a89",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/5234/697/FluxNetworks-1.20.1-7.2.1.15.jar"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar"
+    },
+    {
+      "path": "mods/Incendium_1.20.x_v5.3.5.jar",
+      "sha256": "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/uUqarp2H/Incendium_1.20.x_v5.3.5.jar"
+    },
+    {
+      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar"
+    },
+    {
+      "path": "mods/JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "sha256": "cfea462b5ab4f15b38da6003f7d151bdbb68fa5af30084ae81b8ac0970d7aaae",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar"
+    },
+    {
+      "path": "mods/L_Enders_Cataclysm-3.31.jar",
+      "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar"
+    },
+    {
+      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+    },
+    {
+      "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar"
+    },
+    {
+      "path": "mods/Nullscape_1.20.x_v1.2.8.jar",
+      "sha256": "32ccc5beb6ad0215e06082620903e1825a1b0df51777f3f31801b4a17e6ebcc5",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/QsRKydVt/Nullscape_1.20.x_v1.2.8.jar"
+    },
+    {
+      "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar"
+    },
+    {
+      "path": "mods/Powah-5.0.11.jar",
+      "sha256": "22f16ac88e8064f4f7fd94fb88fad3c8723dbd6fa5c11b7fd73c078c293184fa",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/xDOvxyqP/Powah-5.0.11.jar"
+    },
+    {
+      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+      "sha256": "461add180eb595004d3c9f5ac0ce337752e403077f96b38304800eadf01fb825",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Automagy-1.0.jar",
+      "sha256": "43cecc7af4739742ca1cd552a78ce4d9321f72e4420e290ece8cde006dc7d9c0",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Automagy-1.0.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Forbidden-Magic-1.0.jar",
+      "sha256": "362f83a90c1ba19504db6620bf06b4aea704b4ab1068adff5a2b404fd9e12b77",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Forbidden-Magic-1.0.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumcraft-4.3.jar",
+      "sha256": "e1dbbe6c83ab24bee40d956aec61a380518914fd5b711375b39cc8b2194453d9",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumcraft-4.3.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.ThaumcraftResourceAdapter-1.2.jar",
+      "sha256": "6cfcfa4962465979049c321feb2010ff9b077a1c8b7ba6a344329810767d07da",
+      "side": "client",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.ThaumcraftResourceAdapter-1.2.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumic-Bases-1.4.jar",
+      "sha256": "5fac9714105e562eda02b8e3ed95c1fc84161a4069fd91392a7dc89a54d3982e",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Bases-1.4.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumic-Energistics-1.2.jar",
+      "sha256": "5b15b7e838540a2a77e6b9c17ab16e31f932f80a9dbb624f79241e279270c509",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Energistics-1.2.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumic-Futures-6.2.jar",
+      "sha256": "caa02714567248125ff919545495d442ec725c457d539127041cafa3890b4969",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Futures-6.2.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumic-Horizons-1.2.jar",
+      "sha256": "193321f0a0d45242eb9f8f58a1e3654a68231fb6feabe865cd7d000b4a243083",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Horizons-1.2.jar"
+    },
+    {
+      "path": "mods/TC4Continuation.Thaumic-Tinkerer-2.6.jar",
+      "sha256": "91339243e21518ab5c50c0da937a052e25ec5575d884d3af124c442ef3d5d89b",
+      "side": "both",
+      "source": "url",
+      "url": "https://github.com/zer0M1nd/Thaumcraft4C-Series/releases/download/series-2026-11-25/TC4Continuation.Thaumic-Tinkerer-2.6.jar"
+    },
+    {
+      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar"
+    },
+    {
+      "path": "mods/Terralith_1.20.x_v2.5.4.jar",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
+    },
+    {
+      "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar"
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "path": "mods/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+      "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+    },
+    {
+      "path": "mods/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+      "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+    },
+    {
+      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar"
+    },
+    {
+      "path": "mods/appliedenergistics2-forge-15.4.12.jar",
+      "sha256": "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+    },
+    {
+      "path": "mods/astages-2.5.3-1.20.1.jar",
+      "sha256": "e5f529ac8d0c863b7b9e9a9971103ce19491f583251f196096c9f8de99fa1073",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/6wy8fmIk/versions/oLPT8b39/astages-2.5.3-1.20.1.jar"
+    },
+    {
+      "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+      "sha256": "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
+    },
+    {
+      "path": "mods/brutalbosses-1.20.1-8.7.jar",
+      "sha256": "4824d38da92d31e42aa5c6933707dec67a91f14d41cfbc1bac6972c3596b36eb",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/9815/512/brutalbosses-1.20.1-8.7.jar"
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
+    },
+    {
+      "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+      "sha256": "9f639204588512abe767bb5c2ff97d41f50352af916de939ac8029c95d57ae7b",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar"
+    },
+    {
+      "path": "mods/create-1.20.1-6.0.8.jar",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+    },
+    {
+      "path": "mods/createaddition-1.20.1-1.3.3.jar",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar"
+    },
+    {
+      "path": "mods/cupboard-1.20.1-4.2.jar",
+      "sha256": "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/8889/41/cupboard-1.20.1-4.2.jar"
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+    },
+    {
+      "path": "mods/dynastysound-1.0.0.jar",
+      "sha256": "0d64e231377d6b69dd344c281ef7f92970f45544d9e31925307219e9c933f111",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+    },
+    {
+      "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+      "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+    },
+    {
+      "path": "mods/ftb-chunks-forge-2001.3.8.jar",
+      "sha256": "783f7aa42089b6f72500801284796f7cc8eb641ecddcf76f65bf586c017efb02",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-chunks-forge/2001.3.8/ftb-chunks-forge-2001.3.8.jar"
+    },
+    {
+      "path": "mods/ftb-library-forge-2001.2.13.jar",
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-forge/2001.2.13/ftb-library-forge-2001.2.13.jar"
+    },
+    {
+      "path": "mods/ftb-quests-forge-2001.4.22.jar",
+      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-forge/2001.4.22/ftb-quests-forge-2001.4.22.jar"
+    },
+    {
+      "path": "mods/ftb-teams-forge-2001.3.2.jar",
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-forge/2001.3.2/ftb-teams-forge-2001.3.2.jar"
+    },
+    {
+      "path": "mods/ftb-ultimine-forge-2001.1.8.jar",
+      "sha256": "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-ultimine-forge/2001.1.8/ftb-ultimine-forge-2001.1.8.jar"
+    },
+    {
+      "path": "mods/ftb-xmod-compat-forge-2.1.3.jar",
+      "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+      "side": "both",
+      "source": "url",
+      "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-xmod-compat-forge/2.1.3/ftb-xmod-compat-forge-2.1.3.jar"
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+    },
+    {
+      "path": "mods/guideme-20.1.15.jar",
+      "sha256": "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+    },
+    {
+      "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+      "sha256": "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar"
+    },
+    {
+      "path": "mods/incontrol-1.20-9.5.1.jar",
+      "sha256": "9ec708e1fb194d9fed9ee776b4fb7d44769dce6f3b97b5ba1192b0ebbedfc368",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/KpICtuVx/versions/gkF4yuGW/incontrol-1.20-9.5.1.jar"
+    },
+    {
+      "path": "mods/inventorysorter-1.20.1-23.0.11.jar",
+      "sha256": "987bfb57aaaad23189c9747cb7177b8b20208f5fa1f23a09e442ed7711136263",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/7188/685/inventorysorter-1.20.1-23.0.11.jar"
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+    },
+    {
+      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+    },
+    {
+      "path": "mods/kubejs-forge-2001.6.5-build.26.jar",
+      "sha256": "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar"
+    },
+    {
+      "path": "mods/lionfishapi-3.0.jar",
+      "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+    },
+    {
+      "path": "mods/meetyourfight-1.20.1-1.6.2.jar",
+      "sha256": "624624471b8b3aefa98a798ae6d20ff6efef02d74f4702c05c21306714b02bda",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/D9r5EYDa/versions/f5pZH4Tl/meetyourfight-1.20.1-1.6.2.jar"
+    },
+    {
+      "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+      "sha256": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+    },
+    {
+      "path": "mods/mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar",
+      "sha256": "de599bc1aa050d1673a128fc67eb30fc36115ae31c57f70f07dbf834f42e87b0",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/BOHUKqOz/versions/rHGm7e23/mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar"
+    },
+    {
+      "path": "mods/modernfix-forge-5.28.9+mc1.20.1.jar",
+      "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar"
+    },
+    {
+      "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+      "sha256": "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar"
+    },
+    {
+      "path": "mods/mowziesmobs-1.8.2.jar",
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar"
+    },
+    {
+      "path": "mods/noisium-forge-2.3.0+mc1.20-1.20.1.jar",
+      "sha256": "b0b020250c81e8cce7776c3dc8f7085f269e2007570d5fbd492c4497ad60685c",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/gbYUKrDP/noisium-forge-2.3.0%2Bmc1.20-1.20.1.jar"
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+    },
+    {
+      "path": "mods/polymorph-forge-0.49.11+1.20.1.jar",
+      "sha256": "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar"
+    },
+    {
+      "path": "mods/probejs-6.0.0-forge.jar",
+      "sha256": "dfb621e92b22069e235753947586b4b2f17cd3597804962f36100192a078f834",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/JJNYRb4B/versions/XIxTqWLF/probejs-6.0.0-forge.jar"
+    },
+    {
+      "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar"
+    },
+    {
+      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar"
+    },
+    {
+      "path": "mods/rhino-forge-2001.2.3-build.10.jar",
+      "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar"
+    },
+    {
+      "path": "mods/skinrestorer-2.11.1+1.20-forge.jar",
+      "sha256": "4388fdf3c2f2597cea3cde483164f389ce9701a4f27aac760f0e4e5a663038fc",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/1Z5DYMhm/skinrestorer-2.11.1%2B1.20-forge.jar"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+      "sha256": "a0c6411fbc481b7e234727544b0f1fad820e8c35fc91d70e71b9891d8aedceda",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/kHCIrzhV/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.20.1-1.5.42.2509.jar",
+      "sha256": "b8a22bdc557e529321911b7d2fa469327c2eddc4f0d370ee88faa038476078d1",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/XmhNqSlD/sophisticatedcore-1.20.1-1.5.42.2509.jar"
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.20.1-1.5.25.2254.jar",
+      "sha256": "caf6c6d2c83d9c5a818b79079bac572613e2064eed9a41ba7df053600cac169a",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/iEMYkZ1b/sophisticatedstorage-1.20.1-1.5.25.2254.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha256": "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+    },
+    {
+      "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
+      "sha256": "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar"
+    },
+    {
+      "path": "mods/toms_storage-1.20-1.7.1.jar",
+      "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar"
+    },
+    {
+      "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+      "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
+    },
+    {
+      "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+      "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+      "side": "both",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar"
+    },
+    {
+      "path": "mods/witchery-1.20.1-port_forge.jar",
+      "sha256": "110c5b6ab055172cd07a15d9b061733e8da9534a29ea9de88504fb59bcc2538c",
+      "side": "both",
+      "source": "url",
+      "url": "https://edge.forgecdn.net/files/9869/643/witchery-1.20.1-port_forge.jar"
+    },
+    {
+      "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+      "side": "client",
+      "source": "url",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+    },
+    {
+      "path": "config/astages/astages-client.toml",
+      "sha256": "626babd88d71a1022cdb1fe005df67fef8ee002c1675ef7aec6f9de7a4e3ecaa",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/astages/astages-common.toml",
+      "sha256": "08814cf768f6eb6a14b7f1c1957064b7e5a018151385e0371c79f1539c2646c8",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/brutalbosses.json",
+      "sha256": "7052c8e1f68b4d41e155b67521034fd4cfca30dba54b30aa57cc36e31cd55784",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha256": "d2f1afa8bb1a1ebf4f48a7d21a1673afd90a292b3a4af89c568c529fe2f4cde7",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_0_roots.snbt",
+      "sha256": "3feb85bc716f00b4e45f7121a2058e380ee139bf9952200b3005c2f541280a1c",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_1_aspects.snbt",
+      "sha256": "5ed69287dc11be4ab9f6c03e1a4614661f2dc63d6e01725270baff28b5985519",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_2_twilight.snbt",
+      "sha256": "3ba6416def8060bf380cd371a78e3efd343a142b83c2bc404be917db9eb6bdba",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_3_witchcraft.snbt",
+      "sha256": "c1f36933bb126c9a42f3670195cfed3206d30814aa6f7f63f6117b2da6e88a56",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_4_eldritch_doom.snbt",
+      "sha256": "b97d9e56fdf4407b881b5f36dc09e1ce2f9cda700c2bf7dfcf900078c203ea99",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_5_ichor.snbt",
+      "sha256": "fc2eb784d3ebc9b08b420976d8739d5b1df0853f0eac5346d6f1c1694742b559",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/epoch_6_dragon_chaos.snbt",
+      "sha256": "2e9d612187a06ea2a7a77fc09861e429380352c79889532d8aedb36a1531cc87",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_ae2_tech.snbt",
+      "sha256": "97401a94a462d8634967897ba782f4662bad2683c726207dfe397a1cca5784b2",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_botania_mastery.snbt",
+      "sha256": "b169f7e4230f34330ace98c4d9a534ffa89a6233009225957cd5c9855334ec25",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_combat_bosses.snbt",
+      "sha256": "140cc26e710297684f215e72bb445fe04799fdf3fc43e784595e5ec068d7fc9e",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_create.snbt",
+      "sha256": "6ae337b76b63cd172171f0c8f5c78e38b024f775147d044af02de6356f2fc028",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_homestead.snbt",
+      "sha256": "2a4151a31df3f32b955bcaa684e4982f23cd96299d1f2db66ae242e3bf6b4d77",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_thaum_addons.snbt",
+      "sha256": "b5d6f34ace1992c99afaa637bb5ecf7215da149272ac2bf35e31c8682f470dcb",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/side_witchery_dark.snbt",
+      "sha256": "1f2c870add39e7c826a8b2ff1f71e25a17a2e95fa9cbe208136f2d8b6d6beaa2",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "sha256": "cf57a1f81f5283b514005e65aec1696ed939863112f72f85294678bd4b3dc887",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/incontrol/spawn.json",
+      "sha256": "65f821aec7a96818a59def3e602f7931bf831eefc62706c5da5655601cf4ed8c",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/jei/client/default/jei-client.ini",
+      "sha256": "f2f474b7b6752e29e60007a440d2abeed859df0af430c5510a4098fcdfe49939",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "sha256": "e766b743fd80998849030704f96827b86f8aab0e051c0124982ad2f98fa177d4",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/skinrestorer/config.json",
+      "sha256": "47928c7a15830056bd77544a4380b330b0aeeea6c0f3322d61f6483a9b9da43a",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "config/witchery-common.toml",
+      "sha256": "f031851e0ac9a3600757215c0bd5b81ede5e66a16d4dc8161df5562369b6fc23",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "defaultconfigs/ftbchunks/client-config.snbt",
+      "sha256": "f69f7efa51057e4bdbdd1bccd5cfe5e0b8327bf88c9f1c8652b048499126095e",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/automagy/lang/ru_ru.json",
+      "sha256": "daf48ca146f2098535e0c01e03299cebb617884ecec1e24014063c28eee8edcb",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/forbidden_magic/lang/ru_ru.json",
+      "sha256": "29d6c53225b061cab8e88eed7ca121a406af0e63d5f0fb7087c9fd5a1ed6e6b8",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/arcana_heart.png",
+      "sha256": "6753b97dff44f084e36f5bcdc71dba9437e9214b971ffdef097fdf0f9f2aab5d",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/coven_sigil.png",
+      "sha256": "1a930c2f9a2d455b5e4e4d846bd6899e1b1abcdca7f9879cb69e21906c423b16",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/draconic_catalyst.png",
+      "sha256": "831fa7bae8a93b43abd64d3c082ebb4a42fd2ececb8bdabc156780613ea2876b",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/eldritch_sigil.png",
+      "sha256": "245893e1b77ba0a7dbebd0b30800b595192a89460c30c2b32bdf0f1fda41a5f4",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/primordial_core.png",
+      "sha256": "b366ba2d63a485def833485cfe6e4d58b0c23be63ba073498ea3dd1d8d55a697",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/twilight_catalyst.png",
+      "sha256": "a93f07beb3197f3fa039cfa67d3fb268579b3a281ea4e2f95d8d71ce4f834a63",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumcraft/lang/ru_ru.json",
+      "sha256": "2b4d97781dd87ffc7872d3d090adc777771d6232a39fe5fd1cc4bda8bfe56a4f",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumic_tinkerer/lang/ru_ru.json",
+      "sha256": "64f0278a1b1cb58de2ef876742ebec77d6c8713f84b840114ea6edbe50c490e5",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumicbases/lang/ru_ru.json",
+      "sha256": "b31246a6e3a58ea561899ca71ffd163f52964642931a5a44076bf633403ec008",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumicenergistics/lang/ru_ru.json",
+      "sha256": "f731e9f5693c62e5c8d64e3270a9a9bbce23401be21f5c4ae2f5f063954b74d2",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumicfutures/lang/ru_ru.json",
+      "sha256": "706fd71171f6bee51e5cac5619dd24b3217fedb5cd857d774850ff9e18da2ef6",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/assets/thaumichorizons/lang/ru_ru.json",
+      "sha256": "e14a1174f92a83a9e292e9c1f542dce91e7f07c7a579aa368a7e9eefdd5e7195",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/client_scripts/default_keybinds.js",
+      "sha256": "b330bb55e796af3c30720ae3ff03892f9b5bfd58541d78c2d230a47ad118fd1e",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/client_scripts/jei_astages_sync.js",
+      "sha256": "f4d44976865629670e4b9756b57953cb2c67047016e7d61a523d012b0b8e660b",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/botania/loot_tables/inject/simple_dungeon.json",
+      "sha256": "0d230886f90f17a41503d8e02ba7e556f3a7f5d323e0cc8260981df836f81b77",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/botania/loot_tables/inject/stronghold_corridor.json",
+      "sha256": "9687a4bab61ff1f75ecc68ad72e2b586bca2ca33c48a45bf155c7dccc539b562",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/automagy.json",
+      "sha256": "8b1c136da76632603b44b1afdca39d324773f560dbb72d17435cb42ca8b87a7d",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/forbidden_magic.json",
+      "sha256": "28938aa4cb089760152ffb71c285457c34342c09a34484247b9cd31077c940c4",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumcraft.json",
+      "sha256": "af44b88b95397b30234c8fefdd8930a0abfcdc4e42da0575c2fd3a017e1811a8",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumic_tinkerer.json",
+      "sha256": "f67f038e08757093dbb4238b1738fbb64abae9b530452a7d4c369d4a37e549de",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumicbases.json",
+      "sha256": "53caf75cee8fcf2137c014bd92ecf37b992eaa7c0e878ffe02721f26af8611d2",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumicenergistics.json",
+      "sha256": "937abd057fe847c83c76a29f5a598042b4e4bed178afe61d79c0726a8e92d4ae",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumicfutures.json",
+      "sha256": "7c961d27c57609aa3f89777386b2b08a3da21a9f35986da8560a1e049f461b54",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/data/thaumcraft/research_changes/thaumichorizons.json",
+      "sha256": "64b6f5be8f3c0755bbf01e561fb9effcb1d81f239e73d0f5abb191f382bd2329",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_0.js",
+      "sha256": "229ec8bf5248f748fc38505e7ab502c774186d28d0b1286135509f1e63b45390",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_1.js",
+      "sha256": "8bb391b4ceeb6d0326f6ce8909a464422f08f79f49fc50f768323497b7a2c8b1",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_2.js",
+      "sha256": "895bf2104f19c2705422614b344ee5befa03c0944c008cebe3d5f5f3f7d14925",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_3.js",
+      "sha256": "c304b675c36bf28d59e288943c057b1bf3e988cdf5bd3fd8abd8da5954d7dbac",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_4.js",
+      "sha256": "265be9e121c807a10bd73e73832bc7c1e4c1b07ea1815ba2b7557a40635467ab",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_5.js",
+      "sha256": "67a2b8782381c6af72ae7eaa5a51d7da74759705913444bceae4b2cbbc6b3e7e",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/epoch_6.js",
+      "sha256": "f2fbdd26073c4378f88ef26abeef687561929e4810f4c1b595aac7b0658e7428",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/fixes.js",
+      "sha256": "9dcdbf22b6fb366f51050ffce70597340cad166ffb228801dfb78f00eaf67e59",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/server_scripts/stages.js",
+      "sha256": "b2486fe0b160b555cfbd2eab4c81a6c147cc7b4ce6fe4e827254bf465aeabdc1",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "kubejs/startup_scripts/custom_items.js",
+      "sha256": "682e3d2472e8eac91751ec168a5dd815ed81f762027f4d69dc80c9ddd770b295",
+      "side": "both",
+      "source": "repo"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "sha256": "4a61c33c87a7febe7ce898c51ca233683cd1d9854dd8fb7b0d039c88dec2fca2",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+      "sha256": "f19bf3268669576485124b7a717980f46b6200cde146fa181e794a2df0f9c2da",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
+      "side": "client",
+      "source": "repo"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
+      "side": "client",
+      "source": "repo"
+    }
+  ]
+}

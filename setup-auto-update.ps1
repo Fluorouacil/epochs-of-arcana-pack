@@ -2,15 +2,18 @@
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$PackUrl = "https://raw.githubusercontent.com/Fluorouacil/epochs-of-arcana-pack/main/pack.toml"
-$BootstrapUrl = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
-$LegacyMods = @(
-    "bettercombat-forge-1.9.0+1.20.1.jar",
-    "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
-    "TC4Continuation.ThaumcraftUpdater-1.0.jar"
-)
+$Repo = "Fluorouacil/epochs-of-arcana-pack"
+$PackName = "Epochs of Arcana"
+$UserAgent = "EpochsOfArcanaUpdater/2.0"
 
-Write-Host "=== Настройка автообновления Epochs of Arcana ===" -ForegroundColor Cyan
+Write-Host "=== Настройка автообновления $PackName ===" -ForegroundColor Cyan
+
+$RunningLaunchers = Get-Process -Name "FreesmLauncher", "prismlauncher" -ErrorAction SilentlyContinue
+if ($RunningLaunchers) {
+    Write-Host "[ВНИМАНИЕ] Обнаружен запущенный FreesmLauncher / Prism Launcher!" -ForegroundColor Red
+    Write-Host "Если лаунчер открыт во время записи instance.cfg, он может перезаписать настройки при закрытии." -ForegroundColor Yellow
+    Write-Host "После завершения работы этого скрипта закрой и заново открой лаунчер (или закрой его сейчас и перезапусти setup-auto-update.bat)." -ForegroundColor Yellow
+}
 
 $Here = $PSScriptRoot
 $InstanceDir = $null
@@ -48,43 +51,59 @@ if (Test-Path -LiteralPath $HereCfg) {
 if (-not (Test-Path -LiteralPath $McDir)) {
     New-Item -ItemType Directory -Force -Path $McDir | Out-Null
 }
-$ModsDir = Join-Path $McDir "mods"
-if (-not (Test-Path -LiteralPath $ModsDir)) {
-    New-Item -ItemType Directory -Force -Path $ModsDir | Out-Null
-}
-
 Write-Host "[1/4] Папка Minecraft: $McDir"
 
-# 1. Скачиваем packwiz-installer-bootstrap.jar
-$BootstrapJar = Join-Path $McDir "packwiz-installer-bootstrap.jar"
-$PartJar = "$BootstrapJar.part"
-Remove-Item -LiteralPath $PartJar -Force -ErrorAction SilentlyContinue
-Write-Host "[2/4] Загрузка packwiz-installer-bootstrap.jar..."
-if (Get-Command "curl.exe" -ErrorAction SilentlyContinue) {
-    & curl.exe -fL --retry 3 --retry-delay 2 -A "EpochsOfArcanaUpdater/1.0" -o $PartJar $BootstrapUrl
-    if ($LASTEXITCODE -ne 0) { throw "Не удалось скачать packwiz-installer-bootstrap.jar (код $LASTEXITCODE)" }
-} else {
-    Invoke-WebRequest -Uri $BootstrapUrl -OutFile $PartJar -Headers @{ "User-Agent" = "EpochsOfArcanaUpdater/1.0" } -UseBasicParsing
-}
-Move-Item -LiteralPath $PartJar -Destination $BootstrapJar -Force
-
-# 2. Удаляем устаревшие моды (до перехода на packwiz)
-foreach ($oldMod in $LegacyMods) {
-    $oldPath = Join-Path $ModsDir $oldMod
-    if (Test-Path -LiteralPath $oldPath) {
-        Remove-Item -LiteralPath $oldPath -Force
-        Write-Host "  [DEL] Удалён устаревший мод: $oldMod" -ForegroundColor Yellow
+# 1. Устанавливаем актуальный sync-pack.ps1 (без зависимости от системной Java!)
+$SyncScript = Join-Path $McDir "sync-pack.ps1"
+$SyncPart = "$SyncScript.part"
+Remove-Item -LiteralPath $SyncPart -Force -ErrorAction SilentlyContinue
+Write-Host "[2/4] Загрузка sync-pack.ps1..."
+$Ref = "main"
+$CacheBust = "?t=$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())"
+try {
+    if (Get-Command "curl.exe" -ErrorAction SilentlyContinue) {
+        $tmpCommit = [System.IO.Path]::GetTempFileName()
+        try {
+            $prev = $ErrorActionPreference
+            $ErrorActionPreference = "Continue"
+            & curl.exe -fsSL --max-time 15 -A $UserAgent -o $tmpCommit "https://api.github.com/repos/$Repo/commits/main" 2>$null
+            $rc = $LASTEXITCODE
+            $ErrorActionPreference = $prev
+            if ($rc -eq 0) {
+                $cJson = [System.IO.File]::ReadAllText($tmpCommit, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+                if ($cJson.sha -match '^[0-9a-f]{40}$') { $Ref = $cJson.sha; $CacheBust = "" }
+            }
+        } finally {
+            Remove-Item -LiteralPath $tmpCommit -Force -ErrorAction SilentlyContinue
+        }
     }
-}
-foreach ($oldArtifact in @("config\thaumcraftupdater.toml", ".thaumcraftupdater")) {
-    $oldArtifactPath = Join-Path $McDir $oldArtifact
-    if (Test-Path -LiteralPath $oldArtifactPath) {
-        Remove-Item -LiteralPath $oldArtifactPath -Recurse -Force
-        Write-Host "  [DEL] Удалён артефакт ThaumcraftUpdater: $oldArtifact" -ForegroundColor Yellow
+} catch {}
+
+$SyncUrl = "https://raw.githubusercontent.com/$Repo/$Ref/sync-pack.ps1$CacheBust"
+$DownloadedSync = $false
+try {
+    if (Get-Command "curl.exe" -ErrorAction SilentlyContinue) {
+        $prev = $ErrorActionPreference
+        $ErrorActionPreference = "Continue"
+        & curl.exe -fsSL --retry 3 --retry-delay 2 --max-time 30 -A $UserAgent -o $SyncPart $SyncUrl
+        $rc = $LASTEXITCODE
+        $ErrorActionPreference = $prev
+        if ($rc -eq 0 -and (Test-Path -LiteralPath $SyncPart)) { $DownloadedSync = $true }
+    } else {
+        Invoke-WebRequest -Uri $SyncUrl -OutFile $SyncPart -Headers @{ "User-Agent" = $UserAgent } -UseBasicParsing
+        if (Test-Path -LiteralPath $SyncPart) { $DownloadedSync = $true }
     }
+} catch {}
+
+if ($DownloadedSync) {
+    Move-Item -LiteralPath $SyncPart -Destination $SyncScript -Force
+} elseif (Test-Path -LiteralPath (Join-Path $Here "sync-pack.ps1")) {
+    Copy-Item -LiteralPath (Join-Path $Here "sync-pack.ps1") -Destination $SyncScript -Force
+} elseif (-not (Test-Path -LiteralPath $SyncScript)) {
+    throw "Не удалось скачать sync-pack.ps1 с GitHub и локальная копия не найдена."
 }
 
-# 3. Прописываем PreLaunchCommand в instance.cfg (FreesmLauncher / Prism Launcher)
+# 2. Прописываем PreLaunchCommand в instance.cfg (работает при каждом запуске игры без Java в PATH!)
 if ($InstanceCfg) {
     Write-Host "[3/4] Настройка $InstanceCfg..."
     $BakPath = "$InstanceCfg.bak"
@@ -92,7 +111,7 @@ if ($InstanceCfg) {
         Copy-Item -LiteralPath $InstanceCfg -Destination $BakPath -Force
     }
 
-    $PreLaunchValue = '"$INST_JAVA" -jar packwiz-installer-bootstrap.jar ' + $PackUrl
+    $PreLaunchValue = 'powershell.exe -NoProfile -ExecutionPolicy Bypass -File "sync-pack.ps1" -Side client'
     $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
     $Lines = [System.Collections.Generic.List[string]]::new()
     foreach ($line in [System.IO.File]::ReadAllLines($InstanceCfg, [System.Text.Encoding]::UTF8)) {
@@ -116,26 +135,20 @@ if ($InstanceCfg) {
     [System.IO.File]::WriteAllLines($InstanceCfg, $Lines.ToArray(), $Utf8NoBom)
     Write-Host "  [OK] PreLaunchCommand записан в instance.cfg" -ForegroundColor Green
 } else {
-    Write-Host "[3/4] Файл instance.cfg не найден — настройка лаунчера пропущена (синхронизирую только файлы)." -ForegroundColor Yellow
+    Write-Host "[3/4] Файл instance.cfg не найден — настройка лаунчера пропущена (выполню прямую синхронизацию файлов)." -ForegroundColor Yellow
 }
 
-# 4. Первичная синхронизация, если в системе доступна Java
-$JavaCmd = Get-Command "java" -ErrorAction SilentlyContinue
-if ($JavaCmd) {
-    Write-Host "[4/4] Первичная синхронизация сборки..." -ForegroundColor Cyan
-    Push-Location -LiteralPath $McDir
-    try {
-        & $JavaCmd.Source -jar $BootstrapJar -g $PackUrl
-        if ($LASTEXITCODE -ne 0) {
-            throw "packwiz-installer-bootstrap.jar завершился с кодом $LASTEXITCODE"
-        }
-    } finally {
-        Pop-Location
-    }
-    Write-Host "[OK] Сборка синхронизирована!" -ForegroundColor Green
-} else {
-    Write-Host "[4/4] Системная java не найдена в PATH — первичная синхронизация выполнится автоматически при первом запуске игры в лаунчере." -ForegroundColor Yellow
+# 3. Немедленная синхронизация всех модов, конфигов, квестов и kubejs (включая перевод Таумономикона!)
+Write-Host "[4/4] Полная синхронизация сборки (mods, config, kubejs, shaderpacks)..." -ForegroundColor Cyan
+$prev = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+& powershell.exe -NoProfile -ExecutionPolicy Bypass -File $SyncScript -Side client -TargetDir $McDir -NoSelfUpdate -StrictOffline
+$syncRc = $LASTEXITCODE
+$ErrorActionPreference = $prev
+if ($syncRc -ne 0) {
+    throw "sync-pack.ps1 завершился с кодом $syncRc"
 }
 
 Write-Host ""
-Write-Host "Готово! Если FreesmLauncher / Prism Launcher сейчас открыт — ПОЛНОСТЬЮ ЗАКРОЙ и открой его заново, чтобы подхватился instance.cfg, затем просто жми Играть." -ForegroundColor Green
+Write-Host "Готово! Все файлы (включая kubejs перевод Таумономикона и квесты) обновлены!" -ForegroundColor Green
+Write-Host "Если FreesmLauncher / Prism Launcher сейчас открыт — ПОЛНОСТЬЮ ЗАКРОЙ и открой его заново, чтобы подхватился instance.cfg." -ForegroundColor Yellow

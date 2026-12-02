@@ -358,6 +358,472 @@
         }
       ]
     }
+    {
+      id: "6E8E9A42E813AA4C"
+      title: "Пояс Странника и Магнит"
+      subtitle: "Эпоха 0: Безделушки передвижения"
+      icon: "botania:travel_belt"
+      x: -6.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "2B04045F6208CCCE"
+      ]
+      description: [
+        "&7&oЛёгкость ветра ложится на плечи того, кто носит рунические пояса и облачные амулеты на тропах живой маны.&r"
+        ""
+        "&6Гайд:&r Скрафти &eКушак странника (Sojourner's Sash)&r для быстрого бега и автоподъёма на блоки, &eКольцо магнетизма&r и &eАмулет облака&r для двойного прыжка!"
+      ]
+      tasks: [
+        {
+          id: "58CCE71F6BB89EE5"
+          type: "item"
+          item: "botania:travel_belt"
+        }
+        {
+          id: "10F1F7A39BC4D897"
+          type: "item"
+          item: "botania:magnet_ring"
+        }
+        {
+          id: "319716152533D972"
+          type: "item"
+          item: "botania:cloud_pendant"
+        }
+      ]
+      rewards: [
+        {
+          id: "42337BA7C71A76E4"
+          type: "xp"
+          xp: 115
+        }
+      ]
+    }
+    {
+      id: "1287E51E83F1BFA8"
+      title: "Алхимический Катализатор"
+      subtitle: "Эпоха 0: Трансмутации в Бассейне маны"
+      icon: "botania:alchemy_catalyst"
+      x: -4.0d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "14294BC22AC8437D"
+      ]
+      description: [
+        "&7&oПод каменным бассейном просыпается сердце алхимии, превращая один ресурс в другой силой чистого света.&r"
+        ""
+        "&6Гайд:&r Поставь &eАлхимический катализатор&r прямо под Бассейн маны, чтобы превращать светокамень, незерак, слайм и саженцы друг в друга, а также скрафти светящееся &eСтекло маны&r."
+      ]
+      tasks: [
+        {
+          id: "6115AF683778BE70"
+          type: "item"
+          item: "botania:alchemy_catalyst"
+        }
+        {
+          id: "76D42DA91A91E02A"
+          type: "item"
+          item: "botania:mana_glass"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "3551BB95ACCA0753"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "72EDAB5FE1118D54"
+      title: "Линзы Распространителя"
+      subtitle: "Эпоха 0: Ускорение и фокусировка луча маны"
+      icon: "botania:lens_speed"
+      x: -2.0d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "14294BC22AC8437D"
+      ]
+      description: [
+        "&7&oХрустальная оправа направляет луч маны быстрее и дальше, превращая мирный свет бассейна в точный инструмент.&r"
+        ""
+        "&6Гайд:&r Сделай &eОбычную линзу маны&r и улучши её до &eЛинзы скорости&r и &eЛинзы эффективности&r — надень на Распространитель маны (ПКМ), чтобы передавать ману без потерь на дальние расстояния."
+      ]
+      tasks: [
+        {
+          id: "72622E1A4866A6B7"
+          type: "item"
+          item: "botania:lens_normal"
+        }
+        {
+          id: "38E75A0B3CF9608C"
+          type: "item"
+          item: "botania:lens_speed"
+        }
+        {
+          id: "2E120F8F619CFD01"
+          type: "item"
+          item: "botania:lens_efficiency"
+        }
+      ]
+      rewards: [
+        {
+          id: "5E3E3413556D9C19"
+          type: "xp"
+          xp: 115
+        }
+      ]
+    }
+    {
+      id: "3730B5CCF46C10BE"
+      title: "Сумка Цветовода и Рог"
+      subtitle: "Эпоха 0: Сбор и разведение мистических цветов"
+      icon: "botania:flower_bag"
+      x: -4.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "11B73DB860E38606"
+      ]
+      description: [
+        "&7&oШестнадцать оттенков флоры больше не забивают походные карманы: цветочная сумка сама бережёт каждый лепесток.&r"
+        ""
+        "&6Гайд:&r Сшей &eЦветочный мешочек (Flower Pouch)&r, заготовь &eЦветочное удобрение&r для быстрого выращивания нужных оттенков и дуй в &eРог Дикой Природы&r для мгновенного сбора цветов и травы вокруг!"
+      ]
+      tasks: [
+        {
+          id: "747495C17A84959C"
+          type: "item"
+          item: "botania:flower_bag"
+        }
+        {
+          id: "597DA1426148D5F2"
+          type: "item"
+          item: "botania:fertilizer"
+          count: 8L
+        }
+        {
+          id: "398521808B3D3BBA"
+          type: "item"
+          item: "botania:horn_grass"
+        }
+      ]
+      rewards: [
+        {
+          id: "742B6548E177DCC5"
+          type: "xp"
+          xp: 95
+        }
+      ]
+    }
+    {
+      id: "1A2ACB77CA199844"
+      title: "Пожиратель Листвы и Слизи"
+      subtitle: "Эпоха 2: Munchdew, Narslimmus и батарея Пламени Края"
+      icon: "botania:munchdew"
+      x: -1.5d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "2D6CC0ADDF1D6047"
+      ]
+      description: [
+        "&7&oЖивые сады и подземные чанки слизи способны питать алтари круглосуточно, если доверить жатву голодным бутонам.&r"
+        ""
+        "&6Гайд:&r Поставь &eMunchdew&r рядом с фермой деревьев (поедает листву ради маны), &eNarslimmus&r в слизневом чанке и расширь поле &eПламени Края&r."
+      ]
+      tasks: [
+        {
+          id: "7D0DF0E11693C257"
+          type: "item"
+          item: "botania:munchdew"
+        }
+        {
+          id: "206BC7689437A14C"
+          type: "item"
+          item: "botania:narslimmus"
+        }
+        {
+          id: "6C1A62CEB57AEFD3"
+          type: "item"
+          item: "botania:endoflame"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "2B5B50A416A78708"
+          type: "xp"
+          xp: 260
+        }
+      ]
+    }
+    {
+      id: "6E77295B99F536E3"
+      title: "Старшие Руны и Осень-Зима"
+      subtitle: "Эпоха 2: Подготовка к эндгейм-рецептам Botania"
+      icon: "botania:rune_pride"
+      x: -1.5d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "2D6CC0ADDF1D6047"
+      ]
+      description: [
+        "&7&oОсень несёт увядание, зима сковывает воды, а высшие руны грехов и маны замыкают тайный алфавит алтаря.&r"
+        ""
+        "&6Гайд:&r Выкуй на Руническом алтаре &eРуну Осени&r, &eРуну Зимы&r, &eРуну Маны&r и одну из старших рун греха — &eРуну Гордыни&r (понадобятся для топовых цветов и реликвий)."
+      ]
+      tasks: [
+        {
+          id: "7A3E90581AA4B3C1"
+          type: "item"
+          item: "botania:rune_autumn"
+        }
+        {
+          id: "15531772189BD1BF"
+          type: "item"
+          item: "botania:rune_winter"
+        }
+        {
+          id: "10282E25B761A0D1"
+          type: "item"
+          item: "botania:rune_mana"
+        }
+        {
+          id: "25B4F387D2458782"
+          type: "item"
+          item: "botania:rune_pride"
+        }
+      ]
+      rewards: [
+        {
+          id: "2DA600D214B0522A"
+          type: "xp"
+          xp: 290
+        }
+      ]
+    }
+    {
+      id: "4E09A651F8B487E7"
+      title: "Ботаническая Варочная Стойка"
+      subtitle: "Эпоха 2: Многоразовые флаконы и благовония"
+      icon: "botania:brewery"
+      x: 0.5d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "633C2030D98D1FA5"
+      ]
+      description: [
+        "&7&oТравяные отвары Botania не требуют огненного порошка: мана вливается прямо в хрустальные фиалы и тлеющие палочки.&r"
+        ""
+        "&6Гайд:&r Поставь &eБотаническую варочную стойку&r, подай ману от Распространителя и вари многопорционные &eФлаконы (Vial)&r или длительные &eПалочки благовоний&r для всей базы!"
+      ]
+      tasks: [
+        {
+          id: "5EE0B463A3FFF953"
+          type: "item"
+          item: "botania:brewery"
+        }
+        {
+          id: "5A053204B2BB3DE1"
+          type: "item"
+          item: "botania:vial"
+          count: 4L
+        }
+        {
+          id: "269443B83575AB96"
+          type: "item"
+          item: "botania:incense_stick"
+        }
+      ]
+      rewards: [
+        {
+          id: "116DE32928348473"
+          type: "xp"
+          xp: 270
+        }
+      ]
+    }
+    {
+      id: "298E986EB4AE3BD4"
+      title: "Жезлы Стихий"
+      subtitle: "Эпоха 2: Управление землёй, водой и ветром за ману"
+      icon: "botania:tornado_rod"
+      x: 0.5d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "4588309C922E0A6D"
+      ]
+      description: [
+        "&7&oСжимая силу маны из носимого кольца, друид поднимает стены земли, гасит лаву океанами и взлетает на вихрях бури.&r"
+        ""
+        "&6Гайд:&r Скрафти три классических жезла Botania: &eЖезл Земель&r (ставит блоки земли за ману), &eЖезл Морей&r (бесконечная вода) и &eЖезл Небес&r (высокий прыжок без урона от падения)!"
+      ]
+      tasks: [
+        {
+          id: "63E3AAC41444843D"
+          type: "item"
+          item: "botania:dirt_rod"
+        }
+        {
+          id: "583008601E64E855"
+          type: "item"
+          item: "botania:tornado_rod"
+        }
+        {
+          id: "38084160E573529D"
+          type: "item"
+          item: "botania:water_rod"
+        }
+      ]
+      rewards: [
+        {
+          id: "54D30493F17C7E49"
+          type: "xp"
+          xp: 280
+        }
+      ]
+    }
+    {
+      id: "67A8EE28B16937AA"
+      title: "Искры Маны и Дополнения"
+      subtitle: "Эпоха 4: Балансировка десятков бассейнов"
+      icon: "botania:spark_upgrade_dominant"
+      x: 3.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "1EC473C4E3DA183E"
+      ]
+      description: [
+        "&7&oКогда бассейнов маны становятся десятки, искры над водой сплетаются в мгновенный мост передачи потоков.&r"
+        ""
+        "&6Гайд:&r Размести &eИскры (Spark)&r над бассейнами и Плитой агломерации, а для направления потока используй эльфийские улучшения: &eДоминантное&r (стягивает ману в бассейн), &eРецессивное&r (отдаёт) и &eРассеивающее&r (заряжает игрока)."
+      ]
+      tasks: [
+        {
+          id: "1BB36018E599AECA"
+          type: "item"
+          item: "botania:spark"
+          count: 4L
+        }
+        {
+          id: "14D894E126900A13"
+          type: "item"
+          item: "botania:spark_upgrade_dominant"
+        }
+        {
+          id: "556330DD0CBCEA83"
+          type: "item"
+          item: "botania:spark_upgrade_recessive"
+        }
+        {
+          id: "61EC2136C4811C8E"
+          type: "item"
+          item: "botania:spark_upgrade_dispersive"
+        }
+      ]
+      rewards: [
+        {
+          id: "373CA0B2A6BC45DC"
+          type: "xp"
+          xp: 560
+        }
+      ]
+    }
+    {
+      id: "5F6F8328E7A693C0"
+      title: "Эльфийское Снаряжение"
+      subtitle: "Эпоха 4: Броня Элементия и Эльфийский распространитель"
+      icon: "botania:elementium_chestplate"
+      x: 7.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "57CB5F59FBC7769B"
+      ]
+      description: [
+        "&7&oКольчуга из металла Альфхейма зовёт на помощь духовных пикси при каждом ударе, а эльфийские линзы несут ману вдвое быстрее.&r"
+        ""
+        "&6Гайд:&r Выкуй &eШлем&r, &eНагрудник&r и &eКирку из элементия&r (чинится маной и призывает пикси) и обнови фермы маны на &eЭльфийские распространители&r."
+      ]
+      tasks: [
+        {
+          id: "221E6717F4C90CE2"
+          type: "item"
+          item: "botania:elementium_helmet"
+        }
+        {
+          id: "226493E7930C2E3C"
+          type: "item"
+          item: "botania:elementium_chestplate"
+        }
+        {
+          id: "7183D9360E57A406"
+          type: "item"
+          item: "botania:elementium_pickaxe"
+        }
+        {
+          id: "230309C52C475FCB"
+          type: "item"
+          item: "botania:elven_spreader"
+        }
+      ]
+      rewards: [
+        {
+          id: "7BFACED7139D5323"
+          type: "xp"
+          xp: 650
+        }
+      ]
+    }
+    {
+      id: "2555C5FBA169389B"
+      title: "Кольца Богов и Плод Грисайи"
+      subtitle: "Эпоха 4: Реликвии Костей Судьбы"
+      icon: "botania:infinite_fruit"
+      x: 7.0d
+      y: 1.8d
+      optional: true
+      dependencies: [
+        "735C520B519E6FF6"
+      ]
+      description: [
+        "&7&oПомимо щита Одина, Кости Судьбы даруют силу громовержца, иллюзиониста и плод вечного изобилия из древних мифов.&r"
+        ""
+        "&6Гайд:&r Собери оставшиеся ключевые реликвии с &dГайи II&r: &eКольцо Тора&r (усиливает Землекрушитель), &eКольцо Локи&r (зеркалит строительство) и &eПлод Грисайи&r (бесконечная еда за ману)!"
+      ]
+      tasks: [
+        {
+          id: "2B29B8D100508B97"
+          type: "item"
+          item: "botania:thor_ring"
+        }
+        {
+          id: "12F7189C6D4126F2"
+          type: "item"
+          item: "botania:loki_ring"
+        }
+        {
+          id: "72D1CA03267EB8CD"
+          type: "item"
+          item: "botania:infinite_fruit"
+        }
+      ]
+      rewards: [
+        {
+          id: "419C2C4DE83A05AC"
+          type: "xp"
+          xp: 950
+        }
+      ]
+    }
   ]
   quest_links: []
 }

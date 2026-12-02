@@ -261,6 +261,406 @@
         }
       ]
     }
+    {
+      id: "10F083C77D958A89"
+      title: "Куклы Защиты Стихий и Брони"
+      subtitle: "Эпоха 3: Защитные обереги Witchery"
+      icon: "witchery:flame_protection_poppet"
+      x: -6.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "400C311C21E74D1C"
+      ]
+      description: [
+        "&7&oСвязанная с каплей крови кукла принимает на себя жар огня, хватку волн и трещины на драгоценных латах ведьмака.&r"
+        ""
+        "&6Гайд:&r Привяжи к себе набором Таглок &eКуклу защиты от огня&r, &eВоды&r, &eБрони&r и &eИнструментов&r — пока они лежат в инвентаре или на полке, они спасают от стихий и поломки вещей."
+      ]
+      tasks: [
+        {
+          id: "141AD7FA2C726007"
+          type: "item"
+          item: "witchery:flame_protection_poppet"
+        }
+        {
+          id: "25B129624E11A92F"
+          type: "item"
+          item: "witchery:water_protection_poppet"
+        }
+        {
+          id: "36DC05A292D1AB8D"
+          type: "item"
+          item: "witchery:armor_protection_poppet"
+        }
+        {
+          id: "2FC552BA3EE23247"
+          type: "item"
+          item: "witchery:tool_protection_poppet"
+        }
+      ]
+      rewards: [
+        {
+          id: "537127CE9CD6E186"
+          type: "xp"
+          xp: 460
+        }
+      ]
+    }
+    {
+      id: "12BFD6569B9EE404"
+      title: "Полка Кукол и Вуду"
+      subtitle: "Эпоха 3: Дистанционная защита и проклятия"
+      icon: "witchery:poppet_shelf"
+      x: -6.0d
+      y: -4.0d
+      optional: true
+      dependencies: [
+        "10F083C77D958A89"
+      ]
+      description: [
+        "&7&oРезная полка в глубине убежища держит обереги наготове сквозь сотни вёрст, а игла в восковой кукле достанет любого врага.&r"
+        ""
+        "&6Гайд:&r Поставь &eПолку кукол (Poppet Shelf)&r в прогруженном чанке базы, чтобы куклы работали не занимая инвентарь, и изучи создание &eКуклы Вуду&r вместе с &eКуклой защиты от Вуду&r!"
+      ]
+      tasks: [
+        {
+          id: "2336DCB40D62EAA6"
+          type: "item"
+          item: "witchery:poppet_shelf"
+        }
+        {
+          id: "730034CE5EABBBC7"
+          type: "item"
+          item: "witchery:voodoo_poppet"
+        }
+        {
+          id: "437483FD7D6E3DCB"
+          type: "item"
+          item: "witchery:voodoo_protection_poppet"
+        }
+      ]
+      rewards: [
+        {
+          id: "6DB9D4BEC732A611"
+          type: "xp"
+          xp: 500
+        }
+      ]
+    }
+    {
+      id: "6916A8491CF405CF"
+      title: "Сумка Зелий и Настои"
+      subtitle: "Эпоха 3: Магия котла на поясе"
+      icon: "witchery:brew_bag"
+      x: -6.0d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "400C311C21E74D1C"
+      ]
+      description: [
+        "&7&oШёлковый поясной мешочек ведьмы хранит десятки склянок с живым духом, роем летучих мышей и сонными парами.&r"
+        ""
+        "&6Гайд:&r Сшей &eСумку для зелий (Brew Bag)&r (позволяет выбирать зелья быстрым колесом) и свари в котле Witchery &eСтруящийся дух&r и &eНастой летучих мышей&r."
+      ]
+      tasks: [
+        {
+          id: "53E2E4DD43451532"
+          type: "item"
+          item: "witchery:brew_bag"
+        }
+        {
+          id: "23CA9D8A0F17A5BA"
+          type: "item"
+          item: "witchery:brew_flowing_spirit"
+        }
+        {
+          id: "123C3D2B16026C3A"
+          type: "item"
+          item: "witchery:brew_bats"
+        }
+      ]
+      rewards: [
+        {
+          id: "290A918831C43F03"
+          type: "xp"
+          xp: 470
+        }
+      ]
+    }
+    {
+      id: "65EC8B6BCAE847FE"
+      title: "Хлопок Снов и Полые Слёзы"
+      subtitle: "Эпоха 3: Добыча из Мира Снов"
+      icon: "witchery:wispy_cotton"
+      x: -6.0d
+      y: 4.0d
+      optional: true
+      dependencies: [
+        "6916A8491CF405CF"
+      ]
+      description: [
+        "&7&oТот, кто усмирил кошмары в сонном измерении, уносит оттуда призрачный хлопок и слёзы для высших ритуалов круга.&r"
+        ""
+        "&6Гайд:&r Собери в Spirit World по 4 куста &eТревожного хлопка (Disturbed Cotton)&r и чистого &eВоздушного хлопка (Wispy Cotton)&r, а для выхода из сна возьми с собой &eНастой полых слёз&r."
+      ]
+      tasks: [
+        {
+          id: "23D008D36EE63E14"
+          type: "item"
+          item: "witchery:disturbed_cotton"
+          count: 4L
+        }
+        {
+          id: "14104B66AB296E92"
+          type: "item"
+          item: "witchery:wispy_cotton"
+          count: 4L
+        }
+        {
+          id: "35DEF54A063D672D"
+          type: "item"
+          item: "witchery:brew_hollow_tears"
+        }
+      ]
+      rewards: [
+        {
+          id: "21C2B7CAA2AD3DC2"
+          type: "xp"
+          xp: 510
+        }
+      ]
+    }
+    {
+      id: "1B2A1F4894D1FD02"
+      title: "Алхимия Парения и Глубин"
+      subtitle: "Эпоха 3: Особые котловые отвары"
+      icon: "witchery:brew_soaring"
+      x: -4.0d
+      y: 4.0d
+      optional: true
+      dependencies: [
+        "65EC8B6BCAE847FE"
+      ]
+      description: [
+        "&7&oОтвары древнего котла поднимают путника на крыльях ветра, открывают бездны океана и наполняют пустые русла живой водой.&r"
+        ""
+        "&6Гайд:&r Свари три фирменных ведьминских отвара: &eНастой парения (Brew of Soaring)&r, &eНастой глубин (Brew of Depths)&r и &eНастой бесконечной воды&r!"
+      ]
+      tasks: [
+        {
+          id: "73C8DC1E89A82552"
+          type: "item"
+          item: "witchery:brew_soaring"
+        }
+        {
+          id: "4B4EB7EB54D59D1B"
+          type: "item"
+          item: "witchery:brew_depths"
+        }
+        {
+          id: "4D5BB5291DFD9404"
+          type: "item"
+          item: "witchery:brew_endless_water"
+        }
+      ]
+      rewards: [
+        {
+          id: "3328AAA6DC220671"
+          type: "xp"
+          xp: 520
+        }
+      ]
+    }
+    {
+      id: "52400681286E2CCB"
+      title: "Камень Провидца и Путевые Камни"
+      subtitle: "Эпоха 3: Связь с шабашем и координаты"
+      icon: "witchery:seer_stone"
+      x: -4.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "3CC16F2CD01F25A0"
+      ]
+      description: [
+        "&7&oХрустальный осколок открывает голоса ведьм шабаша на расстоянии, а связанные путевые камни переносят заклятия в любую точку мира.&r"
+        ""
+        "&6Гайд:&r Создай &eКамень провидца (Seer Stone)&r для проверки количества ведьм твоего шабаша и привяжи пару &eПутевых камней Witchery (Waystone Bound)&r к нужным точкам для ритуалов телепортации."
+      ]
+      tasks: [
+        {
+          id: "72CF7E8EAA722E5F"
+          type: "item"
+          item: "witchery:seer_stone"
+        }
+        {
+          id: "4C6E6910F60E43CC"
+          type: "item"
+          item: "witchery:waystone_bound"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "630746601E61131A"
+          type: "xp"
+          xp: 490
+        }
+      ]
+    }
+    {
+      id: "24655EBEA132BC44"
+      title: "Пояса Коры и Жаровня Духов"
+      subtitle: "Эпоха 3: Природная броня и вызов духов"
+      icon: "witchery:brazier"
+      x: -4.0d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "3CC16F2CD01F25A0"
+      ]
+      description: [
+        "&7&oЖивая кора энта отрастает прямо на поясе чародея, а в чаше жаровни тлеют благовония, призывающие тени предков.&r"
+        ""
+        "&6Гайд:&r Одержи победу над Энтом или скрафти &eПояс коры (Bark Belt)&r и &eКусачий пояс (Biting Belt)&r (щит из деревянных чешуек), а также поставь &eЖаровню (Brazier)&r для призыва призраков и некромантии."
+      ]
+      tasks: [
+        {
+          id: "19A5A4C69626B903"
+          type: "item"
+          item: "witchery:bark_belt"
+        }
+        {
+          id: "55ECDB5601B5C425"
+          type: "item"
+          item: "witchery:biting_belt"
+        }
+        {
+          id: "63B116D5D04CF8CD"
+          type: "item"
+          item: "witchery:brazier"
+        }
+      ]
+      rewards: [
+        {
+          id: "33DBF1E8A68213EF"
+          type: "xp"
+          xp: 530
+        }
+      ]
+    }
+    {
+      id: "7ADFB3C3B164BCA8"
+      title: "Облачение Некроманта"
+      subtitle: "Эпоха 3: Повелитель нежити Witchery"
+      icon: "witchery:necromancers_robes"
+      x: -2.0d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "2F1820E2F5AFC07E"
+      ]
+      description: [
+        "&7&oСотканная в полумраке ритуальных кругов мантия внушает благоговейный трепет мертвецам, а манящий череп зовёт духов на службу.&r"
+        ""
+        "&6Гайд:&r Создай &eМантию некроманта (Necromancer's Robes)&r (нежить перестаёт атаковать, а поднятые мертвецы служат тебе) и &eМанящий череп (Alluring Skull)&r для тёмных ритуалов!"
+      ]
+      tasks: [
+        {
+          id: "7C0D52285F609325"
+          type: "item"
+          item: "witchery:necromancers_robes"
+        }
+        {
+          id: "321E9AAA9C2D7FD3"
+          type: "item"
+          item: "witchery:alluring_skull"
+        }
+      ]
+      rewards: [
+        {
+          id: "20CD8CAFDFCA071C"
+          type: "xp"
+          xp: 660
+        }
+      ]
+    }
+    {
+      id: "6F46F379396D9694"
+      title: "Повелители Хобгоблинов"
+      subtitle: "Эпоха 3: Боссы Mog и Gulg"
+      icon: "witchery:koboldite_ingot"
+      x: -2.0d
+      y: 3.8d
+      optional: true
+      dependencies: [
+        "34CA8967CDBF5CC5"
+      ]
+      description: [
+        "&7&oБлизнецы-покровители подземного народца охраняют жилы кобольдита: один бьёт громовым молотом, другой сбивает камнепадом.&r"
+        ""
+        "&6Гайд:&r Призови на ритуальном круге двух духов хобгоблинов — &cMog&r и &cGulg&r (их проще побеждать парой, держа их рядом или отводя атаки от напарников). За победу получишь щедрый запас кобольдита!"
+      ]
+      tasks: [
+        {
+          id: "2574856E3F5B7A86"
+          type: "kill"
+          entity: "witchery:goblin_mog"
+          value: 1L
+        }
+        {
+          id: "1BC7C9930FDBAD51"
+          type: "kill"
+          entity: "witchery:goblin_gulg"
+          value: 1L
+        }
+      ]
+      rewards: [
+        {
+          id: "5F61AAD3EBFEF200"
+          type: "xp"
+          xp: 680
+        }
+      ]
+    }
+    {
+      id: "1E3E4A54A6899120"
+      title: "Копьё Охотника и Вампирическая Кукла"
+      subtitle: "Эпоха 3: Трофей Рогатого Охотника"
+      icon: "witchery:huntsmans_spear"
+      x: 0.5d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "444B5492229A586D"
+      ]
+      description: [
+        "&7&oТрофейное копьё Лесного Охотника пронзает дичь с невероятной силой, а вампирическая кукла перенаправляет раны врагам.&r"
+        ""
+        "&6Гайд:&r Сразись с Рогатым Охотником ради его легендарного &eКопья Охотника (Huntsman's Spear)&r (призывает духовных волков при ударе!) и сшей &eВампирическую куклу&r для передачи урона."
+      ]
+      tasks: [
+        {
+          id: "7CDB73B50C8BFA40"
+          type: "item"
+          item: "witchery:huntsmans_spear"
+        }
+        {
+          id: "2DD0A0DBE2CF0B84"
+          type: "item"
+          item: "witchery:vampiric_poppet"
+        }
+      ]
+      rewards: [
+        {
+          id: "6B36DAAEF2571BF6"
+          type: "xp"
+          xp: 740
+        }
+      ]
+    }
   ]
   quest_links: []
 }

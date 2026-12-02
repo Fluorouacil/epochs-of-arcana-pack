@@ -472,6 +472,431 @@
         }
       ]
     }
+    {
+      id: "32A0FA8ABDF91537"
+      title: "Шины Импорта, Экспорта и Хранения"
+      subtitle: "Эпоха 5: Интеграция сундуков и ферм в МЭ-сеть"
+      icon: "ae2:export_bus"
+      x: -2.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "22671F554DCFEE3F"
+      ]
+      description: [
+        "&7&oКристаллические шины вплетают каждый сундук, печь и ферму Create в единый цифровой кровоток базы.&r"
+        ""
+        "&6Гайд:&r Поставь &eШины импорта&r (забирают лут в сеть), &eШины экспорта&r (подают ресурсы в механизмы) и &eШину хранения (Storage Bus)&r на внешний контроллер сундуков или ящик — его содержимое сразу появится в терминале!"
+      ]
+      tasks: [
+        {
+          id: "7F1F9007A25DE8AF"
+          type: "item"
+          item: "ae2:import_bus"
+          count: 2L
+        }
+        {
+          id: "5C8170AA50D2D3BD"
+          type: "item"
+          item: "ae2:export_bus"
+          count: 2L
+        }
+        {
+          id: "57CDF51FCD664DE3"
+          type: "item"
+          item: "ae2:storage_bus"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "48E199E585E955DA"
+          type: "xp"
+          xp: 780
+        }
+      ]
+    }
+    {
+      id: "4BF50E1112E2C530"
+      title: "Плотные Кабели и Туннели P2P"
+      subtitle: "Эпоха 5: 32 канала на одной жиле"
+      icon: "ae2:fluix_smart_dense_cable"
+      x: -2.0d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "22671F554DCFEE3F"
+      ]
+      description: [
+        "&7&oКогда простые каналы исчерпаны, плотные жгуты и квантовые туннели сжимают десятки линий связи в один тонкий луч.&r"
+        ""
+        "&6Гайд:&r Протяни от граней контроллера &eПлотные умные кабели (32 канала)&r и связывай удалённые цеха через пару &eME P2P Tunnel&r с помощью &eКарты памяти (Memory Card)&r."
+      ]
+      tasks: [
+        {
+          id: "65649FC499618253"
+          type: "item"
+          item: "ae2:fluix_smart_dense_cable"
+          count: 16L
+        }
+        {
+          id: "2ED1931697F68A51"
+          type: "item"
+          item: "ae2:me_p2p_tunnel"
+          count: 2L
+        }
+        {
+          id: "29C3EAE89B351B2C"
+          type: "item"
+          item: "ae2:memory_card"
+        }
+      ]
+      rewards: [
+        {
+          id: "585BE6081400F9E3"
+          type: "xp"
+          xp: 820
+        }
+      ]
+    }
+    {
+      id: "23217F0005154547"
+      title: "Карты Ускорения и Ёмкости"
+      subtitle: "Эпоха 5: Разгон шин и сборщиков"
+      icon: "ae2:speed_card"
+      x: -0.8d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "79FABDF008C74D18"
+      ]
+      description: [
+        "&7&oТонкие кристальные платы в гнезде шины или сборщика разгоняют поток операций до мгновенных значений.&r"
+        ""
+        "&6Гайд:&r Скрафти &eКарты ускорения&r (ускоряют высекатели, шины и молекулярные сборщики), &eКарты ёмкости&r (расширяют фильтры шин) и &eКарты нечёткого сравнения (Fuzzy Card)&r для предметов с прочностью."
+      ]
+      tasks: [
+        {
+          id: "715577929F29D944"
+          type: "item"
+          item: "ae2:speed_card"
+          count: 8L
+        }
+        {
+          id: "230C41266F52AD25"
+          type: "item"
+          item: "ae2:capacity_card"
+          count: 4L
+        }
+        {
+          id: "5460E08BAA684969"
+          type: "item"
+          item: "ae2:fuzzy_card"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "11A9BD9F8088ED19"
+          type: "xp"
+          xp: 820
+        }
+      ]
+    }
+    {
+      id: "7E398E0C7BA1B140"
+      title: "Жидкостные Ячейки и Верстак Ячеек"
+      subtitle: "Эпоха 5: Хранение жидкостей и форматирование ячеек"
+      icon: "ae2:fluid_storage_cell_16k"
+      x: 0.8d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "79FABDF008C74D18"
+      ]
+      description: [
+        "&7&oВ ячейках AE2 хранится не только металл, но и лава, биоэтанол или вода, а верстак ячеек задаёт строгий порядок памяти.&r"
+        ""
+        "&6Гайд:&r Сделай &e16k Жидкостную ячейку&r, &e64k Предметную ячейку&r и поставь &eВерстак ячеек (Cell Workbench)&r, чтобы размечать ячейки под конкретные типы ресурсов!"
+      ]
+      tasks: [
+        {
+          id: "2D0CD7EA5E4654F6"
+          type: "item"
+          item: "ae2:fluid_storage_cell_16k"
+        }
+        {
+          id: "3B510ED6908CC193"
+          type: "item"
+          item: "ae2:item_storage_cell_64k"
+        }
+        {
+          id: "5DE2793B47DFA29A"
+          type: "item"
+          item: "ae2:cell_workbench"
+        }
+      ]
+      rewards: [
+        {
+          id: "38F14C5BBEF1EF2C"
+          type: "xp"
+          xp: 840
+        }
+      ]
+    }
+    {
+      id: "3021A51E56595165"
+      title: "Пространственное Хранилище"
+      subtitle: "Эпоха 5: Перенос целых комнат на дискету"
+      icon: "ae2:spatial_io_port"
+      x: 2.4d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "490A5805AD464872"
+      ]
+      description: [
+        "&7&oВершина пространственной физики AE2: целая лаборатория или алтарь сворачивается в крошечную карманную ячейку памяти.&r"
+        ""
+        "&6Гайд:&r Построй рамку из &eПространственных пилонов&r по трем осям, подключи к &eSpatial IO Port&r с энергетическими ячейками и сохрани участок базы в &e16³ Spatial Storage Cell&r!"
+      ]
+      tasks: [
+        {
+          id: "2CDAFC4089B21067"
+          type: "item"
+          item: "ae2:spatial_io_port"
+        }
+        {
+          id: "6B5EA25B8B8F977F"
+          type: "item"
+          item: "ae2:spatial_pylon"
+          count: 8L
+        }
+        {
+          id: "4CAD31869E98717B"
+          type: "item"
+          item: "ae2:spatial_storage_cell_16"
+        }
+      ]
+      rewards: [
+        {
+          id: "61EDB58E8E745501"
+          type: "xp"
+          xp: 920
+        }
+      ]
+    }
+    {
+      id: "7EA5006087678E02"
+      title: "Конденсатор Материи и Сингулярность"
+      subtitle: "Эпоха 5: Утилизация мусора в чистую энергию"
+      icon: "ae2:singularity"
+      x: 4.2d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "4650D7BC2DF4A250"
+      ]
+      description: [
+        "&7&oТысячи тонн булыжника сжимаются под чудовищным давлением в микроскопическую точку сингулярности, открывающую квантовую связь.&r"
+        ""
+        "&6Гайд:&r Подключи &eКонденсатор материи&r к источнику мусора или воды: на 256 предметов он выдаёт &eШарик материи&r, а на 256 000 — &dСингулярность&r! Взорви сингулярность с жемчугом Эндера ради квантовых пар."
+      ]
+      tasks: [
+        {
+          id: "6AC016F249AFBE01"
+          type: "item"
+          item: "ae2:condenser"
+        }
+        {
+          id: "102C90602E02B219"
+          type: "item"
+          item: "ae2:singularity"
+          count: 2L
+        }
+        {
+          id: "73CE44F1AE097D15"
+          type: "item"
+          item: "ae2:matter_ball"
+          count: 16L
+        }
+      ]
+      rewards: [
+        {
+          id: "26FB02A9A2759A59"
+          type: "xp"
+          xp: 950
+        }
+      ]
+    }
+    {
+      id: "47D7B3FF74FE4C02"
+      title: "Квантовый Мост между Измерениями"
+      subtitle: "Эпоха 5: МЭ-сеть в Незере, Сумерках и Крае"
+      icon: "ae2:quantum_link"
+      x: 6.0d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "2CE783F7B3B0137B"
+      ]
+      description: [
+        "&7&oСингулярности связывают два кольца через пустоту между мирами, позволяя вызывать автокрафт хоть из Древних земель.&r"
+        ""
+        "&6Гайд:&r Построй по кольцу 3×3 из &e8 Quantum Ring&r с &eQuantum Link Chamber&r в центре на базе и в другом измерении, вставив внутрь связанную пару &eQuantum Entangled Singularity&r!"
+      ]
+      tasks: [
+        {
+          id: "3F564E6B3AA0158A"
+          type: "item"
+          item: "ae2:quantum_ring"
+          count: 8L
+        }
+        {
+          id: "49FEF3C9E9D756E2"
+          type: "item"
+          item: "ae2:quantum_link"
+        }
+        {
+          id: "45D9CD63008537DC"
+          type: "item"
+          item: "ae2:quantum_entangled_singularity"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "130F6963208F7388"
+          type: "xp"
+          xp: 1150
+        }
+      ]
+    }
+    {
+      id: "4EF1D6A4B8CDE157"
+      title: "Вибрационная Камера и Сердечники"
+      subtitle: "Эпоха 5: Энергия эссенции для МЭ-сети"
+      icon: "thaumicenergistics:essentia_vibration_chamber"
+      x: 0.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "4CC5EAE130CB1402"
+      ]
+      description: [
+        "&7&oКогда обычные турбины стихают, камера вибрации жжёт эссенцию Ignis или Potentia, превращая алхимию в ток для МЭ-ядра.&r"
+        ""
+        "&6Гайд:&r Скрафти &eЯдра слияния (Coalescence Core)&r, &eЯдра рассеивания (Diffusion Core)&r и &eВибрационную камеру эссенции&r — она генерирует энергию AE прямо из переплавляемой эссенции."
+      ]
+      tasks: [
+        {
+          id: "52F7B3C33E62CA5A"
+          type: "item"
+          item: "thaumicenergistics:essentia_vibration_chamber"
+        }
+        {
+          id: "2BDEC538517E41E5"
+          type: "item"
+          item: "thaumicenergistics:coalescence_core"
+          count: 2L
+        }
+        {
+          id: "2E196B21B32F6DE5"
+          type: "item"
+          item: "thaumicenergistics:diffusion_core"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "6DF6AF8FF305DB48"
+          type: "xp"
+          xp: 840
+        }
+      ]
+    }
+    {
+      id: "1DCCA35912B22131"
+      title: "Запись Знаний и Беспроводной Аркан-Терминал"
+      subtitle: "Эпоха 5: Кодировщик магических шаблонов"
+      icon: "thaumicenergistics:wireless_arcane_terminal"
+      x: 2.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "6A9F344563202DCA"
+      ]
+      description: [
+        "&7&oКристалл знаний запоминает формулы Магического верстака, а карманный аркан-терминал крафтит жезлом Вис из любого зала базы.&r"
+        ""
+        "&6Гайд:&r Запиши магические рецепты через &eKnowledge Inscriber&r в &eЯдро знаний (Knowledge Core)&r для Arcane Assembler и заряди &eБеспроводной магический терминал&r!"
+      ]
+      tasks: [
+        {
+          id: "7690BDDEC56BC65D"
+          type: "item"
+          item: "thaumicenergistics:knowledge_inscriber"
+        }
+        {
+          id: "15B93A57A9631A58"
+          type: "item"
+          item: "thaumicenergistics:knowledge_core"
+        }
+        {
+          id: "460F639A0B30FD72"
+          type: "item"
+          item: "thaumicenergistics:wireless_arcane_terminal"
+        }
+      ]
+      rewards: [
+        {
+          id: "2A5F73334CD88492"
+          type: "xp"
+          xp: 920
+        }
+      ]
+    }
+    {
+      id: "5FE2F337B441B4A0"
+      title: "Ячейка 256k и Беспроводной Ранец Голема"
+      subtitle: "Эпоха 5: Эндгейм-логистика эссенции"
+      icon: "thaumicenergistics:essentia_cell_256k"
+      x: 4.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "1B8D195200F6ED40"
+      ]
+      description: [
+        "&7&oОдин мега-кристалл вмещает океан всех аспектов сразу, а големы получают прямую связь с цифровым складом через ранец за спиной.&r"
+        ""
+        "&6Гайд:&r Собери &e256k Ячейку эссенции&r, подключи &eПровайдер эссенции&r для подачи аспектов в алхимические установки и надень на голема &eБеспроводной ранец (Golem Wireless Backpack)&r!"
+      ]
+      tasks: [
+        {
+          id: "1A12064A07302108"
+          type: "item"
+          item: "thaumicenergistics:essentia_cell_256k"
+        }
+        {
+          id: "193D9ECD3518BD1E"
+          type: "item"
+          item: "thaumicenergistics:essentia_provider"
+        }
+        {
+          id: "38D3711E76089295"
+          type: "item"
+          item: "thaumicenergistics:golem_wireless_backpack"
+        }
+      ]
+      rewards: [
+        {
+          id: "190BFCDBEA54518E"
+          type: "xp"
+          xp: 1100
+        }
+      ]
+    }
   ]
   quest_links: []
 }

@@ -604,6 +604,431 @@
         }
       ]
     }
+    {
+      id: "765F09B3E6434082"
+      title: "Походные Бургеры и Сэндвичи"
+      subtitle: "Быстрые перекусы в дороге"
+      icon: "farmersdelight:hamburger"
+      x: -6.0d
+      y: -4.8d
+      optional: true
+      dependencies: [
+        "515AA8949F19E456"
+      ]
+      description: [
+        "&7&oОхотники дальних троп редко разводят костёр на привале — сытный бургер за поясом держит силы до самого заката.&r"
+        ""
+        "&6Гайд:&r Нарежь на доске овощи и мясо, затем собери на верстаке &eГамбургер&r, &eСэндвич с беконом&r и &eСэндвич с курицей&r — они отлично восполняют голод на ходу."
+      ]
+      tasks: [
+        {
+          id: "375412D0DDFA844A"
+          type: "item"
+          item: "farmersdelight:hamburger"
+          count: 2L
+        }
+        {
+          id: "27BBD303698711F7"
+          type: "item"
+          item: "farmersdelight:bacon_sandwich"
+          count: 2L
+        }
+        {
+          id: "607EAF27629F57E2"
+          type: "item"
+          item: "farmersdelight:chicken_sandwich"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "68696C9D99EA78E5"
+          type: "xp"
+          xp: 75
+        }
+      ]
+    }
+    {
+      id: "6E7F7217CD41F5D5"
+      title: "Пироги и Десерты"
+      subtitle: "Выпечка Farmer's Delight"
+      icon: "farmersdelight:apple_pie"
+      x: -4.0d
+      y: -4.8d
+      optional: true
+      dependencies: [
+        "28548F53141B342C"
+      ]
+      description: [
+        "&7&oАромат печёных яблок и сладкого крема разгоняет мрак подземелий не хуже яркого факела на стене.&r"
+        ""
+        "&6Гайд:&r Используй основу для пирога (&ePie Crust&r), молоко, какао и ягоды, чтобы испечь &eЯблочный пирог&r, &eШоколадный пирог&r и &eЧизкейк со сладкими ягодами&r. Пироги можно ставить на стол и разрезать ножом на порции!"
+      ]
+      tasks: [
+        {
+          id: "787E7C96BFCA7C52"
+          type: "item"
+          item: "farmersdelight:apple_pie"
+        }
+        {
+          id: "7E5D13D73ECAFD02"
+          type: "item"
+          item: "farmersdelight:chocolate_pie"
+        }
+        {
+          id: "4EFE0D2CB42C7C56"
+          type: "item"
+          item: "farmersdelight:sweet_berry_cheesecake"
+        }
+      ]
+      rewards: [
+        {
+          id: "434E7985DC61CD78"
+          type: "xp"
+          xp: 95
+        }
+      ]
+    }
+    {
+      id: "6019B828E72AD188"
+      title: "Сидр, Сок и Какао"
+      subtitle: "Целебные напитки в бутылочках"
+      icon: "farmersdelight:apple_cider"
+      x: -2.0d
+      y: -4.8d
+      optional: true
+      dependencies: [
+        "1426716F44A393BB"
+      ]
+      description: [
+        "&7&oАлхимики старой школы уважали простую кулинарную перегонку: глоток тёплого сидра или какао снимает усталость и проклятия.&r"
+        ""
+        "&6Гайд:&r Свари в котелке со стеклянной бутылочкой &eЯблочный сидр&r (даёт Поглощение), &eАрбузный сок&r (мгновенно лечит) и &eГорячее какао&r (снимает один негативный эффект)!"
+      ]
+      tasks: [
+        {
+          id: "18BCABC347AD7834"
+          type: "item"
+          item: "farmersdelight:apple_cider"
+          count: 2L
+        }
+        {
+          id: "716D147F1C839301"
+          type: "item"
+          item: "farmersdelight:melon_juice"
+          count: 2L
+        }
+        {
+          id: "1431FEF9FC81C154"
+          type: "item"
+          item: "farmersdelight:hot_cocoa"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "75BAD688BAFF8049"
+          type: "xp"
+          xp: 95
+        }
+      ]
+    }
+    {
+      id: "7BF7DB7F5E934B19"
+      title: "Мастерская в Рюкзаке"
+      subtitle: "Верстак, упаковка и автопечь"
+      icon: "sophisticatedbackpacks:crafting_upgrade"
+      x: -2.0d
+      y: -1.8d
+      optional: true
+      dependencies: [
+        "5C0CC18069D76566"
+      ]
+      description: [
+        "&7&oНастоящий странник не таскает на себе походную кузницу — все инструменты вшиты прямо в подкладку его рюкзака.&r"
+        ""
+        "&6Гайд:&r Установи в рюкзак &eМодуль верстака&r, &eМодуль сжатия&r (автоматически собирает самородки и самоцветы в блоки) и &eМодуль плавки&r, чтобы перерабатывать руду прямо в шахте."
+      ]
+      tasks: [
+        {
+          id: "7F91C3B01BE17226"
+          type: "item"
+          item: "sophisticatedbackpacks:crafting_upgrade"
+        }
+        {
+          id: "7887671DED17AC86"
+          type: "item"
+          item: "sophisticatedbackpacks:compacting_upgrade"
+        }
+        {
+          id: "4CA4B3320A37FC93"
+          type: "item"
+          item: "sophisticatedbackpacks:smelting_upgrade"
+        }
+      ]
+      rewards: [
+        {
+          id: "499A4B4F8F1C4259"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "6C16076B801BBE21"
+      title: "Сжатие и Вечность Рюкзака"
+      subtitle: "Безразмерные стаки и защита от утери"
+      icon: "sophisticatedbackpacks:everlasting_upgrade"
+      x: 2.0d
+      y: -0.6d
+      optional: true
+      dependencies: [
+        "73C810456FA02D76"
+      ]
+      description: [
+        "&7&oНезеритовая застёжка и печать вечности хранят поклажу даже в пасти дракона и посреди кипящих озер Незера.&r"
+        ""
+        "&6Гайд:&r Добавь в рюкзак &eStack Upgrade Tier 2&r (кратно увеличивает размер стаков в слотах), &eМодуль пополнения (Refill)&r и &eМодуль вечности (Everlasting)&r, который защищает рюкзак от любого уничтожения."
+      ]
+      tasks: [
+        {
+          id: "2C45F6EF1DBA1EB2"
+          type: "item"
+          item: "sophisticatedbackpacks:stack_upgrade_tier_2"
+        }
+        {
+          id: "3E5B40351420AD4B"
+          type: "item"
+          item: "sophisticatedbackpacks:everlasting_upgrade"
+        }
+        {
+          id: "270143E19DF894A8"
+          type: "item"
+          item: "sophisticatedbackpacks:refill_upgrade"
+        }
+      ]
+      rewards: [
+        {
+          id: "2A9D5320E412DD41"
+          type: "xp"
+          xp: 200
+        }
+      ]
+    }
+    {
+      id: "3FB4BAA7C4D52AC3"
+      title: "Бочки, Стак-Модули и Аннигилятор"
+      subtitle: "Порядок на складе Sophisticated Storage"
+      icon: "sophisticatedstorage:limited_iron_barrel_1"
+      x: -2.0d
+      y: 2.8d
+      optional: true
+      dependencies: [
+        "53D272A7F26F9FE7"
+      ]
+      description: [
+        "&7&oТам, где сотни ящиков не справляются с потоками булыжника и руд, на сцену выходят окованные железом бочки учёных.&r"
+        ""
+        "&6Гайд:&r Используй &eЛимитированную железную бочку&r для массового хранения одного ресурса, вставь &eStack Upgrade Tier 2&r для гигантских стаков и поставь &eVoid Upgrade&r, чтобы лишний мусор автоматически удалялся."
+      ]
+      tasks: [
+        {
+          id: "65E456B2738460AE"
+          type: "item"
+          item: "sophisticatedstorage:limited_iron_barrel_1"
+        }
+        {
+          id: "1E6D71B9C03F11F1"
+          type: "item"
+          item: "sophisticatedstorage:stack_upgrade_tier_2"
+        }
+        {
+          id: "771061B44FC486CB"
+          type: "item"
+          item: "sophisticatedstorage:void_upgrade"
+        }
+      ]
+      rewards: [
+        {
+          id: "518898042624EF8C"
+          type: "xp"
+          xp: 130
+        }
+      ]
+    }
+    {
+      id: "16AA741E70B3CB27"
+      title: "Утварь и Механизмы Supplementaries"
+      subtitle: "Глобус, банки, мешок и верёвки"
+      icon: "supplementaries:globe"
+      x: -6.0d
+      y: 5.4d
+      optional: true
+      dependencies: [
+        "2536D214DB801CBF"
+      ]
+      description: [
+        "&7&oКартографы былых эпох отмечали пути на латунных сферах, носили трофеи в холщовых мешках и спускались в бездну по пеньковой верёвке.&r"
+        ""
+        "&6Гайд:&r Поставь на стол &eГлобус&r, используй &eСтеклянные банки&r для зелий или светлячков, бери с собой &eМешок (Sack)&r как мини-переноску и запаси &eВерёвки&r для безопасного спуска в пещеры."
+      ]
+      tasks: [
+        {
+          id: "2DF2600A4A9040EA"
+          type: "item"
+          item: "supplementaries:globe"
+        }
+        {
+          id: "2604598F2B94D01E"
+          type: "item"
+          item: "supplementaries:jar"
+          count: 2L
+        }
+        {
+          id: "69329D8171800562"
+          type: "item"
+          item: "supplementaries:sack"
+        }
+        {
+          id: "11E271B30BCFC97F"
+          type: "item"
+          item: "supplementaries:rope"
+          count: 8L
+        }
+      ]
+      rewards: [
+        {
+          id: "1D9CD08E3D6E5ECD"
+          type: "xp"
+          xp: 95
+        }
+      ]
+    }
+    {
+      id: "25D2EF5D829A5C5F"
+      title: "Мебель Handcrafted"
+      subtitle: "Уютная обстановка для базы"
+      icon: "handcrafted:hammer"
+      x: -4.0d
+      y: 5.4d
+      optional: true
+      dependencies: [
+        "32A113CCD78C1433"
+      ]
+      description: [
+        "&7&oДаже самая могучая цитадель остаётся холодной каменной коробкой, пока резчик не вдохнёт в дерево тёплое домашнее убранство.&r"
+        ""
+        "&6Гайд:&r Скрафти &eМолоток Handcrafted&r для поворота и настройки мебели, расставь &eДубовые стулья&r, &eСтол&r и &eШкаф (Cupboard)&r — на подушки и скатерти можно менять оттенки прямо в мире."
+      ]
+      tasks: [
+        {
+          id: "5A1B1D139C5E21A5"
+          type: "item"
+          item: "handcrafted:hammer"
+        }
+        {
+          id: "3458238907F57237"
+          type: "item"
+          item: "handcrafted:oak_chair"
+          count: 2L
+        }
+        {
+          id: "6C79EEDB2C45B7C0"
+          type: "item"
+          item: "handcrafted:oak_table"
+        }
+        {
+          id: "19AE1F10A4DE3550"
+          type: "item"
+          item: "handcrafted:oak_cupboard"
+        }
+      ]
+      rewards: [
+        {
+          id: "606354C7B99F63B0"
+          type: "xp"
+          xp: 90
+        }
+      ]
+    }
+    {
+      id: "6C833542D6AA9324"
+      title: "Расширение Сети Tom's Storage"
+      subtitle: "Эпоха 1: Trim, кабель-коннектор и воронка"
+      icon: "toms_storage:ts.trim"
+      x: 0.0d
+      y: 3.4d
+      optional: true
+      dependencies: [
+        "2B50A8E204BF27FD"
+      ]
+      description: [
+        "&7&oКогда сундуки разбросаны по разным залам башни, кабельные мосты и блоки связки сшивают хранилище в единую артерию.&r"
+        ""
+        "&6Гайд:&r Используй &eInventory Trim&r как дешёвые связующие блоки между сундуками, &eInventory Cable Connector&r для удалённых кладовых и &eInventory Hopper (Basic)&r для точечной подачи предметов в механизмы."
+      ]
+      tasks: [
+        {
+          id: "6AA0511DF112695A"
+          type: "item"
+          item: "toms_storage:ts.trim"
+          count: 8L
+        }
+        {
+          id: "1287C60F9974C2DD"
+          type: "item"
+          item: "toms_storage:ts.inventory_cable_connector"
+        }
+        {
+          id: "200486AEBC2EB1C1"
+          type: "item"
+          item: "toms_storage:ts.inventory_hopper_basic"
+        }
+      ]
+      rewards: [
+        {
+          id: "4B0BFF5B3D0998DE"
+          type: "xp"
+          xp: 140
+        }
+      ]
+    }
+    {
+      id: "10B75BFFA4988234"
+      title: "Продвинутый Беспроводной Доступ"
+      subtitle: "Эпоха 1: Дальний терминал и Излучатель уровня"
+      icon: "toms_storage:ts.adv_wireless_terminal"
+      x: 2.0d
+      y: 1.6d
+      optional: true
+      dependencies: [
+        "329AD1718B0C0AE1"
+      ]
+      description: [
+        "&7&oСовершенная линза связи открывает склад на огромной дистанции, а датчик уровня следит, чтобы в запасах не было нехватки.&r"
+        ""
+        "&6Гайд:&r Улучши терминал до &eAdvanced Wireless Terminal&r для работы через загруженные чанки и собери &eLevel Emitter&r, который подаёт сигнал редстоуна в зависимости от количества ресурса на складе."
+      ]
+      tasks: [
+        {
+          id: "3CC0156B97BCE3CE"
+          type: "item"
+          item: "toms_storage:ts.adv_wireless_terminal"
+        }
+        {
+          id: "7655B2E3C976D643"
+          type: "item"
+          item: "toms_storage:ts.level_emitter"
+        }
+      ]
+      rewards: [
+        {
+          id: "6BE094CD0FE53745"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
   ]
   quest_links: []
 }

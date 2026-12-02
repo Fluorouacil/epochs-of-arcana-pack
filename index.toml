@@ -46,31 +46,31 @@ hash = "2e9d612187a06ea2a7a77fc09861e429380352c79889532d8aedb36a1531cc87"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_ae2_tech.snbt"
-hash = "8240f7d5262bb988f36cfcb9dbeafa3f911be94c57bd80b1054819808fe7c847"
+hash = "97401a94a462d8634967897ba782f4662bad2683c726207dfe397a1cca5784b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_botania_mastery.snbt"
-hash = "d041f9e6a304c2f3bd0b3e2d5c57456e03638426ad12b93936af724c25813946"
+hash = "b169f7e4230f34330ace98c4d9a534ffa89a6233009225957cd5c9855334ec25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_combat_bosses.snbt"
-hash = "44cdd1e957ecad23fd0f1d9d9455f39f16477833dc32a102fe9e51d645bfe030"
+hash = "140cc26e710297684f215e72bb445fe04799fdf3fc43e784595e5ec068d7fc9e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_create.snbt"
-hash = "ced3309fc9f883176bff19ff4e101340dbc6dd8134befec8b961358b72779bef"
+hash = "6ae337b76b63cd172171f0c8f5c78e38b024f775147d044af02de6356f2fc028"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_homestead.snbt"
-hash = "c6e687144dcf05c1aa04e604544a82630d4a4d1167d6464f076c3c00c94974eb"
+hash = "2a4151a31df3f32b955bcaa684e4982f23cd96299d1f2db66ae242e3bf6b4d77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_thaum_addons.snbt"
-hash = "377c965e8226e87a685fe724eba6d3f46e9d4c87741e9c2ea3f2526a264ebdce"
+hash = "b5d6f34ace1992c99afaa637bb5ecf7215da149272ac2bf35e31c8682f470dcb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/side_witchery_dark.snbt"
-hash = "334ccc49ca50afe372bef33ad856d0f55ae8057c575a47f7dcc3196d9fd5aad3"
+hash = "1f2c870add39e7c826a8b2ff1f71e25a17a2e95fa9cbe208136f2d8b6d6beaa2"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -101,6 +101,14 @@ file = "defaultconfigs/ftbchunks/client-config.snbt"
 hash = "f69f7efa51057e4bdbdd1bccd5cfe5e0b8327bf88c9f1c8652b048499126095e"
 
 [[files]]
+file = "kubejs/assets/automagy/lang/ru_ru.json"
+hash = "daf48ca146f2098535e0c01e03299cebb617884ecec1e24014063c28eee8edcb"
+
+[[files]]
+file = "kubejs/assets/forbidden_magic/lang/ru_ru.json"
+hash = "29d6c53225b061cab8e88eed7ca121a406af0e63d5f0fb7087c9fd5a1ed6e6b8"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/arcana_heart.png"
 hash = "6753b97dff44f084e36f5bcdc71dba9437e9214b971ffdef097fdf0f9f2aab5d"
 
@@ -125,6 +133,30 @@ file = "kubejs/assets/kubejs/textures/item/twilight_catalyst.png"
 hash = "a93f07beb3197f3fa039cfa67d3fb268579b3a281ea4e2f95d8d71ce4f834a63"
 
 [[files]]
+file = "kubejs/assets/thaumcraft/lang/ru_ru.json"
+hash = "2b4d97781dd87ffc7872d3d090adc777771d6232a39fe5fd1cc4bda8bfe56a4f"
+
+[[files]]
+file = "kubejs/assets/thaumic_tinkerer/lang/ru_ru.json"
+hash = "64f0278a1b1cb58de2ef876742ebec77d6c8713f84b840114ea6edbe50c490e5"
+
+[[files]]
+file = "kubejs/assets/thaumicbases/lang/ru_ru.json"
+hash = "b31246a6e3a58ea561899ca71ffd163f52964642931a5a44076bf633403ec008"
+
+[[files]]
+file = "kubejs/assets/thaumicenergistics/lang/ru_ru.json"
+hash = "f731e9f5693c62e5c8d64e3270a9a9bbce23401be21f5c4ae2f5f063954b74d2"
+
+[[files]]
+file = "kubejs/assets/thaumicfutures/lang/ru_ru.json"
+hash = "706fd71171f6bee51e5cac5619dd24b3217fedb5cd857d774850ff9e18da2ef6"
+
+[[files]]
+file = "kubejs/assets/thaumichorizons/lang/ru_ru.json"
+hash = "e14a1174f92a83a9e292e9c1f542dce91e7f07c7a579aa368a7e9eefdd5e7195"
+
+[[files]]
 file = "kubejs/client_scripts/default_keybinds.js"
 hash = "b330bb55e796af3c30720ae3ff03892f9b5bfd58541d78c2d230a47ad118fd1e"
 
@@ -139,6 +171,38 @@ hash = "0d230886f90f17a41503d8e02ba7e556f3a7f5d323e0cc8260981df836f81b77"
 [[files]]
 file = "kubejs/data/botania/loot_tables/inject/stronghold_corridor.json"
 hash = "9687a4bab61ff1f75ecc68ad72e2b586bca2ca33c48a45bf155c7dccc539b562"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/automagy.json"
+hash = "8b1c136da76632603b44b1afdca39d324773f560dbb72d17435cb42ca8b87a7d"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/forbidden_magic.json"
+hash = "28938aa4cb089760152ffb71c285457c34342c09a34484247b9cd31077c940c4"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumcraft.json"
+hash = "af44b88b95397b30234c8fefdd8930a0abfcdc4e42da0575c2fd3a017e1811a8"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumic_tinkerer.json"
+hash = "f67f038e08757093dbb4238b1738fbb64abae9b530452a7d4c369d4a37e549de"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumicbases.json"
+hash = "53caf75cee8fcf2137c014bd92ecf37b992eaa7c0e878ffe02721f26af8611d2"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumicenergistics.json"
+hash = "937abd057fe847c83c76a29f5a598042b4e4bed178afe61d79c0726a8e92d4ae"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumicfutures.json"
+hash = "7c961d27c57609aa3f89777386b2b08a3da21a9f35986da8560a1e049f461b54"
+
+[[files]]
+file = "kubejs/data/thaumcraft/research_changes/thaumichorizons.json"
+hash = "64b6f5be8f3c0755bbf01e561fb9effcb1d81f239e73d0f5abb191f382bd2329"
 
 [[files]]
 file = "kubejs/server_scripts/epoch_0.js"

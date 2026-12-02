@@ -5,7 +5,7 @@
   filename: "side_combat_bosses"
   title: "Арсенал, Боёвка и Охота на Боссов"
   subtitle: [
-    "Meet Your Fight, Mowzie's Mobs, Better Combat и дополнительные боссы Cataclysm."
+    "Meet Your Fight, Mowzie's Mobs, Bosses of Mass Destruction и арсенал Cataclysm."
   ]
   icon: "cataclysm:witherite_ingot"
   default_quest_shape: ""
@@ -375,6 +375,449 @@
           id: "2D6D4E123D2B0810"
           type: "xp"
           xp: 1500
+        }
+      ]
+    }
+    {
+      id: "7BAF04D7A273445E"
+      title: "Оружие Дуэлянта"
+      subtitle: "Эпоха 1: Арсенал Meet Your Fight"
+      icon: "meetyourfight:depth_star"
+      x: -6.0d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "2BBF03CD22297E83"
+      ]
+      description: [
+        "&7&oТрофеи первых арен превращаются не только в обереги, но и в диковинные клинки с призрачными мушкетами.&r"
+        ""
+        "&6Гайд:&r Из дропа Swampjaw и Bellringer скрафти &eDepth Star&r (тяжёлая булава с волной удара), &ePhantasmal Rifle&r (стреляет сквозь стены за счёт опыта) и реликвию перемещения &ePassages Toll&r."
+      ]
+      tasks: [
+        {
+          id: "6741C07D6C2D1DEE"
+          type: "item"
+          item: "meetyourfight:depth_star"
+        }
+        {
+          id: "648587B856EB132F"
+          type: "item"
+          item: "meetyourfight:phantasmal_rifle"
+        }
+        {
+          id: "686CA1AA23AAE050"
+          type: "item"
+          item: "meetyourfight:passages_toll"
+        }
+      ]
+      rewards: [
+        {
+          id: "3D2EF47B1B15A8EC"
+          type: "xp"
+          xp: 250
+        }
+      ]
+    }
+    {
+      id: "163F1902906BC07C"
+      title: "Клыки Наги и Фолиаат"
+      subtitle: "Эпоха 1: Охота на монстров Mowzie's Mobs"
+      icon: "mowziesmobs:naga_fang_dagger"
+      x: -6.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "64F45E8C7F68801F"
+      ]
+      description: [
+        "&7&oВ горных ущельях парят ядовитые наги, а в джунглях хищные цветы поджидают неосторожного путника в листве.&r"
+        ""
+        "&6Гайд:&r Одолей горных Наг и хищных Фолиаатов в джунглях: выкуй отравляющий &eКинжал из клыка наги&r, вырасти приручённого &eФолиаата из семени&r (кормя мясом) и собери &eДуховую трубку&r с дротиками."
+      ]
+      tasks: [
+        {
+          id: "55F1A782049EA3C2"
+          type: "item"
+          item: "mowziesmobs:naga_fang_dagger"
+        }
+        {
+          id: "71839F9E67BB3732"
+          type: "item"
+          item: "mowziesmobs:foliaath_seed"
+        }
+        {
+          id: "61D2AD1BE5DDA80D"
+          type: "item"
+          item: "mowziesmobs:blowgun"
+        }
+      ]
+      rewards: [
+        {
+          id: "69C1C90C3824C133"
+          type: "xp"
+          xp: 240
+        }
+      ]
+    }
+    {
+      id: "179F3DEC8553CCD5"
+      title: "Регалии Геоманта"
+      subtitle: "Эпоха 1: Земляная магия Tongbi"
+      icon: "mowziesmobs:earthrend_gauntlet"
+      x: -4.4d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "64F45E8C7F68801F"
+      ]
+      description: [
+        "&7&oОтшельник горных залов куёт перчатки, способные вырывать валуны из самой тверди и метать их в толпы врагов.&r"
+        ""
+        "&6Гайд:&r Поторгуйся с каменным скульптором &dTongbi&r или одолей его в горах, чтобы получить &eПерчатку сотрясения земли&r, &eМантию геоманта&r и &eПосох скульптора&r!"
+      ]
+      tasks: [
+        {
+          id: "64378740F39411C8"
+          type: "item"
+          item: "mowziesmobs:earthrend_gauntlet"
+        }
+        {
+          id: "5A93A5C091AB86BD"
+          type: "item"
+          item: "mowziesmobs:geomancer_robe"
+        }
+        {
+          id: "21F079D66CDF02D9"
+          type: "item"
+          item: "mowziesmobs:sculptor_staff"
+        }
+      ]
+      rewards: [
+        {
+          id: "2167A5200E1FF9AF"
+          type: "xp"
+          xp: 270
+        }
+      ]
+    }
+    {
+      id: "782BBF0E5EEE5594"
+      title: "Арсенал Госпожи Удачи"
+      subtitle: "Эпоха 2: Коктейль-клинок и ружьё"
+      icon: "meetyourfight:cocktail_cutlass"
+      x: -3.5d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "7BD476E9CA472FD0"
+      ]
+      description: [
+        "&7&oТрофей азартной дуэли вливает в сталь непредсказуемый вкус удачи: каждый выстрел и взмах может обернуться вспышкой эффектов.&r"
+        ""
+        "&6Гайд:&r Из трофея Dame Fortuna создай &eCocktail Cutlass&r (накладывает случайные зелья), &eCocktail Shotgun&r и &eVelvet Fortune&r для усиления критических атак."
+      ]
+      tasks: [
+        {
+          id: "247CF4282E496611"
+          type: "item"
+          item: "meetyourfight:cocktail_cutlass"
+        }
+        {
+          id: "61959D0947FE1571"
+          type: "item"
+          item: "meetyourfight:cocktail_shotgun"
+        }
+        {
+          id: "578ABA0EF4F24731"
+          type: "item"
+          item: "meetyourfight:velvet_fortune"
+        }
+      ]
+      rewards: [
+        {
+          id: "484C989BC8AB73B8"
+          type: "xp"
+          xp: 390
+        }
+      ]
+    }
+    {
+      id: "5ED42B60E38D5983"
+      title: "Маски Племени Солнца"
+      subtitle: "Эпоха 2: Трофеи воинов Умвути"
+      icon: "mowziesmobs:umvuthana_mask_fury"
+      x: -1.0d
+      y: 3.6d
+      optional: true
+      dependencies: [
+        "105513FF6B790EBB"
+      ]
+      description: [
+        "&7&oДеревянные личины стражей саванны несут в себе отголоски древних эмоций: ярости, страха и безмятежного блаженства.&r"
+        ""
+        "&6Гайд:&r Собери коллекцию масок племени Умвутаны (&eМаска Ярости&r, &eМаска Страха&r и &eМаска Блаженства&r) — каждая даёт полезные боевые эффекты при ношении!"
+      ]
+      tasks: [
+        {
+          id: "1C7B0F902EE9C563"
+          type: "item"
+          item: "mowziesmobs:umvuthana_mask_fury"
+        }
+        {
+          id: "219B908E01041370"
+          type: "item"
+          item: "mowziesmobs:umvuthana_mask_fear"
+        }
+        {
+          id: "79280BCA8FEE1D24"
+          type: "item"
+          item: "mowziesmobs:umvuthana_mask_bliss"
+        }
+      ]
+      rewards: [
+        {
+          id: "11712E0011E4E49A"
+          type: "xp"
+          xp: 410
+        }
+      ]
+    }
+    {
+      id: "1C8B48768DD5512C"
+      title: "Копьё Подземного Нырка"
+      subtitle: "Эпоха 4: Реликвии Bosses of Mass Destruction"
+      icon: "bosses_of_mass_destruction:earthdive_spear"
+      x: -1.0d
+      y: -3.4d
+      optional: true
+      hide_until_deps_complete: true
+      dependencies: [
+        "7BD476E9CA472FD0"
+        "1E511ACFD8410007"
+      ]
+      description: [
+        "&7&oОстанки древних чудовищ Эпохи 4 поддаются ковке: копьё рассекает породу, а серный нектар возвращает боссов к жизни.&r"
+        ""
+        "&6Гайд:&r Из трофеев боссов BOMD создай &eEarthdive Spear&r (бросок пронзает стены) и &eBrimstone Nectar&r — эликсир, позволяющий перерождать структуры боссов для повторного фарма!"
+      ]
+      tasks: [
+        {
+          id: "285940C34D626869"
+          type: "item"
+          item: "bosses_of_mass_destruction:earthdive_spear"
+        }
+        {
+          id: "7C836377ED1A1C28"
+          type: "item"
+          item: "bosses_of_mass_destruction:brimstone_nectar"
+        }
+      ]
+      rewards: [
+        {
+          id: "3EB114CDFF1F9D39"
+          type: "xp"
+          xp: 620
+        }
+      ]
+    }
+    {
+      id: "38B26A40B0EA7A29"
+      title: "Жемчуг Заряда и Тотем Стражи"
+      subtitle: "Эпоха 4: Перенос и защита базы"
+      icon: "bosses_of_mass_destruction:charged_ender_pearl"
+      x: -1.0d
+      y: -5.2d
+      optional: true
+      dependencies: [
+        "1C8B48768DD5512C"
+      ]
+      description: [
+        "&7&oЭнергия Пылающего Ока и Древней Анимы оберегает святилище мага и переносит его сквозь преграды с взрывной мощью.&r"
+        ""
+        "&6Гайд:&r Скрафти &eЗаряженную жемчужину Энда&r (телепортирует со стойкостью) и установи дома &eMob Ward&r, чтобы подавить спавн враждебных существ вокруг базы!"
+      ]
+      tasks: [
+        {
+          id: "26F8ED46CB7F009A"
+          type: "item"
+          item: "bosses_of_mass_destruction:charged_ender_pearl"
+        }
+        {
+          id: "27A14A14D5AF786A"
+          type: "item"
+          item: "bosses_of_mass_destruction:mob_ward"
+        }
+      ]
+      rewards: [
+        {
+          id: "1D4CEDCF2B3740A8"
+          type: "xp"
+          xp: 640
+        }
+      ]
+    }
+    {
+      id: "12795B26F67258F9"
+      title: "Монолит и Плод Кристалла"
+      subtitle: "Эпоха 4: Усилители чар и целебный дар"
+      icon: "bosses_of_mass_destruction:monolith_block"
+      x: 1.0d
+      y: -4.6d
+      optional: true
+      dependencies: [
+        "1C8B48768DD5512C"
+      ]
+      description: [
+        "&7&oОбелиски безмолвия притягивают чары, а пустотный плод затягивает раны в самые отчаянные мгновения схватки.&r"
+        ""
+        "&6Гайд:&r Поставь &eМонолит (Monolith Block)&r рядом со столом зачарований как мощнейшую книжную полку и скрафти &eCrystal Fruit&r из шипов Бездонного Цветка для экстренного исцеления."
+      ]
+      tasks: [
+        {
+          id: "5A72D9880B63EE4C"
+          type: "item"
+          item: "bosses_of_mass_destruction:monolith_block"
+        }
+        {
+          id: "29E99B15895A9C0C"
+          type: "item"
+          item: "bosses_of_mass_destruction:crystal_fruit"
+        }
+      ]
+      rewards: [
+        {
+          id: "12BC44A990C7D0BB"
+          type: "xp"
+          xp: 660
+        }
+      ]
+    }
+    {
+      id: "40963C62B44368DD"
+      title: "Доспех и Клинок Игнитиума"
+      subtitle: "Эпоха 5: Ковка из слитков Игниса"
+      icon: "cataclysm:the_incinerator"
+      x: 3.8d
+      y: -1.6d
+      optional: true
+      dependencies: [
+        "4E9626CA7BD55D45"
+      ]
+      description: [
+        "&7&oМеталл повелителя пепла пылает вечным жаром: латы игнитиума смеются над лавой, а меч рассекает ряды врагов огненным валом.&r"
+        ""
+        "&6Гайд:&r Выкуй из слитков Игниса &eШлем&r и &eНагрудник Игнитиума&r (дают защиту от огня и бонусы) и создай легендарный меч &cThe Incinerator&r, вызывающий столбы пламени при зажатии ПКМ!"
+      ]
+      tasks: [
+        {
+          id: "315644D5C6DF6552"
+          type: "item"
+          item: "cataclysm:ignitium_helmet"
+        }
+        {
+          id: "1752466FBD8D51F7"
+          type: "item"
+          item: "cataclysm:ignitium_chestplate"
+        }
+        {
+          id: "1DC129E273DBFC1D"
+          type: "item"
+          item: "cataclysm:the_incinerator"
+        }
+      ]
+      rewards: [
+        {
+          id: "63C15BB683F0FAAF"
+          type: "xp"
+          xp: 1450
+        }
+      ]
+    }
+    {
+      id: "574F1E72A45C4B44"
+      title: "Оружие Предвестника и Стража"
+      subtitle: "Эпоха 5: Витеритовый арсенал Cataclysm"
+      icon: "cataclysm:laser_gatling"
+      x: 3.8d
+      y: 2.2d
+      optional: true
+      dependencies: [
+        "4E9626CA7BD55D45"
+      ]
+      description: [
+        "&7&oТрофеи Древней фабрики и руин Края раскрывают мощь тяжёлого вооружения: лазерные очереди, залпы визер-ракет и перчатки титанов.&r"
+        ""
+        "&6Гайд:&r Собери технологичное и древнее оружие Cataclysm: &eLaser Gatling&r (заряжается редстоуном), наплечную пушку &eWither Assault Shoulder Weapon&r и &eGauntlet of Guard&r из трофея Ender Guardian!"
+      ]
+      tasks: [
+        {
+          id: "261022AB73D3E936"
+          type: "item"
+          item: "cataclysm:laser_gatling"
+        }
+        {
+          id: "5BE8D0DC22E152A0"
+          type: "item"
+          item: "cataclysm:wither_assault_shoulder_weapon"
+        }
+        {
+          id: "263E44E6C2B00346"
+          type: "item"
+          item: "cataclysm:gauntlet_of_guard"
+        }
+      ]
+      rewards: [
+        {
+          id: "7C945F7B7BBB8085"
+          type: "xp"
+          xp: 1450
+        }
+      ]
+    }
+    {
+      id: "6C79EBC862F89A1E"
+      title: "Проклятая Сталь и Молния Сциллы"
+      subtitle: "Эпоха 5: Арсенал Курсиума и Акрополя"
+      icon: "cataclysm:ceraunus"
+      x: 6.0d
+      y: 0.2d
+      optional: true
+      dependencies: [
+        "6D2EDC390ED8090E"
+      ]
+      description: [
+        "&7&oПризрачное железо полководца и грозовой якорь хозяйки бурь знаменуют вершину мастерства охотника на боссов.&r"
+        ""
+        "&6Гайд:&r Скрафти &eШлем&r и &eНагрудник Курсиума&r, алебарду &eSoul Render&r и грозовое оружие &eCeraunus&r из Сущности бури — этот комплект достойно подготовит тебя к Эпохе 6!"
+      ]
+      tasks: [
+        {
+          id: "4B1B533261C2C6EF"
+          type: "item"
+          item: "cataclysm:cursium_helmet"
+        }
+        {
+          id: "2955CEAB19EBDE55"
+          type: "item"
+          item: "cataclysm:cursium_chestplate"
+        }
+        {
+          id: "5147D35279F85E3F"
+          type: "item"
+          item: "cataclysm:soul_render"
+        }
+        {
+          id: "546161EDE562CBCF"
+          type: "item"
+          item: "cataclysm:ceraunus"
+        }
+      ]
+      rewards: [
+        {
+          id: "7F1C6A8B609B497A"
+          type: "xp"
+          xp: 1650
         }
       ]
     }

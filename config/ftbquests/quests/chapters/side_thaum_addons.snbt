@@ -411,6 +411,507 @@
         }
       ]
     }
+    {
+      id: "47E65110F5BC09E5"
+      title: "Разум Незера и Хранитель Опыта"
+      subtitle: "Эпоха 1: Automagy"
+      icon: "automagy:nethermind"
+      x: -6.0d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "4DFDB9A5DB2661BE"
+      ]
+      description: [
+        "&7&oОгненный разум, заточённый в камне, шепчет тайны преисподней и материализует дары Незера за плату Игнисом.&r"
+        ""
+        "&6Гайд:&r Построй алтарь с &eNethermind&r (добывает ресурсы Незера из Вис и эссенции), поставь &eExperience Jar&r для безопасного хранения уровней и &eПесочные часы (Hourglass)&r для точных таймеров."
+      ]
+      tasks: [
+        {
+          id: "331E1BFC374DCD2D"
+          type: "item"
+          item: "automagy:nethermind"
+        }
+        {
+          id: "2C83E46CBF259ABF"
+          type: "item"
+          item: "automagy:experience_jar"
+        }
+        {
+          id: "1325DD9207D8B263"
+          type: "item"
+          item: "automagy:hourglass"
+        }
+      ]
+      rewards: [
+        {
+          id: "436C9D020A2E74C8"
+          type: "xp"
+          xp: 180
+        }
+      ]
+    }
+    {
+      id: "6183BD9D6A1E1C17"
+      title: "Незримый Писец и Том Запросов"
+      subtitle: "Эпоха 1: Удалённый заказ из Инвентариума"
+      icon: "automagy:requisition_tome"
+      x: -4.0d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "1B600A99AF96A8CD"
+      ]
+      description: [
+        "&7&oТайная книга архивариуса призывает любой предмет из удалённых хранилищ, а невидимая рука записывает рецепты за мага.&r"
+        ""
+        "&6Гайд:&r Скрафти &eТом запросов (Requisition Tome)&r для заказа вещей из Инвентариума, &eНезримого писца (Unseen Scribe)&r и &eЖадный сундук (Eager Chest)&r для мгновенного сбора предметов."
+      ]
+      tasks: [
+        {
+          id: "22F3E17B166E362F"
+          type: "item"
+          item: "automagy:unseen_scribe"
+        }
+        {
+          id: "75D5F6043DB634FC"
+          type: "item"
+          item: "automagy:requisition_tome"
+        }
+        {
+          id: "29001B7F7900511C"
+          type: "item"
+          item: "automagy:eager_chest"
+        }
+      ]
+      rewards: [
+        {
+          id: "79ED759CAC6A5078"
+          type: "xp"
+          xp: 200
+        }
+      ]
+    }
+    {
+      id: "5DDE32171AA4504D"
+      title: "Продвинутая Алхимическая Печь"
+      subtitle: "Эпоха 1: Thaumic Bases"
+      icon: "thaumicbases:advanced_alchemical_furnace"
+      x: -6.0d
+      y: 3.8d
+      optional: true
+      dependencies: [
+        "20F4B782AFB42190"
+      ]
+      description: [
+        "&7&oТауминитовые топки выжимают вдвое больше аспектов из каждого осколка, а ритуальная жаровня очищает рассудок.&r"
+        ""
+        "&6Гайд:&r Построй &eУлучшенную алхимическую печь&r из Thaumic Bases для скоростной переплавки на эссенцию, а также скрафти &eЖаровню (Brazier)&r и &eКостёр (Campfire)&r для снижения искажения."
+      ]
+      tasks: [
+        {
+          id: "1ADBA938798EB5C2"
+          type: "item"
+          item: "thaumicbases:advanced_alchemical_furnace"
+        }
+        {
+          id: "7F28A62080F20613"
+          type: "item"
+          item: "thaumicbases:brazier"
+        }
+        {
+          id: "5B2DBCFFE6520A29"
+          type: "item"
+          item: "thaumicbases:campfire"
+        }
+      ]
+      rewards: [
+        {
+          id: "3CA39625A13D4C2F"
+          type: "xp"
+          xp: 190
+        }
+      ]
+    }
+    {
+      id: "62236FF756D0AF68"
+      title: "Магические Браслеты и Деконструктор"
+      subtitle: "Эпоха 1: Каст без жезла в руке"
+      icon: "thaumicbases:bracelet_thaumium"
+      x: -4.0d
+      y: 3.8d
+      optional: true
+      dependencies: [
+        "28D380B563D00342"
+      ]
+      description: [
+        "&7&oКомпактный браслет на запястье заменяет громоздкий жезл, а алхимический деконструктор разбирает трофеи на искры знаний.&r"
+        ""
+        "&6Гайд:&r Надень &eТаум-браслет&r (работает с набалдашниками!), сшей &eОкровавленную ткань&r для крафта тёмных чар и поставь &eДеконструктор сущностей&r для фарма аспектов."
+      ]
+      tasks: [
+        {
+          id: "337A98ABE86B3E2F"
+          type: "item"
+          item: "thaumicbases:bracelet_thaumium"
+        }
+        {
+          id: "334E5834F673CA1F"
+          type: "item"
+          item: "thaumicbases:bloody_cloth"
+          count: 4L
+        }
+        {
+          id: "7954F867C6F6A6CB"
+          type: "item"
+          item: "thaumicbases:entity_deconstructor"
+        }
+      ]
+      rewards: [
+        {
+          id: "6BE9DFD9296FB6B6"
+          type: "xp"
+          xp: 220
+        }
+      ]
+    }
+    {
+      id: "3D2C22DD4B38E57A"
+      title: "Осколки Зависти, Алчности и Похоти"
+      subtitle: "Эпоха 4: Полная коллекция грехов"
+      icon: "forbidden_magic:greed_shard"
+      x: -1.5d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "478D1B80C4A5A8FE"
+      ]
+      description: [
+        "&7&oПомимо ярости, в кристаллах оседают алчность, зависть и страсть — каждый грех открывает свои запретные реликвии.&r"
+        ""
+        "&6Гайд:&r Выбей и собери по 4 штуки &eОсколка Зависти&r, &eОсколка Алчности&r и &eОсколка Похоти&r (падают в Незере, с ведьм и мобов при особых условиях убийства) для крафтов Forbidden Magic."
+      ]
+      tasks: [
+        {
+          id: "14FFEA0086F0606B"
+          type: "item"
+          item: "forbidden_magic:envy_shard"
+          count: 4L
+        }
+        {
+          id: "111AA6EA88E6E259"
+          type: "item"
+          item: "forbidden_magic:greed_shard"
+          count: 4L
+        }
+        {
+          id: "2876E4E2540304A5"
+          type: "item"
+          item: "forbidden_magic:lust_shard"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "23F310C3CD18AEAD"
+          type: "xp"
+          xp: 490
+        }
+      ]
+    }
+    {
+      id: "2EB6B44412BE7FD7"
+      title: "Запретная Флора"
+      subtitle: "Эпоха 4: Кроссовер Forbidden Magic и Botania"
+      icon: "forbidden_magic:euclidaisy"
+      x: 0.5d
+      y: -3.8d
+      optional: true
+      dependencies: [
+        "1B7C7A318A43A9E7"
+      ]
+      description: [
+        "&7&oТёмная магия проникает даже в лепестки Botania: цветы начинают питаться кровью, шёпотом искажения и самой эссенцией.&r"
+        ""
+        "&6Гайд:&r Вырасти запретные генерирующие цветы Botania: &eBloodthorn&r, &eEuclidaisy&r (создаёт эфирные эссенции за ману!) и &eWhisperweed&r (даёт аспекты исследований в обмен на ману)."
+      ]
+      tasks: [
+        {
+          id: "49D8D34AAFD972E8"
+          type: "item"
+          item: "forbidden_magic:bloodthorn"
+        }
+        {
+          id: "7B8D65D56E6E8AA0"
+          type: "item"
+          item: "forbidden_magic:euclidaisy"
+        }
+        {
+          id: "2CE57F9FBBFFCBCB"
+          type: "item"
+          item: "forbidden_magic:whisperweed"
+        }
+      ]
+      rewards: [
+        {
+          id: "5077E5A0EA458B31"
+          type: "xp"
+          xp: 540
+        }
+      ]
+    }
+    {
+      id: "7AA6389ABE401B5E"
+      title: "Линзы Тауматурга"
+      subtitle: "Эпоха 4: Особое зрение Thaumic Horizons"
+      icon: "thaumichorizons:lens_case"
+      x: 0.5d
+      y: 1.6d
+      optional: true
+      dependencies: [
+        "1596A91FCE1874A2"
+      ]
+      description: [
+        "&7&oСменив стёкла в Очках Откровения, тауматург видит подземные жилы руд, подводный мир и потоки жара сквозь камень.&r"
+        ""
+        "&6Гайд:&r Скрафти &eФутляр для линз&r и вставь в него &eЛинзу Земли&r (подсветка руд), &eЛинзу Воды&r (чёткое зрение под водой) и &eЛинзу Огня&r (тепловизор сущностей)!"
+      ]
+      tasks: [
+        {
+          id: "52130A04F99434C2"
+          type: "item"
+          item: "thaumichorizons:lens_case"
+        }
+        {
+          id: "3022BC01A3CF391F"
+          type: "item"
+          item: "thaumichorizons:lens_earth"
+        }
+        {
+          id: "680F67E98E7A0D8E"
+          type: "item"
+          item: "thaumichorizons:lens_water"
+        }
+        {
+          id: "3FB1595A62314A28"
+          type: "item"
+          item: "thaumichorizons:lens_fire"
+        }
+      ]
+      rewards: [
+        {
+          id: "2418E6B006521ADA"
+          type: "xp"
+          xp: 510
+        }
+      ]
+    }
+    {
+      id: "594EAA8A4DD4A7BE"
+      title: "Карманный План и Кузница Душ"
+      subtitle: "Эпоха 4: Измерение pocket_plane"
+      icon: "thaumichorizons:planar_conduit"
+      x: 2.6d
+      y: 0.8d
+      optional: true
+      dependencies: [
+        "26DA7A4B8667F90B"
+      ]
+      description: [
+        "&7&oСтабилизированный вихрь ауры разворачивает крошечную вселенную, в которой законы материи подчиняются своему создателю.&r"
+        ""
+        "&6Гайд:&r Собери &eПланарный проводник&r и &eКузницу душ&r, затем открой портал через укрощённый вихрь и шагни в собственное измерение &dКарманного плана (Pocket Plane)&r!"
+      ]
+      tasks: [
+        {
+          id: "7D689C2CE4A211D1"
+          type: "item"
+          item: "thaumichorizons:planar_conduit"
+        }
+        {
+          id: "4FF754668643954E"
+          type: "item"
+          item: "thaumichorizons:soulforge"
+        }
+        {
+          id: "1308666EFD4F3C7C"
+          type: "dimension"
+          dimension: "thaumichorizons:pocket_plane"
+        }
+      ]
+      rewards: [
+        {
+          id: "4ADCCD60389AF231"
+          type: "xp"
+          xp: 620
+        }
+      ]
+    }
+    {
+      id: "29AEF8C180F4F601"
+      title: "Автокастер, Диоптра и Плавильни"
+      subtitle: "Эпоха 4: Высокотехнологичная аура Thaumic Futures"
+      icon: "thaumicfutures:thaumium_smelter"
+      x: -1.5d
+      y: 3.8d
+      optional: true
+      dependencies: [
+        "4E60C014A69E5EF5"
+      ]
+      description: [
+        "&7&oМашины далёкого будущего считывают пульс ауры на сотни шагов и плавят эссенцию быстрее целых алхимических залов.&r"
+        ""
+        "&6Гайд:&r Собери &eАвтокастер&r для стационарного применения набалдашников, &eДиоптру&r для замера ауры и порчи, а также скоростные &eТаум-плавильню&r и &eПустотную плавильню&r."
+      ]
+      tasks: [
+        {
+          id: "4E79DE92ECB3B527"
+          type: "item"
+          item: "thaumicfutures:autocaster"
+        }
+        {
+          id: "153635ED693687F2"
+          type: "item"
+          item: "thaumicfutures:dioptra"
+        }
+        {
+          id: "117140E506BDBE92"
+          type: "item"
+          item: "thaumicfutures:thaumium_smelter"
+        }
+        {
+          id: "41A98FE9FE2674BF"
+          type: "item"
+          item: "thaumicfutures:void_smelter"
+        }
+      ]
+      rewards: [
+        {
+          id: "1C2911658EF34490"
+          type: "xp"
+          xp: 580
+        }
+      ]
+    }
+    {
+      id: "187665AF14E4246C"
+      title: "Набалдашники Пространства"
+      subtitle: "Эпоха 5: Дислокация, телекинез и Эндер-сундук"
+      icon: "thaumic_tinkerer:focus_dislocation"
+      x: 3.0d
+      y: -3.2d
+      optional: true
+      dependencies: [
+        "11BA3C1A8A9CE3ED"
+      ]
+      description: [
+        "&7&oМастера Thaumic Tinkerer научили жезлы переносить спавнеры, двигать врагов мыслью и открывать Эндер-хранилище на лету.&r"
+        ""
+        "&6Гайд:&r Создай три утилитарных набалдашника: &eПеремещения (Dislocation)&r для переноса целых блоков и сундуков с содержимым, &eТелекинеза&r и &eЭндер-сундука&r!"
+      ]
+      tasks: [
+        {
+          id: "6760342ABE634931"
+          type: "item"
+          item: "thaumic_tinkerer:focus_dislocation"
+        }
+        {
+          id: "54FF734FEB89F51D"
+          type: "item"
+          item: "thaumic_tinkerer:focus_telekinesis"
+        }
+        {
+          id: "7F09E843BD6585F1"
+          type: "item"
+          item: "thaumic_tinkerer:focus_ender_chest"
+        }
+      ]
+      rewards: [
+        {
+          id: "44C460E9A9B0018F"
+          type: "xp"
+          xp: 860
+        }
+      ]
+    }
+    {
+      id: "70D7BC929BF7F2F4"
+      title: "Талисманы и Динамическая Табличка"
+      subtitle: "Эпоха 5: Автоматизация и защита"
+      icon: "thaumic_tinkerer:dynamism_tablet"
+      x: 5.0d
+      y: -3.2d
+      optional: true
+      dependencies: [
+        "197A66EDBF974571"
+      ]
+      description: [
+        "&7&oРунический талисман хранит сотни блоков в одном кристалле, а табличка динамизма машет мечом и кликает ПКМ без устали.&r"
+        ""
+        "&6Гайд:&r Скрафти &eТалисман очищения&r (снимает дебаффы), &eТалисман блоков (Black Hole Ring)&r для бездонного хранения стройблоков и &eТабличку динамизма&r для автокликов инструментами!"
+      ]
+      tasks: [
+        {
+          id: "699F0C204845F84C"
+          type: "item"
+          item: "thaumic_tinkerer:cleansing_talisman"
+        }
+        {
+          id: "69B60480BC523B2E"
+          type: "item"
+          item: "thaumic_tinkerer:block_talisman"
+        }
+        {
+          id: "3B82483D30F6170B"
+          type: "item"
+          item: "thaumic_tinkerer:dynamism_tablet"
+        }
+      ]
+      rewards: [
+        {
+          id: "2E88BDD059A9D005"
+          type: "xp"
+          xp: 880
+        }
+      ]
+    }
+    {
+      id: "6066FA3A4B221F19"
+      title: "Измерение Бедрока и Сумка Ихора"
+      subtitle: "Эпоха 5: Бесконечные руды под коренной породой"
+      icon: "thaumic_tinkerer:ichor_pouch"
+      x: 7.0d
+      y: -1.2d
+      optional: true
+      dependencies: [
+        "197A66EDBF974571"
+      ]
+      description: [
+        "&7&oПробуждённая кирка Ихора пробивает даже нерушимый бедрок, открывая путь в тёмный пласт несметных рудных жил.&r"
+        ""
+        "&6Гайд:&r Пробуренным ихор-инструментом пробей бедрок на самом дне мира, спустись в измерение &dBedrock&r и сшей бездонную &eСумку Ихора (Ichor Pouch)&r!"
+      ]
+      tasks: [
+        {
+          id: "73F13385731A4AC9"
+          type: "dimension"
+          dimension: "thaumic_tinkerer:bedrock"
+        }
+        {
+          id: "74BCBF1C582C0F94"
+          type: "item"
+          item: "thaumic_tinkerer:ichor_pouch"
+        }
+      ]
+      rewards: [
+        {
+          id: "3770ECCB260FF2F3"
+          type: "xp"
+          xp: 1000
+        }
+      ]
+    }
   ]
   quest_links: []
 }

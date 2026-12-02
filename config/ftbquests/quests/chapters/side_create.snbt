@@ -511,6 +511,665 @@
         }
       ]
     }
+    {
+      id: "29315DE1840C3960"
+      title: "Конвейеры и Воронки"
+      subtitle: "Механические ленты и депо"
+      icon: "create:belt_connector"
+      x: -8.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "21659600E3CEA9E4"
+      ]
+      description: [
+        "&7&oРезиновые ленты связывают станки в единый поток, позволяя руде и слиткам течь по цеху без прикосновения рук мастера.&r"
+        ""
+        "&6Гайд:&r Натяни &eМеханический ремень&r между двумя валами, ставь на него &eАндезитовые воронки&r для подачи и выгрузки предметов из сундуков, а &eДепо&r используй как рабочую точку под прессом и вентилятором."
+      ]
+      tasks: [
+        {
+          id: "387B27C5FACDACEB"
+          type: "item"
+          item: "create:belt_connector"
+          count: 6L
+        }
+        {
+          id: "65CCF19EAE4D0ECC"
+          type: "item"
+          item: "create:andesite_funnel"
+          count: 4L
+        }
+        {
+          id: "4EA888F5BBD47BEB"
+          type: "item"
+          item: "create:depot"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "5991016B5F048F7E"
+          type: "xp"
+          xp: 65
+        }
+      ]
+    }
+    {
+      id: "28B3A83D1E723D69"
+      title: "Шахты и Хранилище Create"
+      subtitle: "Желоба, баки предметов и катапульта"
+      icon: "create:item_vault"
+      x: -8.0d
+      y: -4.0d
+      optional: true
+      dependencies: [
+        "29315DE1840C3960"
+      ]
+      description: [
+        "&7&oВертикальные желоба и массивные стальные сейфы принимают потоки добычи из целых линий прессов и дробилок.&r"
+        ""
+        "&6Гайд:&r Объедини блоки &eХранилища предметов (Item Vault)&r в крупный склад для автоматики, спускай лут по вертикальным &eЖелобам (Chute)&r, а &eВзвешенный эжектор&r настроит переброс предметов по воздуху!"
+      ]
+      tasks: [
+        {
+          id: "405FCA70EAC711EF"
+          type: "item"
+          item: "create:chute"
+          count: 4L
+        }
+        {
+          id: "76846A2C40E3E280"
+          type: "item"
+          item: "create:item_vault"
+          count: 4L
+        }
+        {
+          id: "22E5DFD0205EE8CF"
+          type: "item"
+          item: "create:weighted_ejector"
+        }
+      ]
+      rewards: [
+        {
+          id: "232C11F5B67DA44F"
+          type: "xp"
+          xp: 85
+        }
+      ]
+    }
+    {
+      id: "201453CA08E72974"
+      title: "Редукторы и Сцепление"
+      subtitle: "Управление направлением и тактом вращения"
+      icon: "create:gearbox"
+      x: -6.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "2A5F25D9F1D34CE2"
+      ]
+      description: [
+        "&7&oМогучая тяга большого колеса требует тонкой узды: редукторы поворачивают оси, а сцепление останавливает цех одним щелчком рычага.&r"
+        ""
+        "&6Гайд:&r Построй &eБольшие водяные колеса&r для удвоенного крутящего момента, разворачивай валы &eКоробкой передач&r, ставь &eСцепление&r под редстоун и программируй точные углы через &eПоследовательный редуктор&r."
+      ]
+      tasks: [
+        {
+          id: "692D84E01CCF63B2"
+          type: "item"
+          item: "create:large_water_wheel"
+          count: 2L
+        }
+        {
+          id: "5FA68257406D40FB"
+          type: "item"
+          item: "create:gearbox"
+          count: 2L
+        }
+        {
+          id: "179082394558E454"
+          type: "item"
+          item: "create:clutch"
+        }
+        {
+          id: "2BACA9D1384D289F"
+          type: "item"
+          item: "create:sequenced_gearshift"
+        }
+      ]
+      rewards: [
+        {
+          id: "6A8314DCE259671D"
+          type: "xp"
+          xp: 85
+        }
+      ]
+    }
+    {
+      id: "304167A8C7BE7B38"
+      title: "Автолесопилка и Вспашка"
+      subtitle: "Механическая пила, плуг и интерфейс"
+      icon: "create:mechanical_saw"
+      x: -2.0d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "272D205F2F28B075"
+      ]
+      description: [
+        "&7&oЗубья вращающихся пил валят целые рощи одним оборотом вала, а переносные стыки сгружают брёвна прямо на ленту.&r"
+        ""
+        "&6Гайд:&r Закрепи &eМеханические пилы&r и &eМеханические плуги&r на вращающейся конструкции или вагонетке, а для автоматической выгрузки лута в сундук поставь напротив друг друга два &eПортативных интерфейса хранилища&r."
+      ]
+      tasks: [
+        {
+          id: "2AF3D8FDADE279C6"
+          type: "item"
+          item: "create:mechanical_saw"
+          count: 2L
+        }
+        {
+          id: "274C3819EAA770A2"
+          type: "item"
+          item: "create:mechanical_plough"
+          count: 2L
+        }
+        {
+          id: "4BE48B9FB913F97C"
+          type: "item"
+          item: "create:portable_storage_interface"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "720270375FE25038"
+          type: "xp"
+          xp: 105
+        }
+      ]
+    }
+    {
+      id: "306BF7D38E1B4F27"
+      title: "Дозатор, Слив и Шланг"
+      subtitle: "Заливка жидкостей и осушение озёр"
+      icon: "create:spout"
+      x: -2.0d
+      y: 2.0d
+      optional: true
+      dependencies: [
+        "272D205F2F28B075"
+      ]
+      description: [
+        "&7&oЛатунный носик дозатора отмеряет капли зелий и глазури с точностью часовщика, а длинный шланг выкачивает целые лавовые моря.&r"
+        ""
+        "&6Гайд:&r Используй &eДозатор (Spout)&r над Депо для наполнения бутылок и крафта сладостей, &eСлив (Item Drain)&r для опустошения вёдер, а &eШланговый шкив (Hose Pulley)&r опусти в озеро лавы ради бесконечного источника!"
+      ]
+      tasks: [
+        {
+          id: "569B7EAC8757398B"
+          type: "item"
+          item: "create:spout"
+        }
+        {
+          id: "7646518505E7FED7"
+          type: "item"
+          item: "create:item_drain"
+        }
+        {
+          id: "75D0BC0B5F0783B8"
+          type: "item"
+          item: "create:hose_pulley"
+        }
+      ]
+      rewards: [
+        {
+          id: "1FCAF835BF269822"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "51EB9641409654D9"
+      title: "Медный Водолазный Костюм"
+      subtitle: "Запас воздуха и работа под водой"
+      icon: "create:copper_backtank"
+      x: -0.5d
+      y: 2.2d
+      optional: true
+      dependencies: [
+        "272D205F2F28B075"
+      ]
+      description: [
+        "&7&oДаже затопленные руины и глубокие впадины океана не скроют своих тайн от инженера, за спиной которого шипит баллон сжатого воздуха.&r"
+        ""
+        "&6Гайд:&r Заряди &eМедный баллон (Copper Backtank)&r на вращающемся валу, надень &eВодолазный шлем&r и &eБотинки&r — они дают бесконечное дыхание под водой, чёткий обзор и устойчивость на дне!"
+      ]
+      tasks: [
+        {
+          id: "7AC6BBDBCBCF785D"
+          type: "item"
+          item: "create:copper_backtank"
+        }
+        {
+          id: "1091D78C124C3095"
+          type: "item"
+          item: "create:copper_diving_helmet"
+        }
+        {
+          id: "4F4F347D8FA8E225"
+          type: "item"
+          item: "create:copper_diving_boots"
+        }
+      ]
+      rewards: [
+        {
+          id: "482A993A960EAD9C"
+          type: "xp"
+          xp: 115
+        }
+      ]
+    }
+    {
+      id: "20F2B15AF9AA7013"
+      title: "Чертежи и Схематическая Пушка"
+      subtitle: "Автоматическая постройка зданий"
+      icon: "create:schematicannon"
+      x: -4.0d
+      y: 3.8d
+      optional: true
+      dependencies: [
+        "239BE4196CDC5F52"
+      ]
+      description: [
+        "&7&oЗачем класть тысячи кирпичей вручную, если пушка инженера сама читает чертёж и возводит целые башни по блоку.&r"
+        ""
+        "&6Гайд:&r Скопируй постройку с помощью &eСхематики и пера&r, запиши файл на &eСхематическом столе&r и заряди &eСхематическую пушку&r порохом и сундуками с материалами."
+      ]
+      tasks: [
+        {
+          id: "1C58AB8198D93573"
+          type: "item"
+          item: "create:schematic_and_quill"
+        }
+        {
+          id: "734D228CE96B7C65"
+          type: "item"
+          item: "create:schematic_table"
+        }
+        {
+          id: "4876DBD492F301ED"
+          type: "item"
+          item: "create:schematicannon"
+        }
+      ]
+      rewards: [
+        {
+          id: "1180FB58944F9DBE"
+          type: "xp"
+          xp: 110
+        }
+      ]
+    }
+    {
+      id: "4B992DD7D981F0C1"
+      title: "Латунная Сортировка и Механическая Рука"
+      subtitle: "Эпоха 2: Фильтры, туннели и манипулятор"
+      icon: "create:mechanical_arm"
+      x: 0.5d
+      y: -2.0d
+      optional: true
+      dependencies: [
+        "59BA11ACCA758D44"
+      ]
+      description: [
+        "&7&oЗолотистые латунные заслонки различают каждый слиток на ленте, а стальная рука перекладывает заготовки быстрее любого подмастерья.&r"
+        ""
+        "&6Гайд:&r Ставь &eЛатунные воронки&r и &eТуннели&r для фильтрации по предметам, а &eМеханической рукой&r задай точки забора и выкладки ключом — она сама накормит горелки или накормит сборочную линию!"
+      ]
+      tasks: [
+        {
+          id: "5BBF85FCBDEA0C23"
+          type: "item"
+          item: "create:brass_funnel"
+          count: 4L
+        }
+        {
+          id: "6700EA8DD6DE6918"
+          type: "item"
+          item: "create:brass_tunnel"
+          count: 2L
+        }
+        {
+          id: "66B5A7CE90B42D73"
+          type: "item"
+          item: "create:mechanical_arm"
+        }
+      ]
+      rewards: [
+        {
+          id: "4A9B86F33BB78F40"
+          type: "xp"
+          xp: 260
+        }
+      ]
+    }
+    {
+      id: "6A8B8C1CFB19075F"
+      title: "Посылки и Цепная Логистика"
+      subtitle: "Эпоха 2: Упаковщик, лягушкопорт и Stock Link"
+      icon: "create:package_frogport"
+      x: 0.5d
+      y: -4.0d
+      optional: true
+      dependencies: [
+        "4B992DD7D981F0C1"
+      ]
+      description: [
+        "&7&oПод сводами мастерской тянутся цепи с посылками, а механические лягушки перехватывают ящики и шлют их строго по адресу.&r"
+        ""
+        "&6Гайд:&r Собери цепную доставку Create: &eУпаковщик (Packager)&r пакует предметы в коробки, &eЦепной конвейер&r перевозит их под потолком, &eЛягушкопорт&r принимает по адресу, а &eStock Link&r связывает склады в общую сеть."
+      ]
+      tasks: [
+        {
+          id: "3BF6B631882455DA"
+          type: "item"
+          item: "create:packager"
+          count: 2L
+        }
+        {
+          id: "3B2A86C00151C2AC"
+          type: "item"
+          item: "create:chain_conveyor"
+          count: 2L
+        }
+        {
+          id: "4033159D14529F94"
+          type: "item"
+          item: "create:package_frogport"
+          count: 2L
+        }
+        {
+          id: "17DCADAF2C627A9F"
+          type: "item"
+          item: "create:stock_link"
+        }
+      ]
+      rewards: [
+        {
+          id: "3DAB3F579248CE02"
+          type: "xp"
+          xp: 310
+        }
+      ]
+    }
+    {
+      id: "6B968833381FC596"
+      title: "Железная Дорога Create"
+      subtitle: "Эпоха 2: Пути, станция и управление поездом"
+      icon: "create:track"
+      x: 0.5d
+      y: 2.2d
+      optional: true
+      dependencies: [
+        "59BA11ACCA758D44"
+      ]
+      description: [
+        "&7&oПроложенные через долины и подземелья рельсы связывают удалённые карьеры, фермы и главную цитадель стальными магистралями.&r"
+        ""
+        "&6Гайд:&r Уложи &e32 Железнодорожных пути&r, установи &eСтанцию (Train Station)&r, прикрепи вагонетки с корпусом и &eПульт управления (Train Controls)&r, чтобы собрать собственный поезд!"
+      ]
+      tasks: [
+        {
+          id: "5B811CA75D05EF39"
+          type: "item"
+          item: "create:track"
+          count: 32L
+        }
+        {
+          id: "2A1BC49A34F2FFDF"
+          type: "item"
+          item: "create:track_station"
+        }
+        {
+          id: "38B7AD6AC9146D04"
+          type: "item"
+          item: "create:controls"
+        }
+      ]
+      rewards: [
+        {
+          id: "3485B795C982448D"
+          type: "xp"
+          xp: 290
+        }
+      ]
+    }
+    {
+      id: "208B1C92BA9AF640"
+      title: "Автопилот и Семафоры"
+      subtitle: "Эпоха 2: Расписание и сигнализация поездов"
+      icon: "create:schedule"
+      x: 0.5d
+      y: 4.2d
+      optional: true
+      dependencies: [
+        "6B968833381FC596"
+      ]
+      description: [
+        "&7&oКогда состав уходит за горизонт без машиниста, судьбу рейсов вершат часовые расписания и зелёные огни семафоров.&r"
+        ""
+        "&6Гайд:&r Выдай машинисту на кресле &eРасписание (Train Schedule)&r, расставь &eСемафоры (Train Signal)&r на развилках против столкновений и считывай прибытие &eНаблюдателем путей&r."
+      ]
+      tasks: [
+        {
+          id: "4CFCC15C36543502"
+          type: "item"
+          item: "create:schedule"
+        }
+        {
+          id: "2E01E02E6DDF5665"
+          type: "item"
+          item: "create:track_signal"
+          count: 2L
+        }
+        {
+          id: "365528FC1E7DE572"
+          type: "item"
+          item: "create:track_observer"
+        }
+      ]
+      rewards: [
+        {
+          id: "158E04DE476BC61F"
+          type: "xp"
+          xp: 330
+        }
+      ]
+    }
+    {
+      id: "3F136ADA9087658B"
+      title: "Лифты, Поршни и Портальные Балки"
+      subtitle: "Эпоха 2: Подвижные этажи и фермы"
+      icon: "create:elevator_pulley"
+      x: 2.5d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "45F77E81F2AFDD17"
+      ]
+      description: [
+        "&7&oБашни арканистов больше не нуждаются в крутых лестницах: подъёмники плавно несут платформу между лабораториями по нажатию кнопки.&r"
+        ""
+        "&6Гайд:&r Построй многоэтажный лифт с &eЛифтовым шкивом (Elevator Pulley)&r или линейный карьер на &eПортальной каретке&r, &eБалках (Gantry Shaft)&r и &eЛипком механическом поршне&r."
+      ]
+      tasks: [
+        {
+          id: "4EDFBF646D09B932"
+          type: "item"
+          item: "create:elevator_pulley"
+        }
+        {
+          id: "2567E64817A84B02"
+          type: "item"
+          item: "create:gantry_carriage"
+        }
+        {
+          id: "4768A034E3759981"
+          type: "item"
+          item: "create:gantry_shaft"
+          count: 8L
+        }
+        {
+          id: "636357EB3788704F"
+          type: "item"
+          item: "create:sticky_mechanical_piston"
+        }
+      ]
+      rewards: [
+        {
+          id: "1A9F875B922D9CFD"
+          type: "xp"
+          xp: 300
+        }
+      ]
+    }
+    {
+      id: "1619595E5AF6EED4"
+      title: "Беспроводной Редстоун и Табло"
+      subtitle: "Эпоха 2: Redstone Link и Display Board"
+      icon: "create:display_board"
+      x: 4.5d
+      y: -3.6d
+      optional: true
+      dependencies: [
+        "45F77E81F2AFDD17"
+      ]
+      description: [
+        "&7&oЩелчок латунного реле передаётся сквозь стены башни без единого провода, а на тёмном табло оживает сводка целого завода.&r"
+        ""
+        "&6Гайд:&r Свяжи удалённые рычаги и сцепления через &eRedstone Link&r, а &eDisplay Link&r направь с сундуков или станций на стену из &eDisplay Board&r для живого табло показателей!"
+      ]
+      tasks: [
+        {
+          id: "3E8F27936C56A80E"
+          type: "item"
+          item: "create:redstone_link"
+          count: 4L
+        }
+        {
+          id: "4C6A5D46AE783C68"
+          type: "item"
+          item: "create:display_link"
+          count: 2L
+        }
+        {
+          id: "27C2C37D53B3D564"
+          type: "item"
+          item: "create:display_board"
+          count: 4L
+        }
+      ]
+      rewards: [
+        {
+          id: "64894F8BDB5B2C1A"
+          type: "xp"
+          xp: 290
+        }
+      ]
+    }
+    {
+      id: "6C1D2934555F1F8A"
+      title: "Инженерный Арсенал"
+      subtitle: "Эпоха 2: Картофельная пушка, хват и жезл симметрии"
+      icon: "create:extendo_grip"
+      x: 4.5d
+      y: 0.0d
+      optional: true
+      dependencies: [
+        "605272873A6A6EA0"
+      ]
+      description: [
+        "&7&oЛатунная инженерия дарит не только заводы, но и дерзкие гаджеты: телескопическую руку строителя и зеркальный жезл зодчих.&r"
+        ""
+        "&6Гайд:&r Собери &eExtendo Grip&r (увеличивает дальность стройки и атаки), &eЖезл симметрии&r (зеркалит установку блоков) и &eКартофельную пушку&r с медным баллоном за спиной!"
+      ]
+      tasks: [
+        {
+          id: "60998323507DA362"
+          type: "item"
+          item: "create:potato_cannon"
+        }
+        {
+          id: "7E79631734D3CA2C"
+          type: "item"
+          item: "create:extendo_grip"
+        }
+        {
+          id: "2D312F8677A44816"
+          type: "item"
+          item: "create:wand_of_symmetry"
+        }
+      ]
+      rewards: [
+        {
+          id: "2FFEB5C32ACEC63C"
+          type: "xp"
+          xp: 330
+        }
+      ]
+    }
+    {
+      id: "1FD65414BBAAE1AF"
+      title: "Биотопливо и Электрум"
+      subtitle: "Эпоха 2: CreateAddition — Биоэтанол и катушки электрума"
+      icon: "createaddition:electrum_ingot"
+      x: 2.5d
+      y: 4.0d
+      optional: true
+      dependencies: [
+        "49FCD52505D30526"
+      ]
+      description: [
+        "&7&oПеребродившая в чаше растительность превращается в чистое горючее, а сплав золота с серебром проводит ток почти без потерь.&r"
+        ""
+        "&6Гайд:&r Сделай &eБиомассу&r и переработай её в &eВедро биоэтанола&r для питания горелок, а также сплавь &eЭлектрум&r и намотай &eКатушки электрума&r для мощных линий FE-передачи!"
+      ]
+      tasks: [
+        {
+          id: "27EE7F2B1ADE2859"
+          type: "item"
+          item: "createaddition:biomass"
+          count: 8L
+        }
+        {
+          id: "1002CEB23D260E27"
+          type: "item"
+          item: "createaddition:bioethanol_bucket"
+        }
+        {
+          id: "1DA2C9AE662AF5EF"
+          type: "item"
+          item: "createaddition:electrum_ingot"
+          count: 4L
+        }
+        {
+          id: "6C735C820F6FCB48"
+          type: "item"
+          item: "createaddition:electrum_spool"
+          count: 2L
+        }
+      ]
+      rewards: [
+        {
+          id: "766BCA0FD3E6117E"
+          type: "xp"
+          xp: 310
+        }
+      ]
+    }
   ]
   quest_links: []
 }
