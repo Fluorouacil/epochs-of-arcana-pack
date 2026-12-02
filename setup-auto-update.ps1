@@ -6,7 +6,8 @@ $PackUrl = "https://raw.githubusercontent.com/Fluorouacil/epochs-of-arcana-pack/
 $BootstrapUrl = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 $LegacyMods = @(
     "bettercombat-forge-1.9.0+1.20.1.jar",
-    "player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+    "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "TC4Continuation.ThaumcraftUpdater-1.0.jar"
 )
 
 Write-Host "=== Настройка автообновления Epochs of Arcana ===" -ForegroundColor Cyan
@@ -73,6 +74,13 @@ foreach ($oldMod in $LegacyMods) {
     if (Test-Path -LiteralPath $oldPath) {
         Remove-Item -LiteralPath $oldPath -Force
         Write-Host "  [DEL] Удалён устаревший мод: $oldMod" -ForegroundColor Yellow
+    }
+}
+foreach ($oldArtifact in @("config\thaumcraftupdater.toml", ".thaumcraftupdater")) {
+    $oldArtifactPath = Join-Path $McDir $oldArtifact
+    if (Test-Path -LiteralPath $oldArtifactPath) {
+        Remove-Item -LiteralPath $oldArtifactPath -Recurse -Force
+        Write-Host "  [DEL] Удалён артефакт ThaumcraftUpdater: $oldArtifact" -ForegroundColor Yellow
     }
 }
 

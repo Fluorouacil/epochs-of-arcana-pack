@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/Fluorouacil/epochs-of-arcana-pack/main/pack.to
 
 Скрипт:
 - скачает `packwiz-installer-bootstrap.jar` в папку `.minecraft`,
-- удалит устаревшие моды (`bettercombat`, `player-animation-lib`),
+- удалит устаревшие моды (`bettercombat`, `player-animation-lib`, `ThaumcraftUpdater`),
 - пропишет `PreLaunchCommand` в `instance.cfg`.
 
 Личные файлы (`options.txt`, точки на карте `xaero/`, скриншоты, собственные настройки) не затрагиваются.

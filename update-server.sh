@@ -6,7 +6,8 @@ PACK_URL="https://raw.githubusercontent.com/Fluorouacil/epochs-of-arcana-pack/ma
 BOOTSTRAP_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 
 mkdir -p mods
-rm -f "mods/bettercombat-forge-1.9.0+1.20.1.jar" "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+rm -f "mods/bettercombat-forge-1.9.0+1.20.1.jar" "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar" "mods/TC4Continuation.ThaumcraftUpdater-1.0.jar"
+rm -rf ".thaumcraftupdater" "config/thaumcraftupdater.toml"
 
 if [[ ! -f "packwiz-installer-bootstrap.jar" ]]; then
   echo "[DL] Downloading packwiz-installer-bootstrap.jar..."

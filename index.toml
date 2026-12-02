@@ -81,6 +81,10 @@ file = "config/incontrol/spawn.json"
 hash = "65f821aec7a96818a59def3e602f7931bf831eefc62706c5da5655601cf4ed8c"
 
 [[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "f2f474b7b6752e29e60007a440d2abeed859df0af430c5510a4098fcdfe49939"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "e766b743fd80998849030704f96827b86f8aab0e051c0124982ad2f98fa177d4"
 
@@ -119,6 +123,10 @@ hash = "b366ba2d63a485def833485cfe6e4d58b0c23be63ba073498ea3dd1d8d55a697"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/twilight_catalyst.png"
 hash = "a93f07beb3197f3fa039cfa67d3fb268579b3a281ea4e2f95d8d71ce4f834a63"
+
+[[files]]
+file = "kubejs/client_scripts/default_keybinds.js"
+hash = "b330bb55e796af3c30720ae3ff03892f9b5bfd58541d78c2d230a47ad118fd1e"
 
 [[files]]
 file = "kubejs/client_scripts/jei_astages_sync.js"
@@ -579,11 +587,6 @@ metafile = true
 [[files]]
 file = "mods/tc4continuation-thaumcraftresourceadapter-1-2.pw.toml"
 hash = "aca773c16353b14fb4c0b3752ab3dbb10a5b6d8a337a296d38b054a971c79431"
-metafile = true
-
-[[files]]
-file = "mods/tc4continuation-thaumcraftupdater-1-0.pw.toml"
-hash = "9ab4b972db006568d5ba5bf6affe618920d84987ec89981c7eacc51635b87d28"
 metafile = true
 
 [[files]]
